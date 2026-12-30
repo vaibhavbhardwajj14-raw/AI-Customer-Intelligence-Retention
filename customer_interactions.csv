@@ -1,0 +1,1201 @@
+interaction_id,customer_id,interaction_date,interaction_type,interaction_channel,satisfaction_score,resolution_status
+1,101,2026-06-25,Product Inquiry,Phone,1,Resolved
+2,164,2025-08-18,General Feedback,Email,1,Pending
+3,135,2025-10-15,Product Inquiry,Live Chat,4,Escalated
+4,265,2025-06-27,Refund Request,Social Media,5,Pending
+5,153,2025-02-28,Complaint,Social Media,5,Resolved
+6,88,2025-11-13,Refund Request,Social Media,3,Escalated
+7,291,2025-06-04,Technical Support,Email,5,Resolved
+8,149,2025-04-05,Complaint,Social Media,5,Resolved
+9,196,2025-12-31,Complaint,Live Chat,1,Resolved
+10,244,2026-09-09,Complaint,Live Chat,5,Pending
+11,34,2025-02-09,Technical Support,Email,3,Escalated
+12,295,2025-01-20,Complaint,Phone,2,Resolved
+13,158,2025-06-09,General Feedback,Email,4,Pending
+14,205,2026-04-14,Technical Support,Live Chat,3,Resolved
+15,29,2025-03-13,Refund Request,Phone,4,Pending
+16,241,2026-10-22,Refund Request,Live Chat,2,Resolved
+17,91,2026-10-28,Refund Request,Live Chat,5,Pending
+18,85,2026-08-17,Product Inquiry,Social Media,3,Resolved
+19,108,2025-08-22,General Feedback,Email,5,Escalated
+20,26,2025-09-13,Product Inquiry,Live Chat,3,Pending
+21,252,2026-03-19,Refund Request,Social Media,3,Pending
+22,140,2025-07-29,Product Inquiry,Email,2,Resolved
+23,173,2025-06-27,Refund Request,Phone,2,Escalated
+24,250,2025-06-11,Complaint,Email,5,Escalated
+25,204,2025-12-31,Technical Support,Live Chat,2,Escalated
+26,120,2026-04-01,General Feedback,Live Chat,1,Resolved
+27,171,2025-09-25,General Feedback,Phone,2,Pending
+28,118,2025-09-19,Complaint,Phone,1,Escalated
+29,133,2026-06-13,Technical Support,Email,1,Escalated
+30,194,2025-07-17,General Feedback,Phone,3,Escalated
+31,218,2026-11-18,Complaint,Social Media,3,Escalated
+32,99,2025-01-12,Technical Support,Social Media,3,Escalated
+33,64,2026-07-24,Technical Support,Live Chat,1,Escalated
+34,212,2025-11-19,Complaint,Social Media,1,Escalated
+35,74,2025-08-14,General Feedback,Email,1,Pending
+36,9,2026-09-02,Complaint,Phone,3,Escalated
+37,192,2026-11-14,Refund Request,Live Chat,1,Pending
+38,220,2025-12-14,Refund Request,Social Media,3,Escalated
+39,156,2026-09-15,Complaint,Social Media,4,Escalated
+40,240,2025-07-08,Technical Support,Social Media,3,Resolved
+41,231,2025-11-18,Refund Request,Phone,3,Escalated
+42,239,2025-11-24,Product Inquiry,Email,5,Resolved
+43,8,2026-08-17,Refund Request,Email,3,Resolved
+44,71,2026-04-14,Complaint,Email,4,Pending
+45,206,2025-10-02,Technical Support,Social Media,2,Resolved
+46,14,2026-06-18,Complaint,Live Chat,5,Pending
+47,180,2025-03-24,Technical Support,Live Chat,2,Resolved
+48,85,2026-08-15,Complaint,Live Chat,1,Resolved
+49,129,2026-02-24,Product Inquiry,Live Chat,3,Resolved
+50,167,2025-05-15,General Feedback,Live Chat,2,Pending
+51,287,2025-02-16,General Feedback,Social Media,1,Escalated
+52,124,2026-02-07,Refund Request,Social Media,5,Pending
+53,62,2026-07-18,Technical Support,Email,2,Pending
+54,145,2026-07-30,Product Inquiry,Live Chat,3,Resolved
+55,165,2025-10-30,Product Inquiry,Social Media,4,Resolved
+56,89,2026-05-27,Complaint,Social Media,4,Resolved
+57,49,2026-08-30,General Feedback,Email,5,Escalated
+58,158,2025-07-25,Complaint,Live Chat,5,Pending
+59,152,2025-10-06,Technical Support,Phone,5,Pending
+60,295,2026-08-10,Product Inquiry,Email,4,Pending
+61,114,2025-11-07,Product Inquiry,Phone,4,Resolved
+62,137,2026-06-27,Technical Support,Live Chat,1,Pending
+63,78,2026-09-22,Product Inquiry,Phone,1,Pending
+64,16,2025-11-01,Complaint,Email,3,Escalated
+65,235,2025-07-31,Refund Request,Social Media,5,Escalated
+66,279,2026-09-12,Complaint,Live Chat,5,Resolved
+67,231,2025-03-12,Technical Support,Social Media,1,Pending
+68,116,2025-01-04,Refund Request,Social Media,4,Pending
+69,68,2025-11-03,Complaint,Social Media,4,Resolved
+70,241,2026-04-23,Product Inquiry,Social Media,5,Pending
+71,60,2025-04-10,Refund Request,Phone,3,Resolved
+72,43,2026-03-23,Complaint,Social Media,5,Pending
+73,187,2025-09-28,Refund Request,Live Chat,3,Resolved
+74,157,2026-11-17,Refund Request,Email,2,Escalated
+75,76,2026-06-16,Technical Support,Phone,5,Escalated
+76,39,2026-02-07,General Feedback,Social Media,5,Pending
+77,35,2025-08-10,General Feedback,Live Chat,4,Resolved
+78,39,2026-08-05,Product Inquiry,Live Chat,3,Pending
+79,142,2025-06-12,Technical Support,Social Media,4,Resolved
+80,46,2026-09-07,Product Inquiry,Phone,1,Resolved
+81,100,2025-07-02,Complaint,Phone,4,Pending
+82,125,2026-05-21,Technical Support,Phone,3,Pending
+83,84,2025-02-02,Complaint,Phone,3,Resolved
+84,268,2026-11-28,Technical Support,Phone,5,Escalated
+85,167,2025-02-14,Technical Support,Live Chat,5,Escalated
+86,224,2025-04-21,Product Inquiry,Phone,4,Escalated
+87,267,2026-06-25,General Feedback,Social Media,3,Escalated
+88,54,2026-03-28,Complaint,Phone,1,Pending
+89,250,2025-06-14,Technical Support,Email,1,Pending
+90,143,2025-06-14,Refund Request,Social Media,3,Resolved
+91,235,2025-05-19,General Feedback,Email,2,Escalated
+92,91,2025-07-25,General Feedback,Social Media,3,Pending
+93,296,2025-07-25,Technical Support,Phone,1,Resolved
+94,211,2025-12-21,General Feedback,Phone,1,Escalated
+95,198,2025-12-12,Refund Request,Phone,1,Resolved
+96,213,2026-09-29,Complaint,Phone,1,Resolved
+97,135,2025-01-28,Technical Support,Live Chat,4,Escalated
+98,51,2025-12-27,Product Inquiry,Email,5,Pending
+99,125,2025-05-21,Refund Request,Phone,2,Resolved
+100,71,2025-05-11,Product Inquiry,Live Chat,3,Escalated
+101,228,2025-06-23,Product Inquiry,Email,2,Resolved
+102,117,2025-02-01,Refund Request,Live Chat,1,Escalated
+103,100,2026-02-08,Product Inquiry,Social Media,4,Pending
+104,18,2025-04-28,Product Inquiry,Email,3,Pending
+105,206,2026-10-19,Technical Support,Phone,1,Escalated
+106,232,2025-04-22,Technical Support,Social Media,2,Pending
+107,225,2025-07-16,Technical Support,Email,5,Pending
+108,81,2025-05-30,Complaint,Phone,4,Escalated
+109,237,2025-04-01,Technical Support,Social Media,2,Resolved
+110,43,2026-01-28,Refund Request,Live Chat,3,Pending
+111,241,2025-03-02,Product Inquiry,Phone,2,Resolved
+112,250,2026-02-06,Complaint,Phone,5,Pending
+113,264,2026-10-18,General Feedback,Social Media,3,Pending
+114,77,2026-05-13,Refund Request,Live Chat,1,Pending
+115,5,2025-05-13,Product Inquiry,Phone,4,Pending
+116,297,2025-06-27,Complaint,Email,5,Escalated
+117,27,2025-04-19,Refund Request,Social Media,5,Pending
+118,82,2025-09-19,General Feedback,Live Chat,5,Escalated
+119,47,2025-09-11,Product Inquiry,Live Chat,3,Resolved
+120,240,2026-06-27,Product Inquiry,Phone,5,Pending
+121,164,2025-05-22,General Feedback,Live Chat,1,Pending
+122,195,2026-06-28,Product Inquiry,Email,2,Escalated
+123,247,2026-09-21,Refund Request,Social Media,1,Resolved
+124,216,2025-03-01,Technical Support,Email,1,Pending
+125,126,2026-02-23,General Feedback,Social Media,4,Escalated
+126,257,2025-12-11,General Feedback,Social Media,4,Escalated
+127,82,2026-09-14,Complaint,Phone,4,Resolved
+128,158,2025-07-03,Product Inquiry,Phone,2,Resolved
+129,88,2026-08-23,Product Inquiry,Email,5,Escalated
+130,1,2025-04-14,Complaint,Email,3,Resolved
+131,283,2026-03-06,Complaint,Phone,4,Resolved
+132,134,2026-07-19,Complaint,Email,5,Escalated
+133,86,2026-01-01,Product Inquiry,Social Media,1,Pending
+134,161,2026-06-16,Refund Request,Email,5,Pending
+135,246,2026-08-18,Refund Request,Phone,2,Pending
+136,256,2026-01-23,Technical Support,Social Media,5,Resolved
+137,268,2025-03-15,Complaint,Email,4,Resolved
+138,160,2026-03-07,Complaint,Phone,3,Escalated
+139,129,2026-09-04,Refund Request,Email,3,Resolved
+140,174,2026-08-22,Complaint,Email,2,Escalated
+141,221,2026-09-11,Technical Support,Phone,1,Resolved
+142,187,2025-08-19,Refund Request,Social Media,3,Escalated
+143,245,2026-09-26,General Feedback,Live Chat,2,Escalated
+144,292,2026-11-06,General Feedback,Live Chat,4,Pending
+145,191,2025-02-08,General Feedback,Social Media,4,Pending
+146,50,2026-07-19,Product Inquiry,Social Media,2,Escalated
+147,72,2026-08-27,Refund Request,Social Media,4,Resolved
+148,272,2026-11-27,General Feedback,Social Media,2,Resolved
+149,86,2025-09-25,Complaint,Social Media,5,Pending
+150,293,2025-12-29,Complaint,Live Chat,1,Pending
+151,106,2026-11-22,General Feedback,Phone,1,Pending
+152,185,2025-10-06,Technical Support,Social Media,2,Resolved
+153,271,2025-06-05,Product Inquiry,Phone,4,Pending
+154,271,2026-02-07,Refund Request,Email,2,Resolved
+155,194,2025-11-01,Product Inquiry,Phone,1,Resolved
+156,134,2026-05-02,Refund Request,Email,2,Resolved
+157,36,2026-02-05,General Feedback,Social Media,3,Pending
+158,68,2025-09-15,Product Inquiry,Phone,4,Pending
+159,216,2025-11-25,Refund Request,Phone,5,Pending
+160,290,2026-11-15,Refund Request,Phone,2,Pending
+161,39,2026-01-31,Refund Request,Phone,3,Resolved
+162,24,2025-12-21,General Feedback,Phone,1,Resolved
+163,25,2026-01-19,General Feedback,Email,5,Resolved
+164,279,2026-08-01,Refund Request,Live Chat,2,Escalated
+165,241,2025-04-03,Product Inquiry,Live Chat,5,Resolved
+166,161,2025-11-15,Complaint,Live Chat,2,Escalated
+167,249,2026-09-29,Technical Support,Live Chat,4,Escalated
+168,182,2026-09-22,General Feedback,Social Media,2,Pending
+169,233,2026-09-19,General Feedback,Phone,2,Escalated
+170,300,2026-09-07,Complaint,Social Media,1,Pending
+171,135,2026-04-07,Complaint,Phone,5,Pending
+172,187,2025-06-17,Technical Support,Phone,4,Pending
+173,218,2026-07-09,Complaint,Social Media,4,Pending
+174,105,2026-09-16,General Feedback,Phone,2,Escalated
+175,89,2026-06-12,Technical Support,Social Media,3,Pending
+176,163,2025-10-21,Product Inquiry,Phone,5,Pending
+177,279,2026-08-16,Complaint,Social Media,1,Escalated
+178,299,2026-10-04,Product Inquiry,Email,5,Escalated
+179,118,2025-02-02,Product Inquiry,Phone,2,Resolved
+180,270,2026-06-14,Complaint,Phone,5,Escalated
+181,264,2025-09-12,General Feedback,Email,4,Pending
+182,246,2025-05-20,General Feedback,Social Media,5,Pending
+183,163,2026-02-15,Product Inquiry,Social Media,2,Escalated
+184,198,2026-10-06,Complaint,Live Chat,1,Pending
+185,262,2026-09-19,Technical Support,Email,5,Resolved
+186,298,2025-09-24,Complaint,Live Chat,1,Pending
+187,211,2025-04-29,General Feedback,Live Chat,4,Resolved
+188,241,2025-09-11,Product Inquiry,Phone,2,Escalated
+189,72,2026-07-25,Product Inquiry,Live Chat,5,Resolved
+190,186,2026-02-11,Technical Support,Social Media,1,Pending
+191,209,2025-10-18,Product Inquiry,Live Chat,4,Escalated
+192,203,2025-04-10,Complaint,Social Media,2,Pending
+193,11,2026-05-18,Refund Request,Live Chat,4,Pending
+194,164,2025-10-28,Technical Support,Email,1,Resolved
+195,258,2025-11-14,General Feedback,Email,1,Escalated
+196,71,2026-06-08,Refund Request,Email,2,Resolved
+197,237,2025-12-07,Complaint,Social Media,2,Escalated
+198,153,2026-03-29,Refund Request,Social Media,2,Escalated
+199,170,2025-05-24,Product Inquiry,Social Media,1,Resolved
+200,90,2025-11-20,Refund Request,Live Chat,4,Resolved
+201,205,2026-06-30,General Feedback,Email,2,Resolved
+202,66,2025-07-21,Complaint,Email,2,Resolved
+203,108,2025-09-26,General Feedback,Phone,3,Escalated
+204,100,2025-12-11,Product Inquiry,Email,2,Escalated
+205,175,2026-03-24,Refund Request,Email,1,Resolved
+206,245,2026-07-07,Complaint,Live Chat,4,Resolved
+207,162,2025-09-29,General Feedback,Social Media,5,Resolved
+208,96,2026-02-09,Refund Request,Phone,4,Pending
+209,257,2026-04-01,Product Inquiry,Phone,2,Pending
+210,43,2026-03-27,General Feedback,Live Chat,5,Escalated
+211,42,2026-02-17,Complaint,Live Chat,1,Pending
+212,108,2026-08-13,General Feedback,Phone,4,Escalated
+213,239,2025-12-23,Technical Support,Phone,1,Resolved
+214,262,2025-01-23,Refund Request,Live Chat,5,Resolved
+215,141,2025-07-13,Technical Support,Email,4,Resolved
+216,183,2026-08-07,Product Inquiry,Email,5,Resolved
+217,12,2026-09-02,Product Inquiry,Email,5,Pending
+218,82,2026-08-26,Product Inquiry,Live Chat,4,Resolved
+219,234,2025-11-20,Complaint,Phone,3,Escalated
+220,247,2026-06-28,Product Inquiry,Phone,1,Escalated
+221,50,2025-10-20,Refund Request,Email,1,Pending
+222,241,2025-10-04,Technical Support,Live Chat,4,Resolved
+223,91,2025-04-01,Product Inquiry,Live Chat,2,Escalated
+224,34,2026-04-21,Refund Request,Live Chat,3,Resolved
+225,147,2025-08-06,Refund Request,Live Chat,1,Pending
+226,288,2025-11-09,Refund Request,Email,1,Resolved
+227,239,2026-09-05,Refund Request,Live Chat,3,Escalated
+228,186,2026-06-14,General Feedback,Live Chat,1,Pending
+229,91,2025-03-15,Refund Request,Phone,1,Escalated
+230,96,2025-11-01,Complaint,Phone,3,Pending
+231,145,2025-07-08,Refund Request,Phone,1,Pending
+232,79,2025-06-08,General Feedback,Phone,4,Resolved
+233,43,2025-08-29,Technical Support,Email,5,Resolved
+234,108,2026-08-17,Refund Request,Live Chat,1,Resolved
+235,255,2025-11-10,General Feedback,Phone,5,Pending
+236,236,2026-09-10,Product Inquiry,Phone,2,Escalated
+237,279,2025-01-02,Product Inquiry,Email,2,Pending
+238,107,2026-01-14,Complaint,Live Chat,1,Pending
+239,238,2026-02-25,Technical Support,Live Chat,4,Escalated
+240,176,2026-04-01,General Feedback,Social Media,1,Resolved
+241,257,2026-04-08,Technical Support,Social Media,3,Pending
+242,200,2026-10-08,Complaint,Email,4,Escalated
+243,291,2026-07-11,Complaint,Live Chat,4,Escalated
+244,256,2025-07-09,Technical Support,Live Chat,3,Escalated
+245,257,2026-10-06,Product Inquiry,Email,2,Escalated
+246,191,2025-02-03,Product Inquiry,Email,5,Escalated
+247,41,2026-01-14,Technical Support,Email,4,Pending
+248,146,2025-03-28,Product Inquiry,Social Media,1,Escalated
+249,158,2025-11-22,Complaint,Phone,4,Pending
+250,93,2025-07-22,Complaint,Social Media,3,Pending
+251,76,2025-02-04,General Feedback,Social Media,2,Pending
+252,119,2025-03-21,General Feedback,Social Media,4,Pending
+253,295,2025-04-14,Complaint,Phone,3,Pending
+254,286,2025-10-29,Product Inquiry,Email,1,Resolved
+255,284,2026-02-28,General Feedback,Phone,5,Resolved
+256,70,2026-08-01,Refund Request,Email,4,Resolved
+257,122,2025-07-26,Product Inquiry,Phone,2,Pending
+258,185,2026-07-17,Technical Support,Social Media,1,Resolved
+259,277,2025-06-27,Refund Request,Phone,1,Escalated
+260,199,2025-06-16,General Feedback,Email,1,Resolved
+261,212,2025-04-08,Complaint,Live Chat,2,Pending
+262,51,2025-09-26,Complaint,Social Media,5,Escalated
+263,174,2025-04-13,General Feedback,Email,1,Resolved
+264,229,2025-09-29,Technical Support,Phone,5,Resolved
+265,133,2025-06-14,Product Inquiry,Email,2,Resolved
+266,228,2026-01-13,General Feedback,Social Media,5,Pending
+267,239,2025-10-03,Complaint,Phone,5,Escalated
+268,175,2026-10-03,Complaint,Live Chat,5,Escalated
+269,117,2026-03-23,General Feedback,Live Chat,4,Pending
+270,75,2026-07-14,Refund Request,Email,5,Escalated
+271,109,2025-11-13,Complaint,Social Media,2,Resolved
+272,189,2026-09-12,Refund Request,Phone,1,Pending
+273,56,2026-06-30,General Feedback,Social Media,1,Resolved
+274,103,2026-03-09,Technical Support,Live Chat,1,Pending
+275,268,2025-09-22,Complaint,Phone,3,Escalated
+276,14,2026-03-30,General Feedback,Live Chat,1,Pending
+277,222,2025-04-04,General Feedback,Live Chat,4,Resolved
+278,17,2025-07-04,Product Inquiry,Phone,1,Resolved
+279,55,2025-06-05,General Feedback,Email,2,Pending
+280,193,2026-03-26,Product Inquiry,Social Media,4,Escalated
+281,107,2026-05-22,Product Inquiry,Live Chat,3,Escalated
+282,58,2025-05-23,Refund Request,Phone,5,Escalated
+283,197,2025-09-05,Product Inquiry,Email,5,Resolved
+284,20,2026-10-01,Refund Request,Email,3,Escalated
+285,73,2026-11-12,Technical Support,Live Chat,3,Resolved
+286,107,2025-10-26,Refund Request,Email,2,Escalated
+287,79,2026-10-03,Product Inquiry,Live Chat,2,Escalated
+288,51,2025-11-06,Refund Request,Phone,5,Escalated
+289,146,2026-11-18,Complaint,Email,2,Resolved
+290,248,2026-03-28,Product Inquiry,Phone,3,Resolved
+291,272,2025-11-03,Refund Request,Social Media,4,Pending
+292,72,2026-01-07,Product Inquiry,Phone,4,Pending
+293,66,2026-11-12,Complaint,Email,1,Resolved
+294,275,2026-03-06,Refund Request,Phone,3,Escalated
+295,94,2026-01-09,General Feedback,Live Chat,2,Resolved
+296,275,2026-01-12,Technical Support,Phone,5,Pending
+297,126,2026-06-13,Refund Request,Email,4,Pending
+298,223,2026-11-21,General Feedback,Live Chat,3,Escalated
+299,218,2025-04-04,Complaint,Email,2,Pending
+300,165,2026-11-16,General Feedback,Email,4,Escalated
+301,167,2026-10-20,Technical Support,Email,5,Resolved
+302,26,2025-12-25,Product Inquiry,Live Chat,4,Pending
+303,76,2026-02-18,Technical Support,Live Chat,3,Pending
+304,4,2025-05-22,Complaint,Live Chat,1,Pending
+305,46,2026-08-27,Refund Request,Phone,2,Resolved
+306,222,2025-02-06,Complaint,Social Media,2,Pending
+307,185,2026-10-28,Refund Request,Social Media,3,Resolved
+308,116,2025-10-30,Product Inquiry,Email,4,Pending
+309,119,2025-03-21,Product Inquiry,Social Media,2,Escalated
+310,206,2026-05-02,Technical Support,Email,4,Pending
+311,31,2025-07-18,Complaint,Social Media,5,Pending
+312,247,2025-08-11,Refund Request,Email,4,Resolved
+313,169,2025-10-05,Refund Request,Phone,5,Pending
+314,154,2025-08-27,Refund Request,Social Media,1,Escalated
+315,94,2025-12-02,General Feedback,Live Chat,2,Resolved
+316,213,2025-03-22,Complaint,Phone,2,Resolved
+317,284,2026-05-28,Complaint,Email,3,Resolved
+318,26,2025-04-16,Refund Request,Live Chat,4,Pending
+319,63,2026-03-19,Technical Support,Social Media,2,Resolved
+320,60,2026-07-18,Product Inquiry,Email,2,Escalated
+321,211,2026-04-02,General Feedback,Live Chat,4,Pending
+322,15,2025-08-18,Refund Request,Phone,2,Escalated
+323,256,2025-12-24,Complaint,Live Chat,5,Pending
+324,189,2025-07-16,Technical Support,Phone,2,Pending
+325,156,2025-02-16,Refund Request,Live Chat,2,Resolved
+326,132,2025-10-13,Product Inquiry,Live Chat,4,Resolved
+327,121,2025-08-03,Product Inquiry,Email,1,Resolved
+328,105,2025-12-15,Complaint,Live Chat,5,Escalated
+329,213,2026-08-27,Product Inquiry,Social Media,4,Resolved
+330,110,2026-10-30,Technical Support,Email,1,Pending
+331,14,2026-05-30,Product Inquiry,Social Media,4,Pending
+332,274,2025-11-27,Refund Request,Email,2,Pending
+333,114,2025-08-25,Complaint,Phone,3,Pending
+334,281,2025-12-03,Complaint,Live Chat,5,Resolved
+335,164,2026-05-03,Technical Support,Live Chat,5,Resolved
+336,112,2025-11-29,Product Inquiry,Phone,3,Pending
+337,74,2025-07-23,Complaint,Email,5,Escalated
+338,47,2026-03-02,Refund Request,Email,1,Escalated
+339,230,2026-06-02,General Feedback,Social Media,2,Pending
+340,113,2025-01-13,Technical Support,Phone,3,Resolved
+341,123,2026-11-17,Complaint,Live Chat,2,Pending
+342,85,2025-10-17,General Feedback,Phone,3,Pending
+343,294,2026-07-06,Refund Request,Live Chat,3,Escalated
+344,114,2026-11-27,General Feedback,Live Chat,5,Pending
+345,92,2026-03-02,Product Inquiry,Email,4,Pending
+346,81,2025-12-25,General Feedback,Live Chat,3,Resolved
+347,173,2026-08-15,Refund Request,Live Chat,3,Escalated
+348,260,2026-05-15,Technical Support,Phone,5,Resolved
+349,76,2026-11-01,General Feedback,Live Chat,1,Pending
+350,252,2026-06-29,General Feedback,Social Media,5,Pending
+351,174,2025-06-05,Complaint,Email,3,Pending
+352,32,2026-01-29,Product Inquiry,Phone,1,Pending
+353,105,2025-05-18,Product Inquiry,Phone,5,Resolved
+354,219,2026-11-20,Refund Request,Live Chat,5,Pending
+355,104,2025-06-24,Refund Request,Social Media,3,Resolved
+356,197,2025-12-07,Refund Request,Phone,4,Escalated
+357,118,2025-09-10,Technical Support,Live Chat,1,Resolved
+358,282,2026-08-21,Technical Support,Live Chat,5,Resolved
+359,24,2025-06-14,Product Inquiry,Live Chat,2,Pending
+360,264,2025-02-01,General Feedback,Social Media,5,Pending
+361,180,2025-01-20,Product Inquiry,Email,4,Escalated
+362,195,2026-03-13,Product Inquiry,Phone,1,Escalated
+363,255,2026-02-24,General Feedback,Phone,4,Resolved
+364,280,2025-06-29,Technical Support,Live Chat,2,Resolved
+365,108,2025-05-18,Complaint,Phone,3,Resolved
+366,117,2026-07-30,Complaint,Email,2,Pending
+367,238,2025-05-31,Product Inquiry,Email,1,Escalated
+368,216,2025-08-01,Complaint,Email,2,Resolved
+369,114,2026-08-21,General Feedback,Social Media,2,Escalated
+370,71,2025-08-07,Complaint,Email,5,Escalated
+371,125,2025-12-24,Product Inquiry,Email,2,Resolved
+372,173,2026-08-03,Complaint,Live Chat,1,Resolved
+373,143,2026-01-14,Product Inquiry,Live Chat,4,Escalated
+374,268,2025-11-20,Technical Support,Live Chat,3,Pending
+375,137,2026-10-18,General Feedback,Live Chat,3,Resolved
+376,260,2026-03-06,Complaint,Email,4,Escalated
+377,100,2025-08-07,Product Inquiry,Social Media,1,Resolved
+378,257,2025-02-08,General Feedback,Phone,3,Pending
+379,38,2025-08-01,Refund Request,Live Chat,1,Pending
+380,43,2026-09-04,Complaint,Social Media,4,Escalated
+381,101,2025-03-14,Refund Request,Social Media,4,Escalated
+382,26,2025-06-10,Complaint,Social Media,1,Pending
+383,175,2026-08-15,Complaint,Email,2,Escalated
+384,90,2025-05-21,General Feedback,Email,3,Escalated
+385,300,2026-08-08,Refund Request,Social Media,1,Escalated
+386,192,2026-01-18,Product Inquiry,Phone,5,Pending
+387,244,2025-08-25,Technical Support,Live Chat,2,Resolved
+388,91,2026-05-14,Product Inquiry,Social Media,2,Pending
+389,138,2025-02-25,Refund Request,Email,1,Pending
+390,263,2026-10-24,Refund Request,Email,3,Escalated
+391,231,2026-10-08,Refund Request,Social Media,3,Escalated
+392,149,2025-10-10,Product Inquiry,Social Media,2,Escalated
+393,151,2025-10-02,General Feedback,Phone,5,Pending
+394,13,2025-02-22,Refund Request,Email,5,Pending
+395,217,2026-02-02,General Feedback,Live Chat,4,Resolved
+396,172,2025-03-14,Complaint,Email,3,Escalated
+397,27,2026-10-17,Product Inquiry,Live Chat,5,Pending
+398,274,2026-06-03,Complaint,Live Chat,2,Pending
+399,196,2026-07-10,General Feedback,Email,3,Resolved
+400,269,2025-06-03,General Feedback,Phone,1,Pending
+401,293,2026-05-14,Refund Request,Live Chat,1,Pending
+402,17,2025-01-30,Complaint,Social Media,2,Resolved
+403,276,2025-02-06,Product Inquiry,Phone,2,Escalated
+404,7,2025-09-17,General Feedback,Live Chat,3,Resolved
+405,76,2026-11-01,Technical Support,Email,4,Escalated
+406,148,2025-09-18,Refund Request,Social Media,1,Resolved
+407,211,2025-09-15,Refund Request,Email,3,Resolved
+408,103,2025-10-19,Complaint,Email,5,Pending
+409,88,2025-04-19,Technical Support,Email,3,Escalated
+410,92,2026-01-10,General Feedback,Email,5,Escalated
+411,229,2025-10-24,Refund Request,Phone,1,Resolved
+412,237,2025-06-02,Product Inquiry,Live Chat,5,Pending
+413,122,2026-05-10,Complaint,Social Media,4,Escalated
+414,203,2026-06-24,Complaint,Social Media,2,Pending
+415,243,2025-07-09,General Feedback,Email,3,Escalated
+416,67,2026-04-02,Technical Support,Social Media,1,Resolved
+417,18,2026-08-12,Complaint,Live Chat,3,Escalated
+418,145,2026-05-14,Refund Request,Social Media,4,Escalated
+419,197,2026-02-16,Technical Support,Social Media,1,Resolved
+420,136,2025-08-27,General Feedback,Email,2,Resolved
+421,4,2026-04-18,Technical Support,Live Chat,2,Pending
+422,71,2025-12-30,Refund Request,Phone,5,Pending
+423,50,2025-11-10,Refund Request,Live Chat,4,Escalated
+424,38,2025-01-01,Refund Request,Live Chat,4,Pending
+425,129,2025-01-04,Refund Request,Phone,2,Resolved
+426,131,2025-05-31,General Feedback,Live Chat,3,Resolved
+427,239,2026-03-06,Refund Request,Phone,1,Resolved
+428,55,2025-08-17,Complaint,Live Chat,1,Escalated
+429,219,2025-03-20,Refund Request,Live Chat,1,Escalated
+430,146,2026-10-04,Complaint,Live Chat,4,Resolved
+431,109,2026-09-01,Refund Request,Live Chat,1,Resolved
+432,96,2025-06-16,Complaint,Social Media,4,Pending
+433,116,2025-07-23,Refund Request,Email,3,Pending
+434,168,2026-08-26,Technical Support,Live Chat,1,Pending
+435,44,2025-10-22,Complaint,Social Media,2,Escalated
+436,52,2025-04-17,Complaint,Phone,2,Resolved
+437,153,2026-07-02,Product Inquiry,Email,1,Escalated
+438,184,2025-04-21,Refund Request,Social Media,4,Resolved
+439,72,2025-06-04,Product Inquiry,Live Chat,5,Resolved
+440,193,2025-07-15,General Feedback,Phone,3,Pending
+441,39,2025-08-05,Product Inquiry,Live Chat,4,Resolved
+442,97,2026-11-10,General Feedback,Live Chat,3,Escalated
+443,72,2025-04-20,General Feedback,Phone,2,Escalated
+444,48,2025-01-09,Complaint,Live Chat,4,Resolved
+445,298,2025-01-31,Technical Support,Phone,1,Escalated
+446,177,2025-09-05,Complaint,Social Media,1,Resolved
+447,210,2025-09-17,General Feedback,Email,4,Pending
+448,97,2025-06-19,Technical Support,Social Media,1,Pending
+449,112,2026-06-09,Refund Request,Email,1,Escalated
+450,260,2025-06-20,Product Inquiry,Social Media,2,Resolved
+451,126,2026-11-11,Refund Request,Live Chat,1,Escalated
+452,115,2025-07-20,Technical Support,Live Chat,5,Resolved
+453,219,2026-02-07,Product Inquiry,Live Chat,5,Escalated
+454,168,2025-10-04,Complaint,Phone,5,Escalated
+455,264,2025-07-11,General Feedback,Live Chat,3,Pending
+456,111,2025-08-28,Complaint,Phone,3,Escalated
+457,218,2026-11-14,Refund Request,Email,1,Pending
+458,43,2025-04-19,Product Inquiry,Phone,5,Resolved
+459,163,2025-05-01,General Feedback,Social Media,1,Escalated
+460,192,2026-04-04,Complaint,Phone,2,Resolved
+461,153,2026-03-30,General Feedback,Email,5,Resolved
+462,130,2026-05-20,Technical Support,Phone,3,Escalated
+463,136,2026-02-01,Complaint,Email,2,Resolved
+464,288,2025-10-22,Complaint,Email,3,Pending
+465,46,2025-04-21,General Feedback,Phone,2,Escalated
+466,78,2026-06-20,Complaint,Email,4,Resolved
+467,142,2026-06-21,Technical Support,Email,3,Resolved
+468,60,2026-07-19,Complaint,Phone,1,Resolved
+469,39,2026-09-23,Product Inquiry,Email,3,Resolved
+470,96,2026-09-12,Complaint,Phone,2,Escalated
+471,93,2025-02-13,Technical Support,Social Media,1,Pending
+472,207,2026-08-15,General Feedback,Live Chat,2,Resolved
+473,89,2025-10-15,Product Inquiry,Phone,4,Resolved
+474,293,2025-06-26,Technical Support,Email,2,Escalated
+475,55,2025-09-25,Refund Request,Phone,5,Resolved
+476,207,2025-09-22,General Feedback,Live Chat,4,Escalated
+477,77,2026-11-17,General Feedback,Social Media,5,Escalated
+478,182,2026-11-13,Technical Support,Phone,2,Pending
+479,41,2025-08-21,General Feedback,Email,5,Escalated
+480,295,2025-04-18,Complaint,Live Chat,1,Resolved
+481,33,2026-11-17,Product Inquiry,Social Media,3,Escalated
+482,207,2025-11-10,General Feedback,Live Chat,2,Escalated
+483,119,2025-08-07,Technical Support,Phone,3,Resolved
+484,170,2025-01-05,Complaint,Phone,5,Escalated
+485,40,2025-03-21,Refund Request,Social Media,4,Escalated
+486,86,2026-09-14,Refund Request,Phone,5,Escalated
+487,206,2026-01-14,Product Inquiry,Social Media,3,Resolved
+488,286,2026-05-17,Product Inquiry,Social Media,1,Escalated
+489,177,2025-04-30,Complaint,Social Media,1,Resolved
+490,116,2026-07-22,Complaint,Live Chat,4,Resolved
+491,28,2025-02-17,Technical Support,Phone,4,Resolved
+492,5,2026-07-06,Technical Support,Email,2,Escalated
+493,33,2026-03-30,Product Inquiry,Social Media,1,Pending
+494,64,2026-01-27,Complaint,Phone,4,Escalated
+495,277,2025-10-15,Product Inquiry,Phone,2,Escalated
+496,150,2025-09-24,General Feedback,Live Chat,1,Escalated
+497,93,2026-05-12,Complaint,Live Chat,4,Escalated
+498,22,2025-07-14,Technical Support,Phone,3,Escalated
+499,220,2025-10-06,Refund Request,Social Media,1,Resolved
+500,142,2025-06-26,Product Inquiry,Email,5,Escalated
+501,104,2026-02-12,Product Inquiry,Email,3,Escalated
+502,240,2026-01-26,Refund Request,Email,1,Escalated
+503,164,2026-05-29,Complaint,Email,5,Escalated
+504,31,2025-12-24,Refund Request,Email,5,Escalated
+505,265,2025-09-22,General Feedback,Email,2,Escalated
+506,130,2025-12-26,General Feedback,Live Chat,3,Escalated
+507,241,2026-01-25,Refund Request,Email,5,Pending
+508,18,2026-01-10,General Feedback,Live Chat,2,Pending
+509,171,2025-12-05,General Feedback,Email,5,Escalated
+510,218,2026-04-05,General Feedback,Social Media,3,Resolved
+511,188,2025-02-06,General Feedback,Phone,1,Resolved
+512,48,2026-10-09,Product Inquiry,Email,1,Pending
+513,92,2026-09-09,Complaint,Email,3,Resolved
+514,65,2025-05-17,Complaint,Live Chat,5,Escalated
+515,112,2026-04-19,Refund Request,Phone,1,Escalated
+516,6,2025-04-05,Complaint,Email,2,Escalated
+517,43,2025-06-11,Technical Support,Email,3,Pending
+518,13,2025-04-16,General Feedback,Social Media,2,Pending
+519,204,2025-08-31,General Feedback,Phone,2,Escalated
+520,177,2026-11-30,Technical Support,Email,2,Pending
+521,155,2025-06-07,Refund Request,Live Chat,2,Pending
+522,203,2026-05-19,General Feedback,Live Chat,2,Pending
+523,109,2025-09-19,General Feedback,Email,3,Resolved
+524,93,2025-11-22,General Feedback,Phone,5,Pending
+525,10,2025-05-29,Complaint,Social Media,3,Escalated
+526,182,2025-11-26,Product Inquiry,Email,3,Resolved
+527,279,2026-10-23,Technical Support,Live Chat,3,Escalated
+528,240,2026-08-09,Refund Request,Social Media,3,Pending
+529,196,2025-06-14,Product Inquiry,Phone,1,Resolved
+530,240,2026-07-18,Technical Support,Live Chat,5,Pending
+531,59,2025-05-06,Technical Support,Phone,3,Resolved
+532,259,2026-10-18,Product Inquiry,Phone,2,Resolved
+533,295,2026-07-24,Technical Support,Email,4,Pending
+534,134,2026-07-05,Refund Request,Phone,3,Escalated
+535,285,2026-06-24,Technical Support,Email,2,Escalated
+536,98,2026-11-28,Refund Request,Social Media,1,Pending
+537,3,2026-02-15,Product Inquiry,Social Media,3,Escalated
+538,156,2025-02-02,General Feedback,Live Chat,4,Escalated
+539,147,2025-05-16,Complaint,Email,1,Resolved
+540,133,2025-03-16,Product Inquiry,Live Chat,4,Resolved
+541,1,2026-08-31,Refund Request,Live Chat,1,Escalated
+542,243,2026-07-04,General Feedback,Phone,1,Pending
+543,276,2025-01-20,Complaint,Email,4,Escalated
+544,9,2025-05-15,General Feedback,Phone,5,Escalated
+545,63,2026-07-03,Complaint,Live Chat,3,Escalated
+546,298,2025-06-06,Complaint,Live Chat,5,Pending
+547,269,2025-03-05,General Feedback,Social Media,3,Escalated
+548,118,2026-01-31,General Feedback,Email,4,Resolved
+549,122,2026-07-17,Product Inquiry,Social Media,3,Resolved
+550,194,2026-01-13,Technical Support,Email,3,Resolved
+551,78,2025-12-07,Product Inquiry,Social Media,1,Escalated
+552,143,2026-01-07,General Feedback,Email,4,Pending
+553,86,2025-02-12,General Feedback,Live Chat,2,Pending
+554,39,2025-11-13,Complaint,Phone,5,Pending
+555,78,2025-04-08,Technical Support,Social Media,1,Pending
+556,166,2026-07-25,Technical Support,Email,2,Pending
+557,81,2026-11-04,Technical Support,Live Chat,4,Escalated
+558,233,2026-04-17,Complaint,Phone,2,Resolved
+559,184,2026-03-08,General Feedback,Live Chat,4,Resolved
+560,248,2025-11-06,Product Inquiry,Phone,4,Pending
+561,115,2026-06-20,Complaint,Social Media,4,Pending
+562,163,2026-01-21,Product Inquiry,Phone,3,Escalated
+563,216,2025-09-28,Refund Request,Email,5,Resolved
+564,183,2026-11-18,Refund Request,Phone,4,Pending
+565,114,2026-08-16,General Feedback,Email,4,Resolved
+566,140,2025-11-05,General Feedback,Phone,1,Escalated
+567,50,2026-11-10,General Feedback,Social Media,4,Pending
+568,206,2025-10-25,Product Inquiry,Phone,1,Resolved
+569,236,2025-02-19,Product Inquiry,Live Chat,5,Pending
+570,258,2026-05-11,Refund Request,Social Media,1,Escalated
+571,7,2025-08-07,Technical Support,Phone,3,Resolved
+572,76,2025-01-04,General Feedback,Email,3,Escalated
+573,168,2025-01-26,General Feedback,Email,1,Escalated
+574,220,2025-05-11,Refund Request,Live Chat,1,Resolved
+575,113,2026-05-01,Technical Support,Live Chat,3,Pending
+576,296,2025-01-11,General Feedback,Social Media,2,Escalated
+577,276,2026-10-12,Refund Request,Email,2,Pending
+578,59,2025-09-24,Refund Request,Phone,5,Pending
+579,72,2025-07-02,Complaint,Email,2,Pending
+580,68,2026-11-26,Complaint,Phone,1,Pending
+581,221,2026-05-14,Product Inquiry,Phone,2,Escalated
+582,257,2025-07-10,General Feedback,Email,5,Resolved
+583,85,2026-03-06,General Feedback,Phone,5,Escalated
+584,197,2025-08-19,Refund Request,Live Chat,2,Resolved
+585,277,2025-01-09,Technical Support,Live Chat,4,Pending
+586,79,2025-08-17,Complaint,Social Media,3,Escalated
+587,116,2025-01-22,Product Inquiry,Email,5,Resolved
+588,265,2026-01-27,Technical Support,Email,2,Escalated
+589,226,2026-09-22,Technical Support,Live Chat,1,Pending
+590,161,2025-04-20,Refund Request,Phone,4,Resolved
+591,20,2026-03-23,Complaint,Phone,4,Pending
+592,244,2026-11-28,Product Inquiry,Social Media,4,Escalated
+593,155,2025-04-27,Complaint,Social Media,2,Pending
+594,288,2025-04-20,Technical Support,Email,5,Escalated
+595,236,2025-06-27,Technical Support,Phone,4,Pending
+596,36,2026-11-30,Complaint,Email,4,Escalated
+597,57,2025-01-14,General Feedback,Phone,5,Escalated
+598,242,2026-03-09,Complaint,Email,4,Escalated
+599,182,2025-11-30,General Feedback,Social Media,1,Pending
+600,280,2025-11-26,Complaint,Social Media,5,Pending
+601,6,2026-03-16,General Feedback,Email,4,Pending
+602,45,2025-03-20,Complaint,Phone,3,Escalated
+603,276,2025-12-30,Technical Support,Email,5,Escalated
+604,174,2026-05-21,Complaint,Phone,4,Pending
+605,102,2026-03-27,Technical Support,Social Media,3,Pending
+606,126,2025-08-07,Refund Request,Social Media,1,Pending
+607,231,2026-08-01,Product Inquiry,Live Chat,1,Pending
+608,252,2025-06-23,Product Inquiry,Email,2,Pending
+609,39,2025-08-02,General Feedback,Phone,1,Resolved
+610,283,2026-01-19,Technical Support,Phone,5,Resolved
+611,60,2025-10-06,Technical Support,Live Chat,5,Pending
+612,297,2025-04-09,Product Inquiry,Phone,2,Pending
+613,292,2025-01-05,Product Inquiry,Email,2,Escalated
+614,293,2025-06-02,Complaint,Social Media,2,Escalated
+615,45,2025-02-25,Complaint,Email,5,Resolved
+616,28,2025-05-19,General Feedback,Email,3,Escalated
+617,58,2026-03-13,Technical Support,Live Chat,2,Pending
+618,96,2025-06-20,Product Inquiry,Email,5,Resolved
+619,38,2026-07-28,Product Inquiry,Phone,4,Pending
+620,104,2025-10-08,Technical Support,Email,4,Escalated
+621,164,2025-10-18,Refund Request,Social Media,3,Escalated
+622,22,2025-06-23,Refund Request,Email,2,Resolved
+623,96,2026-09-06,Complaint,Live Chat,1,Resolved
+624,18,2026-01-28,Refund Request,Phone,1,Pending
+625,97,2026-10-31,Refund Request,Social Media,2,Escalated
+626,114,2026-08-01,Technical Support,Phone,2,Escalated
+627,43,2026-04-05,Product Inquiry,Social Media,1,Escalated
+628,164,2026-11-24,General Feedback,Email,4,Resolved
+629,241,2025-06-23,Refund Request,Social Media,5,Pending
+630,182,2025-05-10,Technical Support,Social Media,2,Pending
+631,95,2026-03-29,Technical Support,Social Media,1,Escalated
+632,186,2025-09-20,Refund Request,Live Chat,2,Escalated
+633,101,2025-10-18,Product Inquiry,Live Chat,1,Resolved
+634,122,2026-10-17,Technical Support,Social Media,5,Escalated
+635,104,2026-02-13,Product Inquiry,Live Chat,1,Pending
+636,167,2026-08-15,General Feedback,Social Media,4,Pending
+637,182,2026-06-20,Refund Request,Live Chat,3,Escalated
+638,193,2026-02-23,Technical Support,Email,1,Escalated
+639,136,2025-09-05,Technical Support,Social Media,3,Pending
+640,92,2026-12-01,General Feedback,Social Media,5,Pending
+641,218,2025-09-24,Technical Support,Live Chat,5,Escalated
+642,120,2026-05-08,Complaint,Email,4,Escalated
+643,180,2025-03-23,General Feedback,Email,3,Resolved
+644,44,2025-02-22,Product Inquiry,Phone,2,Resolved
+645,130,2025-04-02,General Feedback,Phone,5,Pending
+646,135,2025-03-25,Complaint,Live Chat,3,Resolved
+647,7,2026-09-18,General Feedback,Social Media,3,Escalated
+648,274,2025-06-22,General Feedback,Social Media,1,Resolved
+649,277,2025-09-25,Product Inquiry,Social Media,4,Escalated
+650,87,2025-12-20,Refund Request,Live Chat,4,Pending
+651,94,2026-04-18,Technical Support,Live Chat,3,Resolved
+652,258,2025-07-21,Complaint,Email,2,Escalated
+653,286,2025-08-22,Refund Request,Social Media,5,Pending
+654,159,2025-01-11,Technical Support,Live Chat,1,Pending
+655,62,2026-10-01,Technical Support,Phone,5,Resolved
+656,69,2026-05-15,Technical Support,Live Chat,3,Pending
+657,113,2025-06-09,Complaint,Social Media,4,Pending
+658,91,2025-05-08,Refund Request,Phone,4,Escalated
+659,63,2026-06-27,Product Inquiry,Live Chat,4,Pending
+660,189,2025-09-05,General Feedback,Email,3,Pending
+661,129,2026-04-12,Technical Support,Social Media,5,Escalated
+662,64,2025-05-10,Refund Request,Phone,1,Resolved
+663,52,2026-05-18,Product Inquiry,Live Chat,3,Escalated
+664,300,2025-02-08,General Feedback,Email,5,Resolved
+665,101,2026-07-22,Technical Support,Social Media,2,Pending
+666,165,2026-08-09,Refund Request,Live Chat,1,Pending
+667,161,2025-01-20,Complaint,Social Media,3,Pending
+668,225,2026-01-11,Complaint,Live Chat,3,Resolved
+669,21,2026-05-02,Refund Request,Phone,2,Resolved
+670,37,2025-02-16,Refund Request,Phone,3,Resolved
+671,284,2025-12-13,Refund Request,Live Chat,2,Escalated
+672,129,2025-05-23,Technical Support,Live Chat,3,Escalated
+673,21,2025-08-05,Complaint,Phone,4,Escalated
+674,52,2026-06-15,Refund Request,Live Chat,5,Resolved
+675,19,2026-11-12,Technical Support,Live Chat,4,Resolved
+676,36,2026-08-14,Refund Request,Live Chat,1,Pending
+677,256,2026-04-06,Complaint,Email,3,Resolved
+678,227,2026-08-14,Technical Support,Live Chat,1,Resolved
+679,215,2025-02-10,Technical Support,Social Media,4,Resolved
+680,299,2025-06-03,Product Inquiry,Email,3,Escalated
+681,7,2025-04-23,Technical Support,Live Chat,5,Pending
+682,84,2025-07-01,Refund Request,Live Chat,2,Pending
+683,237,2026-04-06,Refund Request,Email,5,Escalated
+684,149,2025-05-11,Complaint,Live Chat,2,Escalated
+685,137,2026-06-18,Product Inquiry,Live Chat,1,Escalated
+686,73,2026-02-01,General Feedback,Social Media,5,Escalated
+687,260,2025-12-20,General Feedback,Live Chat,1,Resolved
+688,146,2025-07-13,Complaint,Live Chat,5,Escalated
+689,282,2025-08-02,Complaint,Live Chat,5,Pending
+690,181,2025-04-08,Technical Support,Phone,2,Pending
+691,274,2025-08-09,Refund Request,Social Media,1,Pending
+692,271,2025-02-03,Complaint,Social Media,1,Pending
+693,264,2025-03-02,Technical Support,Social Media,1,Escalated
+694,195,2025-07-03,Product Inquiry,Email,2,Resolved
+695,128,2026-11-24,Refund Request,Phone,2,Resolved
+696,224,2026-04-27,Product Inquiry,Social Media,3,Escalated
+697,7,2026-08-28,General Feedback,Social Media,3,Escalated
+698,23,2025-09-19,Product Inquiry,Email,1,Pending
+699,157,2026-10-31,Refund Request,Social Media,3,Resolved
+700,292,2026-08-21,Refund Request,Live Chat,2,Resolved
+701,118,2026-07-01,General Feedback,Live Chat,1,Resolved
+702,171,2025-08-28,Product Inquiry,Social Media,1,Resolved
+703,244,2025-03-27,Refund Request,Email,5,Escalated
+704,240,2026-08-23,Complaint,Live Chat,5,Pending
+705,175,2025-07-25,Refund Request,Phone,2,Resolved
+706,51,2026-07-30,Product Inquiry,Phone,1,Escalated
+707,71,2026-03-01,Product Inquiry,Phone,3,Pending
+708,224,2025-11-02,Complaint,Phone,2,Pending
+709,163,2026-10-04,Technical Support,Social Media,2,Resolved
+710,9,2026-05-14,Product Inquiry,Phone,3,Pending
+711,96,2025-07-31,General Feedback,Phone,4,Escalated
+712,34,2026-03-05,Refund Request,Phone,1,Pending
+713,138,2025-10-17,Complaint,Phone,5,Resolved
+714,6,2026-11-12,General Feedback,Social Media,3,Escalated
+715,161,2025-06-13,General Feedback,Phone,3,Pending
+716,233,2026-03-10,General Feedback,Email,4,Resolved
+717,58,2026-07-11,Complaint,Live Chat,4,Escalated
+718,197,2025-01-17,General Feedback,Email,1,Pending
+719,132,2026-01-07,Complaint,Live Chat,4,Resolved
+720,4,2026-03-20,Technical Support,Live Chat,5,Escalated
+721,78,2025-10-15,Product Inquiry,Social Media,1,Pending
+722,72,2026-08-17,Product Inquiry,Phone,3,Escalated
+723,249,2026-11-24,Product Inquiry,Phone,4,Pending
+724,279,2026-05-15,Refund Request,Live Chat,2,Pending
+725,189,2025-06-25,General Feedback,Email,4,Pending
+726,297,2026-06-09,Refund Request,Phone,3,Pending
+727,177,2025-10-17,Technical Support,Phone,4,Escalated
+728,286,2026-07-05,Complaint,Email,3,Resolved
+729,129,2025-04-19,General Feedback,Email,3,Escalated
+730,202,2026-03-24,Refund Request,Live Chat,5,Pending
+731,279,2025-01-11,Product Inquiry,Social Media,3,Resolved
+732,58,2025-05-01,Refund Request,Social Media,1,Escalated
+733,58,2026-06-03,Technical Support,Live Chat,5,Escalated
+734,210,2025-03-16,Refund Request,Live Chat,1,Resolved
+735,108,2026-09-10,Product Inquiry,Live Chat,5,Resolved
+736,4,2025-11-19,Refund Request,Live Chat,5,Resolved
+737,202,2026-10-09,Refund Request,Phone,1,Pending
+738,134,2025-06-07,Complaint,Phone,3,Resolved
+739,195,2026-01-25,Refund Request,Live Chat,3,Escalated
+740,14,2025-09-23,General Feedback,Phone,5,Escalated
+741,208,2026-11-21,General Feedback,Phone,2,Escalated
+742,11,2025-02-25,General Feedback,Phone,5,Escalated
+743,14,2026-06-02,Technical Support,Email,1,Resolved
+744,259,2026-07-21,Complaint,Live Chat,3,Pending
+745,155,2026-10-20,Product Inquiry,Social Media,5,Pending
+746,115,2025-11-08,Product Inquiry,Live Chat,1,Escalated
+747,81,2025-08-05,Technical Support,Social Media,5,Escalated
+748,159,2026-04-16,Complaint,Email,1,Escalated
+749,94,2025-09-11,Technical Support,Phone,4,Escalated
+750,262,2026-07-06,Product Inquiry,Social Media,3,Escalated
+751,77,2025-03-19,Technical Support,Phone,3,Resolved
+752,146,2026-10-08,Refund Request,Email,3,Resolved
+753,20,2025-12-13,Technical Support,Email,5,Pending
+754,268,2026-09-15,General Feedback,Social Media,5,Pending
+755,73,2025-04-25,Refund Request,Live Chat,1,Resolved
+756,240,2026-01-27,Technical Support,Social Media,5,Pending
+757,168,2025-11-10,Complaint,Phone,3,Escalated
+758,179,2026-10-26,Product Inquiry,Social Media,1,Pending
+759,255,2025-11-28,Refund Request,Live Chat,2,Escalated
+760,87,2025-12-30,Technical Support,Live Chat,4,Resolved
+761,223,2026-05-05,Product Inquiry,Social Media,2,Escalated
+762,105,2025-12-20,General Feedback,Live Chat,4,Pending
+763,191,2025-03-21,Refund Request,Phone,4,Escalated
+764,200,2025-05-09,Technical Support,Social Media,2,Pending
+765,108,2026-10-28,General Feedback,Live Chat,2,Resolved
+766,297,2025-11-18,Product Inquiry,Social Media,4,Resolved
+767,163,2026-06-05,Complaint,Social Media,2,Resolved
+768,124,2026-11-01,Refund Request,Email,1,Pending
+769,252,2025-06-18,General Feedback,Phone,2,Escalated
+770,85,2025-11-05,Technical Support,Email,3,Pending
+771,165,2025-04-03,Complaint,Email,3,Escalated
+772,85,2025-04-21,Technical Support,Phone,3,Escalated
+773,148,2026-03-19,Product Inquiry,Phone,4,Escalated
+774,95,2026-11-05,Product Inquiry,Email,2,Pending
+775,277,2026-05-31,Technical Support,Live Chat,1,Resolved
+776,270,2026-11-18,Product Inquiry,Email,1,Resolved
+777,160,2025-04-27,Refund Request,Live Chat,1,Escalated
+778,162,2025-05-29,Product Inquiry,Social Media,1,Resolved
+779,224,2026-06-10,Complaint,Phone,3,Escalated
+780,300,2025-07-11,Complaint,Email,5,Escalated
+781,7,2025-02-01,Refund Request,Live Chat,5,Resolved
+782,34,2025-03-19,Technical Support,Phone,2,Escalated
+783,201,2026-03-11,Product Inquiry,Email,1,Resolved
+784,68,2026-06-26,General Feedback,Live Chat,4,Pending
+785,242,2025-07-14,Refund Request,Live Chat,1,Escalated
+786,46,2026-09-07,Technical Support,Social Media,3,Escalated
+787,247,2025-08-09,Product Inquiry,Phone,5,Resolved
+788,10,2025-12-21,Refund Request,Phone,2,Resolved
+789,290,2026-10-08,General Feedback,Social Media,1,Escalated
+790,30,2026-01-28,General Feedback,Phone,4,Escalated
+791,119,2025-12-14,Product Inquiry,Phone,5,Escalated
+792,38,2025-12-20,Refund Request,Phone,3,Pending
+793,290,2025-07-06,Product Inquiry,Email,5,Escalated
+794,299,2025-01-10,Complaint,Social Media,4,Escalated
+795,35,2026-09-15,Product Inquiry,Social Media,4,Pending
+796,248,2026-07-18,Technical Support,Email,3,Escalated
+797,42,2025-03-02,Refund Request,Live Chat,5,Pending
+798,151,2026-03-09,Complaint,Phone,2,Pending
+799,253,2025-07-31,Complaint,Live Chat,1,Escalated
+800,42,2025-12-02,Refund Request,Social Media,2,Pending
+801,177,2026-10-08,Refund Request,Live Chat,5,Resolved
+802,260,2025-11-21,Complaint,Email,1,Pending
+803,200,2026-06-17,General Feedback,Social Media,3,Escalated
+804,230,2025-09-08,Refund Request,Email,5,Escalated
+805,168,2025-04-19,Complaint,Phone,5,Pending
+806,217,2025-09-27,Complaint,Phone,4,Escalated
+807,144,2025-04-01,Refund Request,Social Media,1,Pending
+808,153,2026-05-29,Product Inquiry,Email,2,Escalated
+809,194,2026-08-28,Complaint,Phone,5,Escalated
+810,102,2026-08-20,Refund Request,Social Media,2,Escalated
+811,252,2026-08-28,Technical Support,Email,4,Resolved
+812,40,2026-09-05,Technical Support,Live Chat,1,Pending
+813,149,2025-11-05,Technical Support,Phone,2,Resolved
+814,288,2025-07-23,Complaint,Social Media,1,Resolved
+815,76,2026-09-12,Product Inquiry,Phone,5,Pending
+816,139,2025-07-16,Product Inquiry,Phone,5,Resolved
+817,51,2025-06-13,Refund Request,Email,4,Resolved
+818,19,2026-11-03,Technical Support,Social Media,3,Resolved
+819,162,2025-05-16,Complaint,Live Chat,2,Escalated
+820,14,2025-06-29,Technical Support,Email,1,Escalated
+821,223,2026-10-10,Technical Support,Live Chat,3,Pending
+822,71,2026-03-09,Product Inquiry,Phone,4,Escalated
+823,294,2025-01-08,Complaint,Phone,5,Resolved
+824,31,2025-03-05,Product Inquiry,Email,2,Escalated
+825,142,2026-04-29,Refund Request,Email,1,Escalated
+826,10,2026-11-06,Product Inquiry,Live Chat,5,Escalated
+827,198,2025-06-26,Technical Support,Email,1,Pending
+828,92,2025-11-27,Refund Request,Live Chat,4,Pending
+829,36,2026-08-13,Complaint,Live Chat,5,Resolved
+830,123,2025-03-04,Technical Support,Email,5,Resolved
+831,90,2026-11-08,General Feedback,Email,4,Escalated
+832,237,2025-04-18,Complaint,Live Chat,4,Escalated
+833,102,2026-03-08,Complaint,Live Chat,1,Resolved
+834,214,2025-03-08,General Feedback,Phone,2,Resolved
+835,278,2026-03-11,Complaint,Social Media,1,Resolved
+836,160,2025-05-15,Product Inquiry,Email,2,Escalated
+837,206,2026-05-31,General Feedback,Social Media,3,Escalated
+838,146,2025-01-15,Technical Support,Live Chat,3,Pending
+839,269,2025-09-07,Product Inquiry,Social Media,3,Resolved
+840,225,2025-03-13,Technical Support,Email,4,Pending
+841,170,2026-08-28,Complaint,Email,3,Pending
+842,8,2025-05-16,General Feedback,Live Chat,4,Escalated
+843,274,2026-05-26,Complaint,Live Chat,2,Pending
+844,16,2025-04-16,Technical Support,Email,5,Resolved
+845,49,2026-07-04,Technical Support,Social Media,4,Pending
+846,143,2026-08-30,Product Inquiry,Social Media,2,Escalated
+847,242,2025-10-04,Refund Request,Email,2,Pending
+848,280,2026-02-24,General Feedback,Live Chat,2,Pending
+849,286,2026-05-30,Refund Request,Phone,3,Pending
+850,206,2026-10-21,General Feedback,Live Chat,2,Pending
+851,125,2025-05-06,Refund Request,Email,3,Resolved
+852,153,2025-09-02,General Feedback,Email,5,Pending
+853,142,2025-04-14,Complaint,Phone,3,Resolved
+854,263,2026-02-07,General Feedback,Social Media,1,Pending
+855,57,2026-02-24,Product Inquiry,Live Chat,4,Pending
+856,26,2025-02-09,General Feedback,Live Chat,4,Pending
+857,10,2026-09-18,Complaint,Social Media,1,Pending
+858,118,2025-01-16,Complaint,Social Media,4,Resolved
+859,90,2025-06-01,General Feedback,Phone,4,Escalated
+860,37,2025-10-30,General Feedback,Phone,4,Escalated
+861,287,2025-07-11,Refund Request,Live Chat,4,Escalated
+862,213,2026-10-02,Refund Request,Phone,1,Pending
+863,294,2026-03-12,Product Inquiry,Live Chat,2,Escalated
+864,219,2026-04-22,Complaint,Phone,2,Resolved
+865,97,2025-04-15,Product Inquiry,Social Media,1,Escalated
+866,39,2026-11-22,Complaint,Phone,5,Resolved
+867,75,2026-03-13,Refund Request,Live Chat,1,Escalated
+868,119,2025-08-01,General Feedback,Live Chat,5,Resolved
+869,7,2026-03-31,Refund Request,Email,2,Pending
+870,17,2026-05-21,Refund Request,Phone,5,Pending
+871,283,2026-07-18,Complaint,Email,4,Escalated
+872,179,2026-02-11,Refund Request,Live Chat,4,Resolved
+873,186,2025-05-22,Technical Support,Social Media,3,Pending
+874,176,2025-07-10,Complaint,Email,1,Resolved
+875,237,2026-10-11,General Feedback,Email,3,Escalated
+876,64,2026-09-20,Complaint,Live Chat,2,Pending
+877,207,2026-10-05,Complaint,Social Media,1,Resolved
+878,121,2025-10-07,Complaint,Email,5,Pending
+879,269,2026-05-03,Product Inquiry,Phone,4,Escalated
+880,236,2025-10-03,General Feedback,Email,1,Resolved
+881,191,2026-06-27,Product Inquiry,Email,4,Resolved
+882,69,2025-08-18,Product Inquiry,Email,2,Resolved
+883,175,2025-06-21,General Feedback,Email,1,Pending
+884,77,2025-09-11,General Feedback,Live Chat,3,Pending
+885,260,2025-11-21,Complaint,Phone,4,Resolved
+886,271,2026-01-04,Product Inquiry,Phone,1,Escalated
+887,59,2025-12-09,Complaint,Email,4,Pending
+888,193,2026-04-11,General Feedback,Email,4,Pending
+889,145,2026-11-08,Refund Request,Email,3,Pending
+890,207,2026-10-22,Refund Request,Email,2,Pending
+891,194,2025-05-10,Technical Support,Social Media,2,Escalated
+892,250,2025-10-11,Refund Request,Social Media,1,Pending
+893,250,2026-10-06,Product Inquiry,Social Media,1,Pending
+894,183,2025-10-26,Technical Support,Social Media,5,Resolved
+895,211,2026-06-21,Product Inquiry,Phone,3,Pending
+896,192,2026-04-21,Technical Support,Social Media,1,Pending
+897,22,2025-06-13,General Feedback,Email,4,Escalated
+898,61,2025-11-28,Technical Support,Social Media,3,Escalated
+899,235,2026-05-06,Complaint,Phone,3,Pending
+900,242,2025-07-06,General Feedback,Social Media,5,Escalated
+901,173,2026-03-05,Product Inquiry,Live Chat,5,Resolved
+902,51,2025-12-11,General Feedback,Social Media,5,Escalated
+903,168,2026-09-16,Technical Support,Email,4,Escalated
+904,298,2025-06-16,Technical Support,Social Media,4,Escalated
+905,285,2025-08-29,Refund Request,Live Chat,5,Pending
+906,50,2025-07-02,Refund Request,Phone,3,Resolved
+907,226,2025-12-25,Product Inquiry,Email,3,Escalated
+908,124,2025-04-24,General Feedback,Live Chat,5,Escalated
+909,196,2025-03-08,Product Inquiry,Live Chat,1,Pending
+910,140,2026-11-22,General Feedback,Phone,5,Pending
+911,24,2025-03-22,General Feedback,Live Chat,1,Pending
+912,211,2025-10-26,General Feedback,Email,4,Pending
+913,23,2025-01-17,Complaint,Social Media,1,Resolved
+914,288,2025-12-12,Refund Request,Email,5,Escalated
+915,86,2025-07-31,Technical Support,Social Media,2,Pending
+916,127,2025-08-03,Refund Request,Social Media,3,Escalated
+917,88,2025-09-24,Complaint,Live Chat,2,Resolved
+918,82,2026-08-28,General Feedback,Phone,1,Escalated
+919,91,2026-02-09,Complaint,Social Media,3,Resolved
+920,299,2026-05-18,Technical Support,Social Media,2,Escalated
+921,175,2026-07-06,General Feedback,Live Chat,3,Escalated
+922,142,2026-05-01,Complaint,Social Media,1,Escalated
+923,192,2025-08-14,Product Inquiry,Social Media,3,Escalated
+924,70,2026-11-21,Complaint,Email,4,Pending
+925,195,2026-04-23,Technical Support,Email,5,Escalated
+926,293,2026-07-14,Refund Request,Email,2,Escalated
+927,253,2025-12-26,Technical Support,Phone,4,Pending
+928,96,2025-12-22,Product Inquiry,Social Media,3,Escalated
+929,13,2025-11-04,Technical Support,Phone,2,Escalated
+930,39,2026-01-24,Refund Request,Email,3,Pending
+931,20,2025-01-28,Complaint,Phone,5,Resolved
+932,63,2026-09-22,Refund Request,Email,5,Pending
+933,207,2025-01-28,General Feedback,Email,4,Resolved
+934,221,2026-06-03,Refund Request,Live Chat,5,Pending
+935,282,2025-03-15,Refund Request,Phone,5,Escalated
+936,117,2026-06-28,Refund Request,Social Media,4,Resolved
+937,205,2025-01-11,General Feedback,Social Media,5,Pending
+938,50,2025-11-15,Product Inquiry,Phone,3,Escalated
+939,23,2025-02-16,Refund Request,Social Media,3,Resolved
+940,232,2026-06-07,Refund Request,Email,2,Resolved
+941,250,2026-08-07,Complaint,Social Media,4,Resolved
+942,109,2025-03-21,General Feedback,Social Media,5,Pending
+943,132,2025-12-11,Refund Request,Phone,4,Resolved
+944,238,2026-07-09,General Feedback,Phone,5,Pending
+945,298,2025-01-03,Technical Support,Email,2,Resolved
+946,211,2025-05-05,Refund Request,Email,2,Pending
+947,59,2025-02-20,Product Inquiry,Email,4,Escalated
+948,286,2025-02-27,Complaint,Phone,5,Pending
+949,127,2025-12-11,Product Inquiry,Live Chat,3,Resolved
+950,266,2025-03-14,Product Inquiry,Phone,3,Pending
+951,105,2026-11-21,Technical Support,Social Media,5,Escalated
+952,51,2026-11-20,Refund Request,Email,1,Pending
+953,106,2025-12-22,Product Inquiry,Phone,4,Escalated
+954,136,2025-08-21,Refund Request,Email,1,Resolved
+955,143,2025-05-29,General Feedback,Email,3,Pending
+956,46,2025-02-28,General Feedback,Social Media,3,Pending
+957,57,2026-11-29,Refund Request,Phone,5,Pending
+958,15,2025-04-20,Product Inquiry,Email,1,Escalated
+959,61,2025-12-15,Complaint,Social Media,3,Resolved
+960,138,2026-09-19,Complaint,Live Chat,2,Escalated
+961,284,2025-07-13,General Feedback,Email,5,Escalated
+962,32,2026-07-19,Refund Request,Email,2,Escalated
+963,285,2026-07-14,Product Inquiry,Email,1,Escalated
+964,243,2026-03-05,Product Inquiry,Social Media,5,Resolved
+965,129,2026-08-04,Complaint,Email,5,Resolved
+966,81,2026-01-15,Refund Request,Live Chat,2,Escalated
+967,25,2025-05-01,Product Inquiry,Live Chat,4,Pending
+968,95,2026-11-26,Product Inquiry,Social Media,1,Escalated
+969,284,2025-08-16,General Feedback,Social Media,3,Escalated
+970,53,2026-11-11,General Feedback,Live Chat,2,Pending
+971,234,2026-10-05,Complaint,Social Media,5,Resolved
+972,81,2025-02-10,Technical Support,Social Media,4,Pending
+973,150,2026-08-31,General Feedback,Live Chat,3,Escalated
+974,38,2025-04-23,Product Inquiry,Live Chat,5,Resolved
+975,257,2026-03-04,Product Inquiry,Email,4,Escalated
+976,242,2026-05-19,Technical Support,Social Media,4,Pending
+977,146,2025-12-04,Complaint,Email,3,Escalated
+978,246,2025-01-05,General Feedback,Social Media,4,Escalated
+979,111,2026-09-01,Refund Request,Social Media,3,Escalated
+980,121,2025-07-10,Technical Support,Phone,3,Resolved
+981,97,2025-09-28,Technical Support,Live Chat,3,Resolved
+982,222,2026-09-10,Technical Support,Phone,5,Resolved
+983,122,2025-02-07,Complaint,Social Media,1,Resolved
+984,169,2026-01-04,Technical Support,Email,5,Resolved
+985,256,2026-09-15,Product Inquiry,Social Media,5,Pending
+986,199,2025-04-22,Complaint,Social Media,1,Resolved
+987,55,2026-05-22,Refund Request,Email,5,Pending
+988,31,2026-01-05,Complaint,Live Chat,4,Escalated
+989,28,2026-09-26,Complaint,Phone,2,Pending
+990,29,2026-09-08,Complaint,Email,4,Escalated
+991,201,2025-08-04,Product Inquiry,Phone,4,Resolved
+992,122,2025-04-02,Complaint,Email,3,Escalated
+993,300,2025-11-03,Refund Request,Social Media,3,Resolved
+994,81,2025-02-01,Refund Request,Social Media,2,Pending
+995,85,2026-10-31,General Feedback,Social Media,3,Escalated
+996,284,2026-09-01,Product Inquiry,Social Media,3,Resolved
+997,99,2026-07-17,General Feedback,Phone,1,Pending
+998,236,2026-11-26,Complaint,Social Media,1,Resolved
+999,251,2025-03-11,Complaint,Live Chat,3,Resolved
+1000,229,2025-10-18,Product Inquiry,Live Chat,5,Escalated
+1001,157,2025-08-05,General Feedback,Social Media,4,Escalated
+1002,83,2026-11-30,Product Inquiry,Email,2,Pending
+1003,56,2025-06-27,Product Inquiry,Social Media,4,Resolved
+1004,180,2025-01-21,Complaint,Social Media,4,Resolved
+1005,227,2025-11-14,Product Inquiry,Email,4,Resolved
+1006,21,2025-04-16,Technical Support,Social Media,5,Pending
+1007,257,2026-06-05,Technical Support,Social Media,4,Pending
+1008,95,2026-11-25,Complaint,Phone,1,Pending
+1009,10,2026-11-03,Complaint,Live Chat,3,Escalated
+1010,252,2025-01-12,Refund Request,Live Chat,4,Resolved
+1011,170,2026-09-06,Refund Request,Email,1,Pending
+1012,169,2026-07-27,Refund Request,Phone,5,Escalated
+1013,72,2025-07-26,Refund Request,Email,1,Escalated
+1014,267,2025-01-14,Complaint,Phone,3,Resolved
+1015,123,2025-09-07,General Feedback,Social Media,4,Pending
+1016,81,2026-11-16,Product Inquiry,Email,5,Resolved
+1017,54,2025-10-19,Product Inquiry,Email,3,Pending
+1018,101,2025-11-08,Technical Support,Email,5,Escalated
+1019,67,2026-09-24,General Feedback,Social Media,1,Resolved
+1020,270,2026-06-23,General Feedback,Phone,3,Escalated
+1021,15,2026-02-27,Technical Support,Phone,5,Escalated
+1022,175,2025-01-03,Product Inquiry,Email,1,Resolved
+1023,195,2025-05-29,Refund Request,Social Media,5,Escalated
+1024,85,2026-03-10,General Feedback,Social Media,1,Resolved
+1025,43,2025-07-02,General Feedback,Phone,4,Escalated
+1026,189,2025-08-12,Product Inquiry,Phone,1,Escalated
+1027,38,2025-03-01,General Feedback,Social Media,3,Escalated
+1028,2,2025-08-21,Product Inquiry,Live Chat,5,Pending
+1029,2,2025-03-09,Product Inquiry,Email,2,Escalated
+1030,170,2025-03-24,Technical Support,Email,4,Escalated
+1031,215,2025-10-31,General Feedback,Email,5,Resolved
+1032,65,2026-05-12,General Feedback,Email,3,Resolved
+1033,126,2025-12-07,Technical Support,Live Chat,3,Pending
+1034,225,2026-09-26,Technical Support,Social Media,5,Resolved
+1035,213,2025-05-08,Complaint,Phone,5,Escalated
+1036,220,2026-03-12,Complaint,Social Media,3,Escalated
+1037,49,2025-12-02,General Feedback,Live Chat,4,Escalated
+1038,126,2025-05-05,Technical Support,Social Media,4,Pending
+1039,283,2026-06-26,Refund Request,Phone,3,Pending
+1040,294,2025-05-20,Complaint,Social Media,4,Pending
+1041,126,2026-11-20,Product Inquiry,Live Chat,5,Resolved
+1042,25,2026-05-25,Complaint,Social Media,2,Escalated
+1043,34,2025-06-11,Refund Request,Phone,1,Resolved
+1044,219,2025-01-09,Refund Request,Social Media,1,Escalated
+1045,154,2026-06-02,Technical Support,Phone,5,Escalated
+1046,60,2026-09-08,General Feedback,Email,1,Resolved
+1047,215,2025-06-29,Product Inquiry,Phone,3,Resolved
+1048,288,2026-06-15,General Feedback,Live Chat,1,Pending
+1049,242,2025-10-26,Complaint,Phone,4,Escalated
+1050,189,2025-12-04,Refund Request,Live Chat,4,Resolved
+1051,268,2026-02-24,General Feedback,Email,4,Resolved
+1052,65,2026-07-30,Technical Support,Social Media,5,Pending
+1053,187,2026-09-17,Complaint,Social Media,3,Resolved
+1054,46,2026-07-24,Technical Support,Phone,4,Resolved
+1055,59,2025-11-08,Refund Request,Live Chat,2,Resolved
+1056,200,2025-10-16,Refund Request,Social Media,4,Resolved
+1057,187,2025-02-05,Refund Request,Live Chat,2,Resolved
+1058,139,2026-05-20,Technical Support,Live Chat,2,Escalated
+1059,200,2026-05-17,Technical Support,Phone,2,Pending
+1060,280,2026-09-24,Product Inquiry,Live Chat,2,Resolved
+1061,136,2025-03-19,Product Inquiry,Phone,4,Resolved
+1062,17,2026-04-27,General Feedback,Email,4,Escalated
+1063,179,2026-01-04,Technical Support,Email,2,Resolved
+1064,202,2026-01-14,Complaint,Email,2,Resolved
+1065,229,2025-12-08,Refund Request,Live Chat,4,Resolved
+1066,199,2025-12-06,Complaint,Email,1,Pending
+1067,200,2026-03-27,Refund Request,Live Chat,5,Escalated
+1068,116,2025-02-14,Technical Support,Social Media,5,Resolved
+1069,119,2025-12-19,Product Inquiry,Phone,5,Escalated
+1070,7,2025-04-27,Complaint,Live Chat,3,Escalated
+1071,99,2025-08-27,Complaint,Live Chat,3,Pending
+1072,216,2025-07-08,Refund Request,Live Chat,3,Escalated
+1073,212,2025-08-23,General Feedback,Email,2,Resolved
+1074,38,2025-05-17,Refund Request,Live Chat,2,Pending
+1075,227,2026-11-08,Refund Request,Email,5,Escalated
+1076,148,2026-01-14,Refund Request,Live Chat,3,Pending
+1077,258,2025-04-11,General Feedback,Social Media,2,Escalated
+1078,56,2026-10-03,General Feedback,Live Chat,2,Pending
+1079,156,2025-05-22,Product Inquiry,Email,1,Pending
+1080,291,2026-11-21,General Feedback,Social Media,4,Pending
+1081,169,2026-05-20,General Feedback,Social Media,2,Resolved
+1082,282,2025-09-18,Technical Support,Phone,2,Escalated
+1083,286,2026-09-08,Technical Support,Phone,5,Pending
+1084,178,2025-04-27,Technical Support,Phone,4,Pending
+1085,77,2025-02-07,Refund Request,Live Chat,1,Pending
+1086,280,2026-07-12,Refund Request,Email,4,Resolved
+1087,246,2026-10-18,General Feedback,Social Media,2,Escalated
+1088,212,2025-02-20,Complaint,Email,3,Resolved
+1089,4,2025-12-10,General Feedback,Email,2,Escalated
+1090,223,2026-07-26,Technical Support,Live Chat,2,Pending
+1091,91,2025-03-27,Complaint,Phone,5,Resolved
+1092,287,2025-12-16,Product Inquiry,Email,5,Pending
+1093,111,2026-02-13,Refund Request,Social Media,5,Escalated
+1094,249,2026-07-09,Refund Request,Social Media,1,Escalated
+1095,185,2026-09-27,Technical Support,Email,3,Pending
+1096,271,2026-07-03,Refund Request,Phone,1,Escalated
+1097,300,2025-09-22,Complaint,Live Chat,4,Pending
+1098,160,2026-11-21,Refund Request,Phone,5,Escalated
+1099,100,2026-06-01,Technical Support,Email,5,Escalated
+1100,118,2026-01-29,Refund Request,Social Media,1,Escalated
+1101,291,2026-11-18,Complaint,Live Chat,4,Resolved
+1102,34,2026-03-28,Refund Request,Email,2,Resolved
+1103,149,2026-06-10,Refund Request,Live Chat,3,Pending
+1104,253,2025-01-17,Product Inquiry,Live Chat,2,Resolved
+1105,204,2025-04-21,General Feedback,Social Media,4,Escalated
+1106,210,2026-01-13,Complaint,Social Media,2,Resolved
+1107,271,2026-02-27,Refund Request,Live Chat,3,Escalated
+1108,41,2026-03-01,Complaint,Social Media,4,Escalated
+1109,121,2025-06-07,Product Inquiry,Social Media,3,Resolved
+1110,300,2025-04-05,Technical Support,Phone,3,Pending
+1111,296,2026-01-16,Product Inquiry,Social Media,3,Escalated
+1112,295,2025-05-04,Refund Request,Phone,1,Resolved
+1113,234,2026-05-11,Technical Support,Phone,4,Resolved
+1114,201,2025-06-09,Refund Request,Live Chat,3,Pending
+1115,4,2026-11-26,General Feedback,Live Chat,4,Resolved
+1116,11,2026-05-12,Product Inquiry,Email,5,Escalated
+1117,228,2025-08-08,Refund Request,Live Chat,3,Resolved
+1118,108,2026-08-06,Refund Request,Phone,3,Resolved
+1119,9,2025-06-19,Technical Support,Social Media,1,Escalated
+1120,117,2025-05-14,Refund Request,Live Chat,4,Escalated
+1121,45,2026-02-19,Refund Request,Social Media,5,Resolved
+1122,30,2026-06-29,Complaint,Phone,2,Resolved
+1123,119,2025-07-21,Product Inquiry,Email,3,Resolved
+1124,44,2026-02-16,Technical Support,Live Chat,1,Escalated
+1125,248,2025-01-08,General Feedback,Phone,5,Pending
+1126,80,2026-07-01,Complaint,Phone,5,Escalated
+1127,65,2025-04-12,Refund Request,Social Media,2,Resolved
+1128,197,2026-07-09,Product Inquiry,Phone,4,Pending
+1129,138,2025-04-26,Technical Support,Live Chat,3,Resolved
+1130,108,2026-01-24,Refund Request,Email,4,Escalated
+1131,185,2025-06-17,Complaint,Email,5,Pending
+1132,196,2026-05-08,Product Inquiry,Social Media,2,Resolved
+1133,194,2025-06-30,Complaint,Email,3,Escalated
+1134,280,2025-06-13,Refund Request,Phone,3,Escalated
+1135,76,2026-11-16,General Feedback,Live Chat,5,Resolved
+1136,7,2025-07-20,Product Inquiry,Social Media,4,Pending
+1137,113,2025-11-20,Refund Request,Phone,5,Escalated
+1138,213,2026-09-15,General Feedback,Email,4,Escalated
+1139,83,2025-10-21,General Feedback,Live Chat,1,Escalated
+1140,246,2026-11-29,Technical Support,Phone,5,Pending
+1141,45,2025-09-30,Complaint,Social Media,4,Pending
+1142,33,2026-11-18,Complaint,Live Chat,2,Pending
+1143,90,2025-09-29,Product Inquiry,Phone,4,Resolved
+1144,210,2025-03-24,General Feedback,Social Media,4,Escalated
+1145,191,2025-08-20,Product Inquiry,Email,1,Escalated
+1146,172,2025-07-15,General Feedback,Live Chat,4,Escalated
+1147,43,2026-10-19,General Feedback,Live Chat,5,Pending
+1148,179,2025-07-21,Refund Request,Phone,2,Resolved
+1149,146,2025-08-12,Complaint,Live Chat,5,Resolved
+1150,287,2025-07-11,Product Inquiry,Social Media,3,Resolved
+1151,155,2026-07-24,Technical Support,Social Media,1,Resolved
+1152,120,2025-11-24,Complaint,Live Chat,1,Pending
+1153,69,2026-07-09,Product Inquiry,Email,3,Escalated
+1154,178,2026-03-16,Refund Request,Email,4,Resolved
+1155,217,2026-07-27,Technical Support,Social Media,3,Escalated
+1156,134,2026-03-17,Technical Support,Phone,3,Resolved
+1157,7,2025-08-16,Product Inquiry,Phone,3,Pending
+1158,13,2025-08-24,Technical Support,Live Chat,1,Escalated
+1159,33,2025-09-20,Complaint,Email,3,Escalated
+1160,280,2025-11-01,Technical Support,Live Chat,2,Resolved
+1161,297,2025-04-04,Product Inquiry,Email,4,Escalated
+1162,235,2025-03-10,Technical Support,Social Media,2,Escalated
+1163,188,2025-05-08,Product Inquiry,Live Chat,2,Pending
+1164,91,2026-02-26,Complaint,Social Media,5,Resolved
+1165,19,2025-03-19,Technical Support,Email,4,Escalated
+1166,182,2025-11-09,General Feedback,Live Chat,5,Resolved
+1167,3,2025-03-08,Complaint,Social Media,1,Resolved
+1168,268,2026-02-12,Technical Support,Social Media,3,Pending
+1169,111,2026-01-28,Refund Request,Email,2,Resolved
+1170,72,2026-03-02,Technical Support,Email,2,Resolved
+1171,180,2026-10-08,Technical Support,Phone,1,Pending
+1172,80,2025-01-28,Complaint,Social Media,2,Resolved
+1173,10,2025-07-31,Product Inquiry,Email,1,Escalated
+1174,82,2026-04-05,Complaint,Social Media,2,Pending
+1175,210,2025-01-17,Refund Request,Social Media,5,Escalated
+1176,239,2025-01-10,Refund Request,Social Media,1,Resolved
+1177,240,2026-06-30,Technical Support,Phone,3,Resolved
+1178,5,2026-11-06,Technical Support,Email,3,Escalated
+1179,259,2025-09-28,Product Inquiry,Social Media,5,Pending
+1180,203,2025-02-16,General Feedback,Live Chat,5,Resolved
+1181,62,2025-05-25,Complaint,Social Media,2,Pending
+1182,232,2025-07-13,Product Inquiry,Live Chat,3,Pending
+1183,12,2026-02-20,General Feedback,Social Media,1,Escalated
+1184,130,2026-03-12,Technical Support,Phone,3,Escalated
+1185,287,2026-02-27,Complaint,Live Chat,3,Escalated
+1186,8,2026-09-30,Refund Request,Email,3,Escalated
+1187,67,2025-04-25,Complaint,Live Chat,1,Pending
+1188,151,2025-04-08,Technical Support,Social Media,4,Pending
+1189,11,2025-11-24,Product Inquiry,Email,3,Pending
+1190,168,2026-04-23,Product Inquiry,Social Media,5,Escalated
+1191,259,2025-12-25,Refund Request,Live Chat,1,Escalated
+1192,121,2025-04-04,Product Inquiry,Live Chat,1,Escalated
+1193,276,2025-06-07,Product Inquiry,Social Media,3,Resolved
+1194,163,2025-09-10,General Feedback,Social Media,3,Resolved
+1195,57,2025-01-16,General Feedback,Social Media,5,Escalated
+1196,138,2026-08-24,Technical Support,Live Chat,1,Pending
+1197,32,2026-05-03,Technical Support,Email,2,Resolved
+1198,138,2025-12-03,Technical Support,Phone,3,Escalated
+1199,246,2026-02-28,Technical Support,Phone,2,Escalated
+1200,81,2026-11-16,General Feedback,Phone,4,Pending

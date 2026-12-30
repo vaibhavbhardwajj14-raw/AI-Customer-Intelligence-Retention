@@ -1,0 +1,1501 @@
+order_id,customer_id,order_date,order_status,sales_channel
+1,1,2025-04-16,Delivered,Marketplace
+2,2,2025-05-28,Delivered,Website
+3,3,2025-03-13,Delivered,Store
+4,4,2025-09-21,Delivered,Marketplace
+5,5,2026-05-03,Cancelled,Marketplace
+6,6,2026-03-19,Delivered,Website
+7,7,2026-02-26,Delivered,Marketplace
+8,8,2025-03-05,Delivered,Mobile App
+9,9,2025-07-06,Cancelled,Mobile App
+10,10,2025-06-19,Delivered,Marketplace
+11,11,2026-09-09,Delivered,Website
+12,12,2025-10-10,Delivered,Store
+13,13,2026-09-30,Delivered,Mobile App
+14,14,2025-03-06,Delivered,Marketplace
+15,15,2026-01-20,Cancelled,Mobile App
+16,16,2025-03-30,Delivered,Store
+17,17,2025-06-11,Delivered,Website
+18,18,2026-09-15,Cancelled,Mobile App
+19,19,2026-10-14,Delivered,Store
+20,20,2025-07-29,Delivered,Store
+21,21,2026-01-09,Cancelled,Marketplace
+22,22,2026-04-20,Delivered,Mobile App
+23,23,2025-01-28,Cancelled,Mobile App
+24,24,2026-05-15,Delivered,Mobile App
+25,25,2026-05-26,Cancelled,Website
+26,26,2026-01-13,Delivered,Store
+27,27,2025-07-22,Cancelled,Marketplace
+28,28,2025-03-22,Cancelled,Marketplace
+29,29,2025-01-25,Delivered,Marketplace
+30,30,2026-02-16,Cancelled,Mobile App
+31,31,2025-11-28,Delivered,Marketplace
+32,32,2025-04-27,Delivered,Website
+33,33,2025-05-24,Delivered,Mobile App
+34,34,2025-08-04,Delivered,Website
+35,35,2025-04-29,Delivered,Mobile App
+36,36,2025-08-13,Delivered,Website
+37,37,2025-06-29,Delivered,Store
+38,38,2026-08-26,Delivered,Website
+39,39,2025-01-30,Delivered,Mobile App
+40,40,2026-06-11,Delivered,Mobile App
+41,41,2025-12-07,Delivered,Marketplace
+42,42,2026-10-16,Cancelled,Store
+43,43,2026-04-25,Cancelled,Mobile App
+44,44,2026-11-24,Delivered,Mobile App
+45,45,2026-08-12,Cancelled,Website
+46,46,2025-01-24,Cancelled,Store
+47,47,2025-11-12,Cancelled,Mobile App
+48,48,2026-06-04,Delivered,Store
+49,49,2026-11-26,Cancelled,Store
+50,50,2025-04-06,Cancelled,Website
+51,51,2025-09-20,Delivered,Store
+52,52,2026-11-09,Delivered,Store
+53,53,2025-05-06,Delivered,Website
+54,54,2026-08-07,Delivered,Mobile App
+55,55,2025-10-17,Delivered,Website
+56,56,2025-06-30,Cancelled,Store
+57,57,2026-01-08,Delivered,Mobile App
+58,58,2025-06-26,Cancelled,Mobile App
+59,59,2026-08-17,Delivered,Store
+60,60,2025-08-08,Delivered,Marketplace
+61,61,2025-08-02,Delivered,Store
+62,62,2026-06-02,Delivered,Store
+63,63,2026-06-26,Delivered,Mobile App
+64,64,2025-11-17,Delivered,Website
+65,65,2025-02-11,Delivered,Website
+66,66,2025-09-20,Cancelled,Website
+67,67,2025-11-22,Delivered,Mobile App
+68,68,2025-03-19,Cancelled,Marketplace
+69,69,2025-07-26,Delivered,Store
+70,70,2026-01-16,Cancelled,Store
+71,71,2025-09-23,Delivered,Mobile App
+72,72,2026-10-20,Delivered,Marketplace
+73,73,2025-08-23,Delivered,Website
+74,74,2025-10-28,Cancelled,Store
+75,75,2026-01-17,Delivered,Marketplace
+76,76,2025-03-19,Delivered,Mobile App
+77,77,2025-05-20,Delivered,Store
+78,78,2026-08-17,Cancelled,Mobile App
+79,79,2026-03-28,Delivered,Marketplace
+80,80,2026-05-27,Delivered,Marketplace
+81,81,2026-03-07,Delivered,Marketplace
+82,82,2025-05-14,Cancelled,Website
+83,83,2026-06-16,Delivered,Website
+84,84,2025-10-21,Delivered,Marketplace
+85,85,2026-03-25,Delivered,Marketplace
+86,86,2025-11-14,Cancelled,Website
+87,87,2026-04-27,Delivered,Marketplace
+88,88,2025-04-05,Cancelled,Mobile App
+89,89,2025-08-10,Delivered,Marketplace
+90,90,2026-11-13,Delivered,Marketplace
+91,91,2026-11-05,Delivered,Mobile App
+92,92,2025-02-20,Returned,Website
+93,93,2025-07-29,Cancelled,Mobile App
+94,94,2025-06-13,Delivered,Store
+95,95,2026-04-09,Cancelled,Store
+96,96,2025-07-25,Delivered,Marketplace
+97,97,2025-12-31,Delivered,Store
+98,98,2026-04-13,Delivered,Mobile App
+99,99,2026-08-02,Cancelled,Website
+100,100,2026-11-08,Delivered,Mobile App
+101,101,2025-01-06,Cancelled,Marketplace
+102,102,2026-06-12,Cancelled,Marketplace
+103,103,2025-09-06,Delivered,Mobile App
+104,104,2025-12-22,Cancelled,Website
+105,105,2025-08-23,Delivered,Mobile App
+106,106,2026-09-02,Cancelled,Marketplace
+107,107,2025-05-19,Cancelled,Website
+108,108,2025-11-16,Delivered,Mobile App
+109,109,2026-06-14,Cancelled,Website
+110,110,2026-04-03,Cancelled,Mobile App
+111,111,2026-02-05,Delivered,Website
+112,112,2025-12-16,Delivered,Marketplace
+113,113,2026-10-08,Delivered,Website
+114,114,2025-10-06,Delivered,Website
+115,115,2025-08-14,Delivered,Website
+116,116,2025-10-08,Delivered,Mobile App
+117,117,2025-09-07,Delivered,Website
+118,118,2025-11-14,Cancelled,Marketplace
+119,119,2025-10-24,Cancelled,Mobile App
+120,120,2025-09-11,Cancelled,Store
+121,121,2025-05-05,Delivered,Website
+122,122,2026-05-12,Cancelled,Marketplace
+123,123,2026-05-12,Delivered,Mobile App
+124,124,2025-10-31,Cancelled,Marketplace
+125,125,2026-01-30,Delivered,Website
+126,126,2026-02-26,Delivered,Website
+127,127,2025-02-15,Delivered,Store
+128,128,2025-01-07,Delivered,Store
+129,129,2025-12-28,Delivered,Marketplace
+130,130,2026-10-31,Delivered,Mobile App
+131,131,2026-09-20,Cancelled,Store
+132,132,2026-06-11,Delivered,Mobile App
+133,133,2026-08-11,Delivered,Mobile App
+134,134,2026-01-20,Delivered,Website
+135,135,2026-11-10,Delivered,Store
+136,136,2026-09-07,Delivered,Store
+137,137,2026-10-27,Cancelled,Marketplace
+138,138,2025-06-12,Delivered,Marketplace
+139,139,2026-09-09,Delivered,Store
+140,140,2025-08-10,Delivered,Mobile App
+141,141,2025-10-03,Delivered,Mobile App
+142,142,2025-11-12,Delivered,Store
+143,143,2025-09-15,Delivered,Mobile App
+144,144,2026-06-23,Delivered,Marketplace
+145,145,2026-08-27,Delivered,Mobile App
+146,146,2026-06-13,Delivered,Store
+147,147,2025-11-13,Delivered,Store
+148,148,2026-06-27,Returned,Mobile App
+149,149,2026-06-16,Cancelled,Website
+150,150,2025-12-03,Delivered,Marketplace
+151,151,2026-11-29,Delivered,Website
+152,152,2026-10-13,Delivered,Mobile App
+153,153,2025-01-12,Delivered,Mobile App
+154,154,2026-10-14,Cancelled,Mobile App
+155,155,2025-06-13,Returned,Store
+156,156,2026-08-08,Delivered,Mobile App
+157,157,2026-10-28,Cancelled,Store
+158,158,2025-03-21,Returned,Website
+159,159,2025-07-15,Delivered,Store
+160,160,2025-06-23,Delivered,Marketplace
+161,161,2025-02-16,Delivered,Website
+162,162,2025-12-10,Delivered,Marketplace
+163,163,2026-04-11,Delivered,Store
+164,164,2026-07-05,Delivered,Mobile App
+165,165,2025-11-02,Delivered,Store
+166,166,2026-04-13,Delivered,Website
+167,167,2025-05-21,Delivered,Marketplace
+168,168,2026-09-09,Delivered,Store
+169,169,2026-07-23,Delivered,Website
+170,170,2026-04-06,Delivered,Store
+171,171,2026-03-10,Delivered,Mobile App
+172,172,2025-08-27,Delivered,Website
+173,173,2025-03-25,Delivered,Store
+174,174,2025-02-03,Cancelled,Website
+175,175,2026-11-07,Delivered,Marketplace
+176,176,2026-08-03,Cancelled,Mobile App
+177,177,2026-11-05,Delivered,Website
+178,178,2026-08-02,Delivered,Website
+179,179,2025-08-07,Delivered,Mobile App
+180,180,2025-07-03,Delivered,Store
+181,181,2025-12-14,Delivered,Store
+182,182,2025-10-01,Delivered,Website
+183,183,2025-01-16,Delivered,Store
+184,184,2026-04-23,Delivered,Mobile App
+185,185,2025-02-18,Delivered,Marketplace
+186,186,2026-02-19,Delivered,Mobile App
+187,187,2025-04-24,Delivered,Store
+188,188,2026-08-21,Delivered,Marketplace
+189,189,2026-11-22,Delivered,Mobile App
+190,190,2025-11-11,Delivered,Website
+191,191,2026-10-23,Cancelled,Store
+192,192,2025-02-26,Delivered,Store
+193,193,2025-07-26,Cancelled,Marketplace
+194,194,2025-01-08,Cancelled,Website
+195,195,2025-05-07,Cancelled,Mobile App
+196,196,2026-01-30,Delivered,Website
+197,197,2025-11-12,Delivered,Marketplace
+198,198,2025-02-12,Delivered,Website
+199,199,2026-10-25,Delivered,Store
+200,200,2025-08-25,Delivered,Marketplace
+201,201,2025-09-21,Delivered,Mobile App
+202,202,2025-09-10,Delivered,Store
+203,203,2025-09-11,Delivered,Website
+204,204,2026-04-10,Delivered,Marketplace
+205,205,2026-05-02,Returned,Mobile App
+206,206,2026-05-18,Delivered,Marketplace
+207,207,2026-06-21,Delivered,Website
+208,208,2026-06-11,Delivered,Website
+209,209,2025-12-08,Delivered,Store
+210,210,2025-05-02,Cancelled,Store
+211,211,2025-08-19,Delivered,Mobile App
+212,212,2025-03-09,Delivered,Marketplace
+213,213,2025-02-19,Cancelled,Website
+214,214,2026-06-10,Cancelled,Marketplace
+215,215,2026-06-05,Cancelled,Marketplace
+216,216,2026-04-27,Delivered,Mobile App
+217,217,2025-06-06,Returned,Mobile App
+218,218,2026-07-05,Delivered,Marketplace
+219,219,2025-04-27,Delivered,Store
+220,220,2026-06-24,Cancelled,Marketplace
+221,221,2025-08-11,Delivered,Website
+222,222,2026-10-26,Delivered,Website
+223,223,2025-06-09,Delivered,Mobile App
+224,224,2025-03-23,Delivered,Mobile App
+225,225,2026-09-13,Delivered,Mobile App
+226,226,2025-08-29,Delivered,Marketplace
+227,227,2025-02-27,Delivered,Store
+228,228,2025-04-22,Cancelled,Marketplace
+229,229,2025-10-30,Delivered,Mobile App
+230,230,2026-05-02,Delivered,Store
+231,231,2026-06-11,Delivered,Marketplace
+232,232,2025-07-17,Cancelled,Website
+233,233,2025-10-05,Cancelled,Website
+234,234,2025-06-19,Cancelled,Mobile App
+235,235,2025-09-18,Cancelled,Marketplace
+236,236,2025-01-27,Cancelled,Website
+237,237,2025-03-31,Delivered,Marketplace
+238,238,2025-03-01,Delivered,Store
+239,239,2026-11-05,Delivered,Store
+240,240,2026-02-26,Cancelled,Website
+241,241,2026-06-22,Delivered,Website
+242,242,2025-11-04,Cancelled,Mobile App
+243,243,2025-02-15,Delivered,Website
+244,244,2026-02-26,Cancelled,Marketplace
+245,245,2026-01-01,Delivered,Website
+246,246,2025-10-20,Delivered,Mobile App
+247,247,2026-03-05,Delivered,Store
+248,248,2025-08-27,Cancelled,Marketplace
+249,249,2025-08-30,Delivered,Store
+250,250,2026-04-24,Delivered,Store
+251,251,2025-07-30,Delivered,Marketplace
+252,252,2026-01-06,Delivered,Marketplace
+253,253,2026-06-17,Delivered,Website
+254,254,2025-10-02,Cancelled,Mobile App
+255,255,2025-10-25,Delivered,Store
+256,256,2026-01-27,Cancelled,Website
+257,257,2026-01-21,Delivered,Mobile App
+258,258,2025-04-30,Cancelled,Marketplace
+259,259,2025-08-04,Delivered,Mobile App
+260,260,2026-09-11,Delivered,Mobile App
+261,261,2026-10-03,Delivered,Store
+262,262,2025-05-12,Cancelled,Mobile App
+263,263,2026-02-21,Delivered,Mobile App
+264,264,2026-03-31,Delivered,Website
+265,265,2026-03-13,Delivered,Marketplace
+266,266,2025-10-26,Delivered,Marketplace
+267,267,2026-01-02,Delivered,Marketplace
+268,268,2025-10-26,Cancelled,Marketplace
+269,269,2025-08-27,Delivered,Marketplace
+270,270,2026-05-05,Delivered,Marketplace
+271,271,2025-12-14,Delivered,Website
+272,272,2026-04-22,Cancelled,Website
+273,273,2026-10-26,Delivered,Store
+274,274,2025-08-12,Delivered,Mobile App
+275,275,2025-05-08,Delivered,Marketplace
+276,276,2025-06-24,Returned,Marketplace
+277,277,2026-09-23,Delivered,Website
+278,278,2026-02-05,Delivered,Store
+279,279,2025-03-26,Cancelled,Website
+280,280,2025-07-27,Delivered,Store
+281,281,2025-11-18,Delivered,Mobile App
+282,282,2025-05-24,Delivered,Website
+283,283,2026-11-25,Delivered,Marketplace
+284,284,2026-08-19,Delivered,Marketplace
+285,285,2025-02-16,Cancelled,Website
+286,286,2025-11-26,Delivered,Marketplace
+287,287,2026-03-09,Delivered,Marketplace
+288,288,2025-11-19,Cancelled,Marketplace
+289,289,2025-03-11,Delivered,Marketplace
+290,290,2025-11-25,Delivered,Store
+291,291,2025-07-10,Cancelled,Website
+292,292,2026-08-15,Delivered,Marketplace
+293,293,2025-01-11,Delivered,Store
+294,294,2026-04-29,Delivered,Store
+295,295,2025-03-20,Delivered,Store
+296,296,2025-11-03,Cancelled,Website
+297,297,2026-05-07,Delivered,Store
+298,298,2025-06-16,Cancelled,Marketplace
+299,299,2026-04-05,Delivered,Mobile App
+300,300,2026-01-01,Cancelled,Store
+301,1,2025-07-15,Cancelled,Website
+302,2,2025-01-28,Cancelled,Mobile App
+303,3,2026-03-03,Delivered,Store
+304,4,2026-11-22,Delivered,Store
+305,5,2025-08-10,Cancelled,Mobile App
+306,6,2025-01-17,Delivered,Mobile App
+307,7,2026-10-20,Delivered,Website
+308,8,2025-12-30,Delivered,Marketplace
+309,9,2025-10-22,Delivered,Mobile App
+310,10,2025-05-25,Delivered,Marketplace
+311,11,2025-08-07,Cancelled,Store
+312,12,2026-09-16,Delivered,Store
+313,13,2025-12-23,Delivered,Store
+314,14,2026-01-25,Cancelled,Mobile App
+315,15,2025-06-22,Delivered,Website
+316,16,2025-03-31,Cancelled,Website
+317,17,2025-02-26,Delivered,Marketplace
+318,18,2026-04-14,Delivered,Website
+319,19,2025-11-02,Delivered,Website
+320,20,2026-04-07,Delivered,Mobile App
+321,21,2026-06-02,Delivered,Website
+322,22,2025-04-18,Delivered,Store
+323,23,2025-07-24,Delivered,Mobile App
+324,24,2025-03-12,Delivered,Marketplace
+325,25,2026-02-03,Cancelled,Website
+326,26,2025-02-17,Delivered,Mobile App
+327,27,2026-06-09,Delivered,Website
+328,28,2026-02-04,Delivered,Mobile App
+329,29,2026-01-01,Delivered,Marketplace
+330,30,2026-04-16,Cancelled,Store
+331,31,2025-04-02,Delivered,Website
+332,32,2025-06-05,Delivered,Mobile App
+333,33,2026-09-03,Delivered,Website
+334,34,2026-11-09,Delivered,Marketplace
+335,35,2025-09-17,Delivered,Mobile App
+336,36,2025-02-19,Delivered,Marketplace
+337,37,2025-09-22,Cancelled,Mobile App
+338,38,2026-09-16,Delivered,Website
+339,39,2026-05-16,Delivered,Marketplace
+340,40,2026-07-10,Delivered,Mobile App
+341,41,2026-08-19,Delivered,Marketplace
+342,42,2026-01-14,Delivered,Store
+343,43,2026-11-22,Delivered,Mobile App
+344,44,2025-10-22,Delivered,Marketplace
+345,45,2026-07-30,Delivered,Marketplace
+346,46,2025-06-17,Delivered,Marketplace
+347,47,2026-10-30,Cancelled,Mobile App
+348,48,2025-01-11,Delivered,Website
+349,49,2025-10-22,Delivered,Mobile App
+350,50,2025-01-10,Delivered,Website
+351,51,2026-08-18,Delivered,Website
+352,52,2025-02-07,Returned,Store
+353,53,2025-11-03,Delivered,Website
+354,54,2026-08-07,Cancelled,Marketplace
+355,55,2026-07-09,Delivered,Marketplace
+356,56,2026-06-06,Cancelled,Mobile App
+357,57,2026-06-27,Delivered,Marketplace
+358,58,2026-05-19,Delivered,Marketplace
+359,59,2026-01-27,Delivered,Store
+360,60,2025-09-02,Cancelled,Mobile App
+361,61,2025-06-26,Delivered,Store
+362,62,2026-03-15,Delivered,Mobile App
+363,63,2026-08-17,Delivered,Website
+364,64,2025-07-07,Delivered,Mobile App
+365,65,2026-09-26,Cancelled,Mobile App
+366,66,2025-11-02,Cancelled,Mobile App
+367,67,2026-03-30,Delivered,Mobile App
+368,68,2026-11-03,Delivered,Marketplace
+369,69,2026-10-03,Delivered,Marketplace
+370,70,2025-12-03,Delivered,Store
+371,71,2025-02-23,Cancelled,Marketplace
+372,72,2026-02-25,Delivered,Website
+373,73,2025-08-05,Delivered,Marketplace
+374,74,2025-01-26,Delivered,Store
+375,75,2025-10-13,Cancelled,Marketplace
+376,76,2026-04-24,Delivered,Store
+377,77,2025-10-05,Cancelled,Store
+378,78,2025-08-07,Delivered,Website
+379,79,2025-10-27,Cancelled,Store
+380,80,2026-07-22,Delivered,Marketplace
+381,81,2026-04-14,Pending,Website
+382,82,2026-08-28,Delivered,Marketplace
+383,83,2025-04-18,Cancelled,Website
+384,84,2026-04-28,Delivered,Store
+385,85,2026-09-27,Cancelled,Store
+386,86,2025-04-25,Delivered,Mobile App
+387,87,2025-11-08,Delivered,Website
+388,88,2025-11-19,Delivered,Store
+389,89,2025-09-04,Delivered,Mobile App
+390,90,2026-07-25,Delivered,Marketplace
+391,91,2025-03-11,Delivered,Website
+392,92,2026-11-11,Delivered,Store
+393,93,2025-12-22,Delivered,Marketplace
+394,94,2025-01-13,Delivered,Marketplace
+395,95,2025-08-17,Delivered,Mobile App
+396,96,2025-08-15,Cancelled,Store
+397,97,2026-01-03,Delivered,Mobile App
+398,98,2026-06-15,Delivered,Mobile App
+399,99,2025-03-20,Delivered,Marketplace
+400,100,2026-10-26,Delivered,Store
+401,101,2026-03-14,Delivered,Website
+402,102,2026-08-26,Cancelled,Mobile App
+403,103,2025-04-18,Delivered,Store
+404,104,2025-04-12,Delivered,Website
+405,105,2026-06-27,Delivered,Marketplace
+406,106,2026-08-28,Delivered,Store
+407,107,2025-06-02,Delivered,Store
+408,108,2025-12-22,Cancelled,Mobile App
+409,109,2025-07-20,Delivered,Website
+410,110,2025-02-28,Cancelled,Mobile App
+411,111,2026-10-08,Delivered,Mobile App
+412,112,2025-08-24,Cancelled,Website
+413,113,2026-03-18,Cancelled,Marketplace
+414,114,2025-07-26,Delivered,Marketplace
+415,115,2026-10-25,Delivered,Mobile App
+416,116,2025-07-27,Delivered,Website
+417,117,2026-11-24,Delivered,Marketplace
+418,118,2025-07-22,Delivered,Website
+419,119,2025-10-09,Delivered,Store
+420,120,2025-07-29,Delivered,Website
+421,121,2025-11-29,Delivered,Store
+422,122,2025-09-29,Delivered,Website
+423,123,2026-05-09,Delivered,Marketplace
+424,124,2026-10-22,Cancelled,Marketplace
+425,125,2026-10-09,Delivered,Mobile App
+426,126,2025-01-22,Cancelled,Store
+427,127,2026-01-09,Delivered,Marketplace
+428,128,2026-11-08,Delivered,Mobile App
+429,129,2026-02-10,Delivered,Store
+430,130,2026-03-07,Delivered,Marketplace
+431,131,2026-03-28,Cancelled,Store
+432,132,2025-09-07,Delivered,Store
+433,133,2025-01-08,Cancelled,Store
+434,134,2025-07-31,Delivered,Store
+435,135,2026-07-01,Delivered,Website
+436,136,2025-10-26,Cancelled,Marketplace
+437,137,2025-12-02,Delivered,Marketplace
+438,138,2025-01-17,Delivered,Mobile App
+439,139,2025-03-01,Cancelled,Mobile App
+440,140,2025-12-17,Cancelled,Website
+441,141,2025-04-22,Delivered,Website
+442,142,2025-01-18,Delivered,Marketplace
+443,143,2026-06-12,Cancelled,Website
+444,144,2026-02-02,Cancelled,Website
+445,145,2025-10-10,Delivered,Store
+446,146,2026-08-07,Delivered,Mobile App
+447,147,2026-05-22,Delivered,Mobile App
+448,148,2026-02-19,Returned,Marketplace
+449,149,2025-11-11,Cancelled,Store
+450,150,2026-01-11,Cancelled,Mobile App
+451,151,2026-10-26,Delivered,Website
+452,152,2026-03-22,Delivered,Marketplace
+453,153,2026-08-05,Delivered,Website
+454,154,2025-05-03,Delivered,Store
+455,155,2026-10-18,Delivered,Marketplace
+456,156,2026-06-18,Cancelled,Mobile App
+457,157,2026-11-29,Delivered,Marketplace
+458,158,2026-11-30,Cancelled,Mobile App
+459,159,2026-10-18,Cancelled,Store
+460,160,2026-03-18,Delivered,Mobile App
+461,161,2025-06-21,Cancelled,Website
+462,162,2025-11-19,Delivered,Mobile App
+463,163,2025-02-09,Delivered,Store
+464,164,2026-09-26,Delivered,Store
+465,165,2026-04-03,Delivered,Website
+466,166,2025-08-03,Cancelled,Website
+467,167,2026-09-25,Delivered,Mobile App
+468,168,2026-11-20,Delivered,Store
+469,169,2025-04-22,Delivered,Marketplace
+470,170,2026-10-22,Delivered,Mobile App
+471,171,2025-12-10,Delivered,Marketplace
+472,172,2025-04-18,Delivered,Marketplace
+473,173,2026-03-22,Cancelled,Mobile App
+474,174,2025-12-30,Delivered,Store
+475,175,2025-03-28,Delivered,Marketplace
+476,176,2025-03-27,Delivered,Mobile App
+477,177,2026-10-05,Delivered,Marketplace
+478,178,2025-01-23,Cancelled,Mobile App
+479,179,2025-09-24,Cancelled,Website
+480,180,2026-03-08,Cancelled,Marketplace
+481,181,2025-08-27,Delivered,Marketplace
+482,182,2025-01-03,Delivered,Store
+483,183,2025-10-19,Delivered,Store
+484,184,2026-07-19,Delivered,Store
+485,185,2026-01-03,Delivered,Website
+486,186,2026-01-29,Delivered,Mobile App
+487,187,2025-02-06,Delivered,Marketplace
+488,188,2026-04-23,Delivered,Marketplace
+489,189,2026-05-12,Returned,Mobile App
+490,190,2025-11-03,Cancelled,Store
+491,191,2026-09-13,Cancelled,Marketplace
+492,192,2026-09-08,Delivered,Marketplace
+493,193,2026-03-25,Delivered,Mobile App
+494,194,2025-07-07,Delivered,Marketplace
+495,195,2026-02-02,Cancelled,Marketplace
+496,196,2026-01-07,Delivered,Mobile App
+497,197,2026-10-25,Cancelled,Website
+498,198,2026-05-29,Delivered,Store
+499,199,2026-04-25,Cancelled,Store
+500,200,2025-04-02,Returned,Website
+501,201,2025-08-07,Cancelled,Website
+502,202,2025-02-03,Delivered,Store
+503,203,2025-06-23,Delivered,Marketplace
+504,204,2026-01-24,Cancelled,Mobile App
+505,205,2025-06-15,Delivered,Website
+506,206,2025-03-29,Delivered,Marketplace
+507,207,2025-03-09,Delivered,Store
+508,208,2025-12-02,Delivered,Website
+509,209,2025-01-30,Delivered,Mobile App
+510,210,2025-11-14,Cancelled,Mobile App
+511,211,2025-04-26,Delivered,Marketplace
+512,212,2026-07-18,Delivered,Marketplace
+513,213,2026-11-13,Delivered,Website
+514,214,2025-03-15,Cancelled,Marketplace
+515,215,2025-08-19,Delivered,Mobile App
+516,216,2025-02-10,Cancelled,Marketplace
+517,217,2026-08-26,Delivered,Mobile App
+518,218,2026-05-09,Cancelled,Store
+519,219,2025-04-05,Delivered,Mobile App
+520,220,2026-07-16,Delivered,Website
+521,221,2025-05-26,Cancelled,Website
+522,222,2025-10-13,Delivered,Store
+523,223,2025-08-08,Delivered,Marketplace
+524,224,2025-02-13,Delivered,Mobile App
+525,225,2026-08-03,Cancelled,Store
+526,226,2025-12-11,Delivered,Website
+527,227,2025-08-29,Delivered,Store
+528,228,2025-12-10,Cancelled,Marketplace
+529,229,2025-02-25,Delivered,Mobile App
+530,230,2026-02-22,Delivered,Marketplace
+531,231,2026-07-04,Cancelled,Store
+532,232,2026-10-29,Delivered,Store
+533,233,2025-08-15,Delivered,Marketplace
+534,234,2026-07-05,Delivered,Marketplace
+535,235,2025-07-18,Delivered,Website
+536,236,2025-10-11,Cancelled,Marketplace
+537,237,2025-12-04,Delivered,Store
+538,238,2025-09-09,Delivered,Website
+539,239,2025-01-04,Delivered,Marketplace
+540,240,2026-05-24,Delivered,Store
+541,241,2026-09-02,Delivered,Website
+542,242,2025-06-05,Cancelled,Website
+543,243,2026-08-11,Delivered,Marketplace
+544,244,2025-09-21,Delivered,Marketplace
+545,245,2025-07-25,Delivered,Marketplace
+546,246,2026-11-03,Delivered,Marketplace
+547,247,2025-03-21,Cancelled,Marketplace
+548,248,2025-12-22,Delivered,Website
+549,249,2025-12-15,Returned,Website
+550,250,2026-11-14,Delivered,Website
+551,251,2025-04-17,Delivered,Mobile App
+552,252,2026-01-22,Delivered,Mobile App
+553,253,2025-09-10,Delivered,Mobile App
+554,254,2026-06-24,Delivered,Marketplace
+555,255,2025-12-11,Delivered,Website
+556,256,2025-07-19,Delivered,Store
+557,257,2026-07-27,Delivered,Mobile App
+558,258,2026-08-17,Cancelled,Store
+559,259,2026-07-02,Delivered,Marketplace
+560,260,2025-08-12,Delivered,Store
+561,261,2026-06-22,Delivered,Website
+562,262,2026-03-17,Cancelled,Store
+563,263,2025-11-16,Delivered,Store
+564,264,2026-02-27,Delivered,Marketplace
+565,265,2025-06-16,Returned,Website
+566,266,2026-02-27,Delivered,Website
+567,267,2026-08-30,Delivered,Marketplace
+568,268,2026-10-20,Delivered,Mobile App
+569,269,2026-05-22,Cancelled,Marketplace
+570,270,2026-09-02,Delivered,Marketplace
+571,271,2025-03-27,Cancelled,Mobile App
+572,272,2025-09-13,Delivered,Marketplace
+573,273,2026-04-06,Delivered,Mobile App
+574,274,2025-05-18,Delivered,Marketplace
+575,275,2026-08-05,Delivered,Store
+576,276,2025-08-14,Delivered,Marketplace
+577,277,2026-04-25,Cancelled,Website
+578,278,2026-07-20,Delivered,Website
+579,279,2026-10-18,Delivered,Store
+580,280,2026-01-28,Delivered,Mobile App
+581,281,2026-09-27,Delivered,Mobile App
+582,282,2025-09-20,Delivered,Store
+583,283,2026-05-01,Cancelled,Store
+584,284,2025-03-24,Delivered,Mobile App
+585,285,2026-01-29,Delivered,Store
+586,286,2025-03-04,Cancelled,Store
+587,287,2025-12-10,Delivered,Store
+588,288,2026-07-02,Delivered,Marketplace
+589,289,2025-06-26,Delivered,Store
+590,290,2026-06-29,Cancelled,Website
+591,291,2026-04-14,Delivered,Website
+592,292,2026-02-01,Cancelled,Marketplace
+593,293,2025-12-07,Delivered,Website
+594,294,2025-05-22,Delivered,Marketplace
+595,295,2026-03-14,Delivered,Mobile App
+596,296,2026-06-18,Delivered,Website
+597,297,2025-11-06,Cancelled,Marketplace
+598,298,2025-12-17,Delivered,Marketplace
+599,299,2025-01-29,Delivered,Website
+600,300,2026-07-02,Delivered,Website
+601,1,2025-12-27,Delivered,Website
+602,2,2026-05-16,Cancelled,Marketplace
+603,3,2025-01-24,Returned,Marketplace
+604,4,2025-09-09,Cancelled,Mobile App
+605,5,2025-04-01,Delivered,Website
+606,6,2026-06-11,Delivered,Store
+607,7,2025-07-12,Delivered,Mobile App
+608,8,2025-12-09,Delivered,Store
+609,9,2026-08-28,Delivered,Mobile App
+610,10,2025-07-15,Delivered,Website
+611,11,2026-02-12,Cancelled,Mobile App
+612,12,2026-03-29,Cancelled,Store
+613,13,2026-03-03,Delivered,Marketplace
+614,14,2026-04-30,Delivered,Marketplace
+615,15,2025-04-03,Delivered,Marketplace
+616,16,2025-12-13,Delivered,Website
+617,17,2025-01-14,Delivered,Store
+618,18,2026-01-01,Cancelled,Marketplace
+619,19,2026-11-19,Delivered,Website
+620,20,2025-03-04,Delivered,Marketplace
+621,21,2026-04-25,Delivered,Store
+622,22,2026-09-16,Delivered,Store
+623,23,2026-08-20,Cancelled,Website
+624,24,2026-06-03,Delivered,Marketplace
+625,25,2026-02-26,Cancelled,Website
+626,26,2026-05-13,Delivered,Marketplace
+627,27,2025-01-11,Delivered,Marketplace
+628,28,2026-02-10,Delivered,Mobile App
+629,29,2026-10-28,Delivered,Marketplace
+630,30,2026-04-12,Returned,Website
+631,31,2026-05-09,Delivered,Store
+632,32,2025-07-22,Delivered,Mobile App
+633,33,2026-07-23,Cancelled,Website
+634,34,2026-10-30,Delivered,Website
+635,35,2026-02-04,Cancelled,Store
+636,36,2025-04-22,Cancelled,Store
+637,37,2025-07-21,Cancelled,Store
+638,38,2025-09-16,Delivered,Marketplace
+639,39,2026-08-06,Delivered,Website
+640,40,2026-05-03,Delivered,Marketplace
+641,41,2026-01-31,Delivered,Store
+642,42,2026-05-09,Delivered,Website
+643,43,2026-01-02,Returned,Website
+644,44,2026-10-01,Delivered,Website
+645,45,2026-08-15,Delivered,Store
+646,46,2025-02-12,Delivered,Mobile App
+647,47,2025-09-27,Delivered,Website
+648,48,2025-11-04,Cancelled,Mobile App
+649,49,2025-07-03,Delivered,Store
+650,50,2026-08-06,Delivered,Mobile App
+651,51,2025-09-18,Cancelled,Marketplace
+652,52,2025-04-21,Delivered,Store
+653,53,2026-03-22,Cancelled,Website
+654,54,2025-08-07,Delivered,Store
+655,55,2026-03-09,Delivered,Marketplace
+656,56,2025-03-08,Delivered,Store
+657,57,2025-09-23,Delivered,Store
+658,58,2026-07-12,Cancelled,Mobile App
+659,59,2025-06-19,Delivered,Mobile App
+660,60,2026-11-20,Delivered,Store
+661,61,2025-07-10,Returned,Website
+662,62,2025-04-09,Delivered,Website
+663,63,2026-11-17,Returned,Website
+664,64,2025-04-08,Cancelled,Store
+665,65,2026-03-02,Delivered,Mobile App
+666,66,2025-07-09,Returned,Marketplace
+667,67,2025-09-12,Returned,Marketplace
+668,68,2026-10-21,Delivered,Store
+669,69,2025-07-22,Delivered,Store
+670,70,2025-01-13,Cancelled,Mobile App
+671,71,2026-01-21,Delivered,Store
+672,72,2025-08-16,Delivered,Mobile App
+673,73,2026-06-18,Delivered,Website
+674,74,2025-07-12,Delivered,Mobile App
+675,75,2025-03-29,Delivered,Store
+676,76,2025-12-13,Delivered,Marketplace
+677,77,2025-07-23,Delivered,Mobile App
+678,78,2025-03-10,Delivered,Marketplace
+679,79,2026-01-31,Delivered,Marketplace
+680,80,2026-08-18,Delivered,Mobile App
+681,81,2025-08-25,Delivered,Mobile App
+682,82,2026-06-14,Delivered,Marketplace
+683,83,2026-01-15,Returned,Mobile App
+684,84,2025-01-06,Delivered,Mobile App
+685,85,2026-02-13,Delivered,Store
+686,86,2025-02-23,Delivered,Website
+687,87,2025-12-07,Cancelled,Marketplace
+688,88,2025-06-04,Cancelled,Mobile App
+689,89,2025-02-03,Delivered,Store
+690,90,2025-09-21,Cancelled,Website
+691,91,2026-07-18,Delivered,Website
+692,92,2025-12-06,Delivered,Website
+693,93,2025-04-27,Returned,Store
+694,94,2025-07-23,Cancelled,Mobile App
+695,95,2025-05-21,Delivered,Marketplace
+696,96,2026-10-25,Delivered,Store
+697,97,2025-01-03,Cancelled,Website
+698,98,2025-05-12,Cancelled,Mobile App
+699,99,2026-01-13,Delivered,Marketplace
+700,100,2025-12-17,Delivered,Mobile App
+701,101,2025-06-03,Cancelled,Website
+702,102,2025-12-01,Delivered,Marketplace
+703,103,2026-03-25,Delivered,Marketplace
+704,104,2025-12-16,Delivered,Mobile App
+705,105,2026-07-27,Delivered,Marketplace
+706,106,2026-03-31,Delivered,Marketplace
+707,107,2026-03-15,Delivered,Website
+708,108,2025-12-28,Delivered,Mobile App
+709,109,2025-11-23,Cancelled,Website
+710,110,2026-01-18,Delivered,Marketplace
+711,111,2025-01-31,Cancelled,Store
+712,112,2026-04-13,Delivered,Website
+713,113,2026-02-11,Delivered,Website
+714,114,2026-08-15,Delivered,Store
+715,115,2026-11-12,Delivered,Mobile App
+716,116,2025-02-09,Cancelled,Store
+717,117,2025-09-29,Delivered,Mobile App
+718,118,2026-11-16,Delivered,Store
+719,119,2025-02-12,Delivered,Mobile App
+720,120,2025-02-25,Delivered,Store
+721,121,2025-11-21,Delivered,Marketplace
+722,122,2025-08-06,Delivered,Mobile App
+723,123,2026-02-14,Delivered,Mobile App
+724,124,2026-03-15,Delivered,Store
+725,125,2025-04-25,Delivered,Mobile App
+726,126,2026-11-29,Cancelled,Mobile App
+727,127,2025-01-26,Delivered,Website
+728,128,2025-06-09,Cancelled,Store
+729,129,2025-02-27,Delivered,Store
+730,130,2025-01-05,Cancelled,Website
+731,131,2026-09-18,Delivered,Marketplace
+732,132,2026-05-26,Delivered,Website
+733,133,2026-06-16,Cancelled,Website
+734,134,2025-06-29,Delivered,Marketplace
+735,135,2025-01-19,Delivered,Store
+736,136,2026-02-10,Delivered,Mobile App
+737,137,2026-10-28,Delivered,Marketplace
+738,138,2025-08-08,Delivered,Website
+739,139,2026-05-20,Cancelled,Website
+740,140,2025-06-07,Delivered,Website
+741,141,2025-11-27,Delivered,Website
+742,142,2026-07-03,Cancelled,Marketplace
+743,143,2026-01-18,Delivered,Store
+744,144,2025-08-23,Cancelled,Store
+745,145,2025-07-05,Delivered,Marketplace
+746,146,2025-05-11,Delivered,Store
+747,147,2026-06-19,Delivered,Marketplace
+748,148,2026-08-24,Delivered,Marketplace
+749,149,2025-08-31,Delivered,Store
+750,150,2026-02-17,Delivered,Store
+751,151,2025-10-12,Delivered,Mobile App
+752,152,2026-09-28,Cancelled,Marketplace
+753,153,2025-04-21,Delivered,Store
+754,154,2026-06-04,Delivered,Marketplace
+755,155,2026-07-20,Delivered,Website
+756,156,2025-02-10,Delivered,Website
+757,157,2025-04-28,Delivered,Mobile App
+758,158,2025-03-10,Delivered,Marketplace
+759,159,2026-02-04,Delivered,Marketplace
+760,160,2025-07-12,Delivered,Website
+761,161,2025-04-18,Delivered,Marketplace
+762,162,2025-11-28,Delivered,Website
+763,163,2026-03-07,Cancelled,Website
+764,164,2025-02-05,Delivered,Marketplace
+765,165,2026-07-23,Cancelled,Website
+766,166,2025-06-24,Delivered,Marketplace
+767,167,2026-04-04,Cancelled,Marketplace
+768,168,2025-10-18,Delivered,Mobile App
+769,169,2026-11-04,Delivered,Marketplace
+770,170,2026-05-22,Delivered,Store
+771,171,2025-11-18,Delivered,Store
+772,172,2025-10-09,Delivered,Marketplace
+773,173,2025-11-02,Returned,Store
+774,174,2025-04-27,Cancelled,Website
+775,175,2025-01-02,Delivered,Website
+776,176,2026-11-26,Delivered,Website
+777,177,2026-02-10,Cancelled,Mobile App
+778,178,2026-09-07,Delivered,Marketplace
+779,179,2025-08-18,Delivered,Store
+780,180,2025-08-31,Delivered,Marketplace
+781,181,2025-02-16,Delivered,Website
+782,182,2025-03-29,Delivered,Website
+783,183,2025-12-12,Delivered,Website
+784,184,2026-09-28,Cancelled,Mobile App
+785,185,2025-04-29,Delivered,Mobile App
+786,186,2026-09-09,Delivered,Marketplace
+787,187,2026-04-13,Delivered,Marketplace
+788,188,2025-12-19,Cancelled,Store
+789,189,2026-02-15,Delivered,Mobile App
+790,190,2026-10-20,Cancelled,Mobile App
+791,191,2026-03-04,Delivered,Store
+792,192,2025-07-05,Delivered,Website
+793,193,2026-07-21,Delivered,Website
+794,194,2025-07-17,Delivered,Website
+795,195,2026-06-06,Delivered,Mobile App
+796,196,2025-10-05,Delivered,Website
+797,197,2026-05-21,Delivered,Marketplace
+798,198,2026-01-29,Delivered,Mobile App
+799,199,2025-02-09,Cancelled,Mobile App
+800,200,2026-08-19,Delivered,Store
+801,201,2025-09-25,Cancelled,Store
+802,202,2026-03-06,Delivered,Store
+803,203,2026-11-07,Delivered,Marketplace
+804,204,2026-07-23,Delivered,Marketplace
+805,205,2026-05-03,Cancelled,Mobile App
+806,206,2025-07-13,Delivered,Marketplace
+807,207,2025-11-10,Cancelled,Website
+808,208,2025-03-25,Delivered,Website
+809,209,2026-09-30,Cancelled,Store
+810,210,2026-06-09,Delivered,Mobile App
+811,211,2026-07-02,Cancelled,Store
+812,212,2025-03-16,Delivered,Website
+813,213,2026-05-07,Cancelled,Store
+814,214,2026-09-26,Cancelled,Mobile App
+815,215,2025-11-15,Delivered,Marketplace
+816,216,2026-02-27,Delivered,Store
+817,217,2026-04-14,Delivered,Store
+818,218,2025-09-01,Delivered,Marketplace
+819,219,2025-01-19,Delivered,Marketplace
+820,220,2026-09-11,Delivered,Website
+821,221,2026-03-22,Returned,Store
+822,222,2025-07-17,Cancelled,Marketplace
+823,223,2025-03-08,Delivered,Website
+824,224,2025-01-23,Delivered,Mobile App
+825,225,2026-08-23,Delivered,Website
+826,226,2025-10-28,Delivered,Website
+827,227,2026-09-29,Delivered,Mobile App
+828,228,2025-05-17,Delivered,Store
+829,229,2025-03-12,Cancelled,Marketplace
+830,230,2025-09-14,Delivered,Mobile App
+831,231,2025-04-01,Delivered,Mobile App
+832,232,2025-01-05,Delivered,Store
+833,233,2026-09-25,Delivered,Store
+834,234,2026-02-24,Delivered,Store
+835,235,2025-08-21,Delivered,Website
+836,236,2025-05-03,Cancelled,Website
+837,237,2026-08-20,Delivered,Website
+838,238,2026-08-12,Delivered,Store
+839,239,2026-07-18,Delivered,Store
+840,240,2026-02-09,Delivered,Marketplace
+841,241,2025-10-18,Delivered,Website
+842,242,2026-01-08,Delivered,Mobile App
+843,243,2026-07-21,Cancelled,Website
+844,244,2026-07-29,Delivered,Marketplace
+845,245,2026-10-14,Delivered,Marketplace
+846,246,2025-07-30,Cancelled,Store
+847,247,2025-11-04,Cancelled,Website
+848,248,2025-11-27,Delivered,Mobile App
+849,249,2026-10-14,Delivered,Mobile App
+850,250,2026-01-24,Cancelled,Website
+851,251,2026-04-26,Cancelled,Mobile App
+852,252,2025-03-12,Delivered,Mobile App
+853,253,2026-03-08,Delivered,Marketplace
+854,254,2026-11-14,Delivered,Marketplace
+855,255,2026-05-27,Delivered,Mobile App
+856,256,2026-03-02,Delivered,Website
+857,257,2025-06-03,Delivered,Marketplace
+858,258,2025-10-18,Cancelled,Website
+859,259,2026-04-12,Cancelled,Mobile App
+860,260,2025-09-06,Delivered,Mobile App
+861,261,2025-01-13,Delivered,Store
+862,262,2025-05-30,Delivered,Store
+863,263,2026-05-31,Delivered,Website
+864,264,2026-09-14,Delivered,Mobile App
+865,265,2026-01-19,Cancelled,Marketplace
+866,266,2026-09-25,Delivered,Marketplace
+867,267,2025-06-04,Cancelled,Store
+868,268,2025-01-15,Returned,Store
+869,269,2025-01-10,Cancelled,Website
+870,270,2025-07-09,Returned,Marketplace
+871,271,2025-08-30,Delivered,Store
+872,272,2026-04-12,Delivered,Website
+873,273,2025-05-14,Delivered,Store
+874,274,2026-09-06,Delivered,Marketplace
+875,275,2026-08-09,Cancelled,Website
+876,276,2025-05-22,Delivered,Marketplace
+877,277,2025-01-01,Delivered,Store
+878,278,2025-04-11,Delivered,Website
+879,279,2026-11-21,Cancelled,Website
+880,280,2025-07-03,Delivered,Store
+881,281,2025-07-04,Delivered,Store
+882,282,2025-11-10,Delivered,Store
+883,283,2026-09-02,Delivered,Website
+884,284,2025-11-03,Delivered,Marketplace
+885,285,2025-01-23,Delivered,Marketplace
+886,286,2026-08-14,Cancelled,Website
+887,287,2026-05-04,Delivered,Store
+888,288,2025-09-18,Delivered,Store
+889,289,2025-08-06,Delivered,Store
+890,290,2025-05-23,Delivered,Store
+891,291,2026-01-28,Delivered,Mobile App
+892,292,2025-01-05,Cancelled,Marketplace
+893,293,2026-06-18,Delivered,Marketplace
+894,294,2025-03-25,Delivered,Website
+895,295,2025-08-18,Delivered,Store
+896,296,2026-07-04,Cancelled,Marketplace
+897,297,2026-07-14,Delivered,Store
+898,298,2025-09-07,Delivered,Marketplace
+899,299,2025-10-26,Delivered,Marketplace
+900,300,2025-11-24,Delivered,Marketplace
+901,1,2026-01-29,Returned,Marketplace
+902,2,2025-09-07,Delivered,Store
+903,3,2026-04-03,Delivered,Mobile App
+904,4,2026-09-18,Delivered,Mobile App
+905,5,2025-02-05,Delivered,Mobile App
+906,6,2025-07-09,Delivered,Website
+907,7,2025-03-07,Cancelled,Website
+908,8,2025-07-08,Delivered,Mobile App
+909,9,2025-08-15,Delivered,Mobile App
+910,10,2025-06-08,Delivered,Mobile App
+911,11,2025-04-15,Delivered,Marketplace
+912,12,2026-02-18,Returned,Store
+913,13,2026-08-09,Delivered,Mobile App
+914,14,2026-03-02,Delivered,Store
+915,15,2025-06-24,Delivered,Store
+916,16,2025-12-07,Delivered,Website
+917,17,2026-11-19,Cancelled,Website
+918,18,2026-01-27,Delivered,Website
+919,19,2025-06-01,Delivered,Store
+920,20,2025-09-04,Cancelled,Website
+921,21,2026-07-27,Delivered,Store
+922,22,2025-05-09,Delivered,Store
+923,23,2025-06-16,Delivered,Website
+924,24,2025-09-26,Delivered,Marketplace
+925,25,2025-10-22,Delivered,Store
+926,26,2026-03-04,Returned,Store
+927,27,2025-09-04,Delivered,Store
+928,28,2025-08-11,Cancelled,Marketplace
+929,29,2025-09-02,Delivered,Store
+930,30,2025-02-02,Delivered,Website
+931,31,2026-05-14,Delivered,Mobile App
+932,32,2025-12-03,Cancelled,Marketplace
+933,33,2025-03-07,Delivered,Store
+934,34,2025-04-10,Delivered,Mobile App
+935,35,2026-04-27,Delivered,Website
+936,36,2026-08-18,Delivered,Website
+937,37,2026-02-04,Cancelled,Mobile App
+938,38,2026-06-11,Cancelled,Store
+939,39,2025-07-05,Cancelled,Store
+940,40,2025-06-06,Cancelled,Website
+941,41,2026-05-21,Delivered,Mobile App
+942,42,2026-11-08,Delivered,Marketplace
+943,43,2025-11-21,Delivered,Mobile App
+944,44,2026-08-30,Delivered,Mobile App
+945,45,2026-04-03,Delivered,Store
+946,46,2025-01-22,Delivered,Store
+947,47,2025-11-19,Cancelled,Mobile App
+948,48,2025-06-27,Cancelled,Store
+949,49,2025-11-07,Delivered,Store
+950,50,2025-10-05,Delivered,Mobile App
+951,51,2026-02-25,Returned,Mobile App
+952,52,2025-05-23,Cancelled,Website
+953,53,2026-01-15,Delivered,Store
+954,54,2026-03-09,Delivered,Mobile App
+955,55,2026-03-08,Delivered,Website
+956,56,2025-08-23,Delivered,Website
+957,57,2026-10-09,Delivered,Marketplace
+958,58,2026-10-19,Delivered,Marketplace
+959,59,2026-01-25,Delivered,Website
+960,60,2025-08-30,Delivered,Website
+961,61,2025-11-10,Returned,Website
+962,62,2026-09-27,Delivered,Store
+963,63,2026-01-27,Delivered,Mobile App
+964,64,2025-02-09,Delivered,Marketplace
+965,65,2026-01-20,Cancelled,Mobile App
+966,66,2025-04-15,Cancelled,Website
+967,67,2025-07-04,Delivered,Website
+968,68,2026-03-31,Delivered,Marketplace
+969,69,2026-07-10,Delivered,Marketplace
+970,70,2025-03-03,Cancelled,Website
+971,71,2026-05-26,Delivered,Marketplace
+972,72,2026-02-27,Delivered,Store
+973,73,2025-12-23,Delivered,Mobile App
+974,74,2026-05-31,Delivered,Mobile App
+975,75,2026-06-11,Delivered,Mobile App
+976,76,2025-04-10,Returned,Website
+977,77,2026-03-20,Delivered,Store
+978,78,2026-09-24,Returned,Store
+979,79,2026-09-28,Delivered,Website
+980,80,2025-05-22,Delivered,Mobile App
+981,81,2025-11-28,Delivered,Website
+982,82,2025-05-27,Delivered,Marketplace
+983,83,2025-12-23,Cancelled,Store
+984,84,2025-08-17,Delivered,Website
+985,85,2025-03-30,Delivered,Website
+986,86,2026-07-02,Delivered,Mobile App
+987,87,2026-01-15,Delivered,Mobile App
+988,88,2025-01-24,Delivered,Website
+989,89,2026-01-25,Delivered,Mobile App
+990,90,2025-05-07,Delivered,Marketplace
+991,91,2026-07-05,Delivered,Store
+992,92,2026-03-27,Delivered,Mobile App
+993,93,2025-02-21,Delivered,Marketplace
+994,94,2025-08-08,Cancelled,Mobile App
+995,95,2026-02-23,Delivered,Website
+996,96,2025-09-17,Cancelled,Mobile App
+997,97,2025-05-31,Delivered,Marketplace
+998,98,2026-02-02,Cancelled,Mobile App
+999,99,2026-01-25,Delivered,Store
+1000,100,2025-02-26,Delivered,Store
+1001,101,2026-02-27,Delivered,Website
+1002,102,2026-06-18,Cancelled,Mobile App
+1003,103,2025-08-26,Delivered,Marketplace
+1004,104,2025-05-29,Cancelled,Website
+1005,105,2026-01-04,Cancelled,Store
+1006,106,2026-07-14,Delivered,Mobile App
+1007,107,2025-01-21,Delivered,Website
+1008,108,2026-07-26,Delivered,Website
+1009,109,2026-07-18,Delivered,Store
+1010,110,2026-11-08,Delivered,Store
+1011,111,2026-08-17,Delivered,Store
+1012,112,2025-05-28,Delivered,Store
+1013,113,2025-11-13,Delivered,Store
+1014,114,2026-03-02,Delivered,Store
+1015,115,2026-04-30,Delivered,Store
+1016,116,2026-02-14,Delivered,Website
+1017,117,2026-10-07,Cancelled,Store
+1018,118,2026-10-02,Delivered,Website
+1019,119,2025-06-24,Delivered,Marketplace
+1020,120,2025-11-10,Cancelled,Store
+1021,121,2026-03-22,Delivered,Mobile App
+1022,122,2025-08-22,Delivered,Store
+1023,123,2025-06-30,Delivered,Marketplace
+1024,124,2025-11-16,Delivered,Website
+1025,125,2025-03-24,Delivered,Store
+1026,126,2026-06-24,Delivered,Mobile App
+1027,127,2026-01-10,Cancelled,Store
+1028,128,2026-05-09,Delivered,Store
+1029,129,2026-08-05,Cancelled,Mobile App
+1030,130,2026-07-05,Delivered,Store
+1031,131,2026-07-29,Returned,Store
+1032,132,2025-01-12,Delivered,Store
+1033,133,2025-07-28,Delivered,Store
+1034,134,2026-11-17,Delivered,Store
+1035,135,2025-08-16,Delivered,Website
+1036,136,2025-10-09,Delivered,Marketplace
+1037,137,2025-12-14,Delivered,Marketplace
+1038,138,2026-10-02,Delivered,Store
+1039,139,2026-03-11,Cancelled,Website
+1040,140,2025-01-01,Delivered,Marketplace
+1041,141,2025-03-29,Cancelled,Store
+1042,142,2026-08-30,Delivered,Website
+1043,143,2025-06-17,Delivered,Website
+1044,144,2025-01-21,Delivered,Store
+1045,145,2025-05-21,Returned,Store
+1046,146,2026-09-23,Delivered,Store
+1047,147,2025-04-26,Delivered,Store
+1048,148,2025-06-14,Cancelled,Website
+1049,149,2025-12-09,Delivered,Mobile App
+1050,150,2026-07-24,Delivered,Store
+1051,151,2025-04-09,Delivered,Store
+1052,152,2025-06-23,Delivered,Website
+1053,153,2025-04-18,Delivered,Store
+1054,154,2025-08-26,Delivered,Website
+1055,155,2026-10-17,Delivered,Website
+1056,156,2026-04-11,Delivered,Mobile App
+1057,157,2026-04-30,Delivered,Mobile App
+1058,158,2025-04-20,Cancelled,Marketplace
+1059,159,2025-05-10,Delivered,Website
+1060,160,2026-07-26,Delivered,Store
+1061,161,2026-08-07,Delivered,Mobile App
+1062,162,2025-08-11,Cancelled,Mobile App
+1063,163,2025-04-04,Cancelled,Mobile App
+1064,164,2025-06-25,Delivered,Mobile App
+1065,165,2026-08-20,Delivered,Store
+1066,166,2026-05-21,Delivered,Store
+1067,167,2026-08-11,Cancelled,Marketplace
+1068,168,2026-09-08,Delivered,Store
+1069,169,2026-07-05,Cancelled,Mobile App
+1070,170,2026-07-01,Delivered,Website
+1071,171,2026-05-09,Delivered,Store
+1072,172,2026-01-13,Delivered,Website
+1073,173,2025-04-07,Delivered,Mobile App
+1074,174,2025-05-25,Cancelled,Marketplace
+1075,175,2026-03-23,Delivered,Store
+1076,176,2025-06-02,Delivered,Website
+1077,177,2026-04-28,Delivered,Store
+1078,178,2025-05-30,Delivered,Marketplace
+1079,179,2025-05-29,Delivered,Marketplace
+1080,180,2026-01-24,Delivered,Website
+1081,181,2025-06-14,Delivered,Website
+1082,182,2026-03-01,Delivered,Marketplace
+1083,183,2025-10-19,Delivered,Website
+1084,184,2025-04-15,Cancelled,Store
+1085,185,2026-04-08,Delivered,Marketplace
+1086,186,2026-06-24,Delivered,Marketplace
+1087,187,2025-02-17,Delivered,Website
+1088,188,2025-04-01,Delivered,Website
+1089,189,2025-06-19,Delivered,Website
+1090,190,2025-04-02,Delivered,Store
+1091,191,2025-06-03,Delivered,Mobile App
+1092,192,2025-07-29,Delivered,Marketplace
+1093,193,2026-03-12,Delivered,Store
+1094,194,2026-06-15,Cancelled,Website
+1095,195,2025-11-25,Cancelled,Website
+1096,196,2026-09-07,Delivered,Website
+1097,197,2025-06-17,Delivered,Store
+1098,198,2026-11-09,Delivered,Website
+1099,199,2026-07-24,Delivered,Store
+1100,200,2025-10-19,Cancelled,Mobile App
+1101,201,2026-05-25,Delivered,Website
+1102,202,2026-02-21,Cancelled,Mobile App
+1103,203,2025-09-27,Delivered,Mobile App
+1104,204,2026-09-12,Delivered,Marketplace
+1105,205,2026-07-30,Delivered,Mobile App
+1106,206,2025-11-08,Returned,Website
+1107,207,2026-02-17,Cancelled,Marketplace
+1108,208,2026-08-03,Delivered,Marketplace
+1109,209,2025-02-06,Delivered,Marketplace
+1110,210,2026-01-23,Delivered,Website
+1111,211,2025-06-13,Delivered,Marketplace
+1112,212,2026-05-12,Delivered,Marketplace
+1113,213,2025-01-17,Delivered,Store
+1114,214,2025-05-12,Cancelled,Website
+1115,215,2026-09-25,Delivered,Website
+1116,216,2025-09-07,Delivered,Store
+1117,217,2025-11-21,Cancelled,Mobile App
+1118,218,2025-04-18,Delivered,Mobile App
+1119,219,2026-04-27,Delivered,Marketplace
+1120,220,2026-09-19,Delivered,Marketplace
+1121,221,2026-09-26,Cancelled,Mobile App
+1122,222,2025-04-21,Delivered,Marketplace
+1123,223,2026-08-04,Delivered,Website
+1124,224,2026-08-24,Cancelled,Marketplace
+1125,225,2025-03-01,Delivered,Store
+1126,226,2026-07-24,Delivered,Marketplace
+1127,227,2026-07-27,Cancelled,Mobile App
+1128,228,2025-09-07,Delivered,Mobile App
+1129,229,2025-03-13,Delivered,Website
+1130,230,2025-02-06,Cancelled,Marketplace
+1131,231,2025-06-05,Cancelled,Mobile App
+1132,232,2026-09-11,Delivered,Website
+1133,233,2025-10-03,Delivered,Website
+1134,234,2026-06-15,Cancelled,Website
+1135,235,2025-06-04,Delivered,Store
+1136,236,2025-09-10,Delivered,Store
+1137,237,2026-02-26,Cancelled,Mobile App
+1138,238,2025-09-19,Delivered,Website
+1139,239,2026-09-27,Cancelled,Website
+1140,240,2026-10-24,Delivered,Store
+1141,241,2026-05-27,Delivered,Marketplace
+1142,242,2025-05-02,Delivered,Mobile App
+1143,243,2025-12-12,Delivered,Marketplace
+1144,244,2025-02-13,Delivered,Mobile App
+1145,245,2025-06-26,Cancelled,Mobile App
+1146,246,2026-02-09,Cancelled,Store
+1147,247,2026-05-09,Delivered,Website
+1148,248,2025-03-06,Cancelled,Store
+1149,249,2026-05-02,Delivered,Store
+1150,250,2025-09-30,Delivered,Store
+1151,251,2025-12-03,Delivered,Mobile App
+1152,252,2025-04-28,Delivered,Website
+1153,253,2025-03-02,Delivered,Website
+1154,254,2025-01-01,Delivered,Mobile App
+1155,255,2025-06-24,Delivered,Marketplace
+1156,256,2026-04-06,Cancelled,Mobile App
+1157,257,2025-12-10,Delivered,Store
+1158,258,2026-03-07,Delivered,Website
+1159,259,2025-03-22,Delivered,Mobile App
+1160,260,2026-01-24,Cancelled,Marketplace
+1161,261,2026-01-13,Delivered,Store
+1162,262,2025-03-29,Delivered,Website
+1163,263,2025-05-25,Cancelled,Marketplace
+1164,264,2025-10-06,Delivered,Store
+1165,265,2025-04-11,Delivered,Marketplace
+1166,266,2025-05-11,Cancelled,Website
+1167,267,2025-10-08,Delivered,Store
+1168,268,2026-03-20,Delivered,Mobile App
+1169,269,2026-11-05,Delivered,Mobile App
+1170,270,2026-08-25,Cancelled,Website
+1171,271,2026-11-26,Delivered,Website
+1172,272,2025-10-22,Delivered,Mobile App
+1173,273,2026-03-19,Delivered,Mobile App
+1174,274,2025-06-23,Delivered,Website
+1175,275,2025-07-18,Delivered,Mobile App
+1176,276,2026-02-20,Cancelled,Mobile App
+1177,277,2025-07-18,Delivered,Mobile App
+1178,278,2026-08-28,Delivered,Store
+1179,279,2026-02-21,Delivered,Mobile App
+1180,280,2026-03-15,Delivered,Mobile App
+1181,281,2026-04-09,Delivered,Website
+1182,282,2026-07-02,Delivered,Mobile App
+1183,283,2026-10-30,Delivered,Website
+1184,284,2025-02-08,Delivered,Marketplace
+1185,285,2026-01-02,Delivered,Store
+1186,286,2025-07-17,Delivered,Mobile App
+1187,287,2025-11-18,Delivered,Mobile App
+1188,288,2025-08-21,Delivered,Website
+1189,289,2026-01-02,Delivered,Store
+1190,290,2025-02-21,Delivered,Mobile App
+1191,291,2026-08-01,Delivered,Marketplace
+1192,292,2026-01-30,Cancelled,Website
+1193,293,2026-08-20,Delivered,Marketplace
+1194,294,2025-10-07,Delivered,Marketplace
+1195,295,2025-02-24,Cancelled,Website
+1196,296,2026-06-23,Delivered,Store
+1197,297,2026-07-15,Cancelled,Marketplace
+1198,298,2026-02-01,Delivered,Store
+1199,299,2025-07-02,Delivered,Website
+1200,300,2025-07-19,Cancelled,Marketplace
+1201,1,2025-01-07,Delivered,Marketplace
+1202,2,2026-11-06,Delivered,Website
+1203,3,2025-08-27,Delivered,Store
+1204,4,2026-06-21,Delivered,Store
+1205,5,2025-01-30,Delivered,Mobile App
+1206,6,2026-06-07,Cancelled,Store
+1207,7,2025-10-16,Delivered,Mobile App
+1208,8,2025-04-12,Delivered,Store
+1209,9,2025-08-26,Delivered,Website
+1210,10,2026-01-21,Delivered,Mobile App
+1211,11,2026-06-06,Delivered,Marketplace
+1212,12,2026-02-21,Cancelled,Mobile App
+1213,13,2026-12-01,Delivered,Store
+1214,14,2025-05-17,Delivered,Marketplace
+1215,15,2025-08-24,Delivered,Marketplace
+1216,16,2025-11-05,Delivered,Marketplace
+1217,17,2025-03-12,Cancelled,Store
+1218,18,2026-09-04,Delivered,Mobile App
+1219,19,2025-07-20,Cancelled,Website
+1220,20,2026-03-27,Delivered,Website
+1221,21,2026-01-21,Delivered,Website
+1222,22,2026-06-15,Delivered,Website
+1223,23,2025-01-02,Delivered,Mobile App
+1224,24,2026-05-08,Delivered,Mobile App
+1225,25,2026-01-09,Delivered,Mobile App
+1226,26,2025-07-09,Delivered,Mobile App
+1227,27,2025-12-31,Cancelled,Mobile App
+1228,28,2025-06-27,Cancelled,Website
+1229,29,2026-11-08,Delivered,Marketplace
+1230,30,2025-10-31,Delivered,Mobile App
+1231,31,2025-04-14,Delivered,Mobile App
+1232,32,2026-08-14,Cancelled,Marketplace
+1233,33,2026-04-05,Delivered,Store
+1234,34,2026-04-19,Delivered,Store
+1235,35,2025-08-12,Cancelled,Marketplace
+1236,36,2025-03-31,Delivered,Marketplace
+1237,37,2025-12-27,Delivered,Store
+1238,38,2026-02-26,Delivered,Mobile App
+1239,39,2025-07-01,Cancelled,Store
+1240,40,2026-04-29,Delivered,Mobile App
+1241,41,2025-08-31,Delivered,Store
+1242,42,2025-07-27,Delivered,Store
+1243,43,2026-05-05,Delivered,Marketplace
+1244,44,2025-05-31,Cancelled,Marketplace
+1245,45,2025-06-24,Cancelled,Mobile App
+1246,46,2025-10-23,Delivered,Mobile App
+1247,47,2026-08-22,Cancelled,Marketplace
+1248,48,2025-08-12,Delivered,Website
+1249,49,2025-07-02,Cancelled,Mobile App
+1250,50,2026-01-09,Delivered,Store
+1251,51,2025-04-30,Delivered,Marketplace
+1252,52,2025-04-01,Delivered,Marketplace
+1253,53,2025-07-09,Delivered,Website
+1254,54,2025-08-01,Delivered,Marketplace
+1255,55,2025-11-02,Delivered,Website
+1256,56,2026-08-29,Cancelled,Store
+1257,57,2026-04-08,Cancelled,Marketplace
+1258,58,2026-03-03,Delivered,Website
+1259,59,2026-03-30,Delivered,Website
+1260,60,2026-07-31,Delivered,Store
+1261,61,2025-01-29,Pending,Marketplace
+1262,62,2025-05-30,Delivered,Website
+1263,63,2026-05-09,Delivered,Store
+1264,64,2026-02-02,Cancelled,Mobile App
+1265,65,2026-06-07,Delivered,Store
+1266,66,2026-07-24,Delivered,Marketplace
+1267,67,2025-05-28,Delivered,Store
+1268,68,2026-04-27,Cancelled,Mobile App
+1269,69,2025-08-15,Delivered,Marketplace
+1270,70,2026-09-08,Cancelled,Mobile App
+1271,71,2025-03-20,Delivered,Store
+1272,72,2025-01-01,Delivered,Store
+1273,73,2026-08-18,Delivered,Store
+1274,74,2026-04-22,Cancelled,Marketplace
+1275,75,2025-04-12,Cancelled,Store
+1276,76,2026-06-24,Cancelled,Store
+1277,77,2026-05-27,Delivered,Marketplace
+1278,78,2025-05-29,Delivered,Website
+1279,79,2026-06-26,Cancelled,Marketplace
+1280,80,2025-04-30,Delivered,Marketplace
+1281,81,2025-03-24,Delivered,Store
+1282,82,2025-04-24,Delivered,Marketplace
+1283,83,2026-11-15,Delivered,Store
+1284,84,2026-08-23,Delivered,Marketplace
+1285,85,2026-03-11,Delivered,Marketplace
+1286,86,2025-09-14,Delivered,Mobile App
+1287,87,2025-02-15,Delivered,Website
+1288,88,2025-09-04,Delivered,Mobile App
+1289,89,2025-06-24,Delivered,Mobile App
+1290,90,2025-06-07,Cancelled,Marketplace
+1291,91,2025-11-22,Delivered,Website
+1292,92,2026-03-13,Delivered,Mobile App
+1293,93,2025-01-28,Delivered,Website
+1294,94,2025-03-29,Delivered,Mobile App
+1295,95,2026-09-24,Delivered,Marketplace
+1296,96,2025-03-25,Cancelled,Website
+1297,97,2025-11-18,Cancelled,Store
+1298,98,2025-02-19,Delivered,Website
+1299,99,2025-10-16,Delivered,Mobile App
+1300,100,2026-07-22,Delivered,Marketplace
+1301,101,2025-04-07,Delivered,Store
+1302,102,2025-03-20,Cancelled,Store
+1303,103,2025-02-22,Delivered,Marketplace
+1304,104,2025-01-21,Cancelled,Store
+1305,105,2026-06-22,Delivered,Website
+1306,106,2025-06-07,Delivered,Mobile App
+1307,107,2026-10-13,Cancelled,Mobile App
+1308,108,2025-05-08,Delivered,Marketplace
+1309,109,2025-11-01,Returned,Store
+1310,110,2026-03-11,Delivered,Mobile App
+1311,111,2026-01-03,Delivered,Website
+1312,112,2025-12-03,Delivered,Website
+1313,113,2026-09-13,Delivered,Mobile App
+1314,114,2026-02-22,Returned,Store
+1315,115,2026-08-16,Delivered,Store
+1316,116,2026-06-07,Delivered,Store
+1317,117,2025-03-24,Returned,Marketplace
+1318,118,2025-09-02,Delivered,Store
+1319,119,2025-01-06,Delivered,Store
+1320,120,2026-01-08,Delivered,Marketplace
+1321,121,2025-11-18,Delivered,Marketplace
+1322,122,2025-11-06,Delivered,Store
+1323,123,2026-05-04,Delivered,Mobile App
+1324,124,2026-01-13,Cancelled,Mobile App
+1325,125,2025-04-24,Returned,Store
+1326,126,2025-11-10,Cancelled,Mobile App
+1327,127,2025-05-02,Delivered,Mobile App
+1328,128,2025-09-25,Delivered,Marketplace
+1329,129,2025-03-18,Returned,Website
+1330,130,2026-03-02,Delivered,Store
+1331,131,2026-01-14,Delivered,Website
+1332,132,2026-07-27,Delivered,Marketplace
+1333,133,2026-04-12,Cancelled,Mobile App
+1334,134,2026-01-17,Cancelled,Mobile App
+1335,135,2025-09-16,Cancelled,Website
+1336,136,2025-11-07,Delivered,Marketplace
+1337,137,2025-10-15,Delivered,Mobile App
+1338,138,2026-08-21,Delivered,Marketplace
+1339,139,2025-02-28,Cancelled,Website
+1340,140,2026-08-25,Delivered,Marketplace
+1341,141,2026-09-03,Delivered,Store
+1342,142,2025-03-16,Cancelled,Mobile App
+1343,143,2026-04-22,Delivered,Website
+1344,144,2026-08-06,Delivered,Marketplace
+1345,145,2026-04-28,Cancelled,Website
+1346,146,2025-06-20,Delivered,Marketplace
+1347,147,2025-02-25,Returned,Website
+1348,148,2025-07-02,Delivered,Marketplace
+1349,149,2025-11-16,Delivered,Marketplace
+1350,150,2026-06-07,Delivered,Marketplace
+1351,151,2025-06-28,Cancelled,Marketplace
+1352,152,2026-02-06,Delivered,Mobile App
+1353,153,2026-07-25,Delivered,Mobile App
+1354,154,2026-02-10,Delivered,Mobile App
+1355,155,2026-07-12,Delivered,Mobile App
+1356,156,2026-07-21,Delivered,Mobile App
+1357,157,2026-06-24,Delivered,Marketplace
+1358,158,2025-02-05,Delivered,Website
+1359,159,2025-02-25,Delivered,Store
+1360,160,2026-10-06,Delivered,Website
+1361,161,2026-01-11,Delivered,Mobile App
+1362,162,2025-07-10,Cancelled,Store
+1363,163,2026-05-01,Delivered,Mobile App
+1364,164,2026-11-22,Delivered,Mobile App
+1365,165,2026-09-21,Delivered,Website
+1366,166,2025-02-13,Cancelled,Marketplace
+1367,167,2025-08-18,Delivered,Mobile App
+1368,168,2026-10-03,Cancelled,Mobile App
+1369,169,2026-05-21,Delivered,Store
+1370,170,2025-12-11,Delivered,Website
+1371,171,2026-10-09,Delivered,Website
+1372,172,2025-05-22,Cancelled,Mobile App
+1373,173,2026-06-16,Returned,Website
+1374,174,2025-04-29,Delivered,Mobile App
+1375,175,2026-01-15,Delivered,Marketplace
+1376,176,2026-08-17,Delivered,Store
+1377,177,2026-02-22,Delivered,Marketplace
+1378,178,2026-08-05,Delivered,Store
+1379,179,2025-12-28,Delivered,Store
+1380,180,2025-12-05,Delivered,Website
+1381,181,2026-07-03,Delivered,Marketplace
+1382,182,2025-05-12,Delivered,Marketplace
+1383,183,2026-09-03,Cancelled,Mobile App
+1384,184,2026-07-23,Cancelled,Marketplace
+1385,185,2026-02-13,Cancelled,Mobile App
+1386,186,2026-06-18,Delivered,Mobile App
+1387,187,2026-05-26,Delivered,Website
+1388,188,2025-11-09,Cancelled,Website
+1389,189,2025-01-31,Delivered,Website
+1390,190,2026-11-03,Delivered,Website
+1391,191,2026-05-04,Delivered,Store
+1392,192,2025-08-05,Delivered,Marketplace
+1393,193,2026-08-26,Cancelled,Website
+1394,194,2025-02-26,Delivered,Mobile App
+1395,195,2026-07-22,Delivered,Website
+1396,196,2025-01-04,Delivered,Mobile App
+1397,197,2025-03-24,Delivered,Website
+1398,198,2026-11-25,Cancelled,Mobile App
+1399,199,2025-04-19,Cancelled,Mobile App
+1400,200,2025-12-29,Cancelled,Mobile App
+1401,201,2026-06-01,Delivered,Website
+1402,202,2025-09-18,Delivered,Mobile App
+1403,203,2025-05-27,Delivered,Mobile App
+1404,204,2025-01-21,Delivered,Marketplace
+1405,205,2025-09-29,Cancelled,Website
+1406,206,2026-06-21,Delivered,Store
+1407,207,2025-04-04,Delivered,Marketplace
+1408,208,2026-01-09,Cancelled,Website
+1409,209,2026-06-11,Delivered,Store
+1410,210,2026-05-15,Delivered,Website
+1411,211,2025-05-02,Delivered,Website
+1412,212,2025-06-17,Delivered,Website
+1413,213,2025-03-24,Delivered,Website
+1414,214,2026-11-08,Delivered,Mobile App
+1415,215,2025-05-10,Delivered,Marketplace
+1416,216,2025-06-13,Cancelled,Website
+1417,217,2025-05-20,Delivered,Mobile App
+1418,218,2026-11-09,Delivered,Marketplace
+1419,219,2026-06-15,Cancelled,Store
+1420,220,2026-11-09,Delivered,Store
+1421,221,2026-01-11,Cancelled,Website
+1422,222,2025-03-14,Delivered,Store
+1423,223,2025-11-07,Cancelled,Website
+1424,224,2026-01-10,Delivered,Store
+1425,225,2026-03-19,Cancelled,Store
+1426,226,2025-11-12,Delivered,Marketplace
+1427,227,2026-11-09,Delivered,Website
+1428,228,2026-01-24,Delivered,Website
+1429,229,2026-02-13,Delivered,Store
+1430,230,2026-07-23,Cancelled,Store
+1431,231,2026-08-02,Delivered,Marketplace
+1432,232,2025-09-05,Delivered,Marketplace
+1433,233,2025-08-07,Delivered,Mobile App
+1434,234,2026-08-10,Delivered,Marketplace
+1435,235,2025-02-26,Delivered,Mobile App
+1436,236,2026-01-25,Returned,Website
+1437,237,2026-03-28,Delivered,Mobile App
+1438,238,2025-05-01,Delivered,Store
+1439,239,2026-06-27,Delivered,Store
+1440,240,2026-11-27,Delivered,Mobile App
+1441,241,2025-03-16,Delivered,Website
+1442,242,2025-02-21,Delivered,Marketplace
+1443,243,2025-12-14,Delivered,Marketplace
+1444,244,2025-10-13,Delivered,Marketplace
+1445,245,2025-06-10,Delivered,Website
+1446,246,2026-05-23,Delivered,Marketplace
+1447,247,2025-02-22,Delivered,Store
+1448,248,2025-11-03,Delivered,Store
+1449,249,2025-07-26,Delivered,Mobile App
+1450,250,2025-05-26,Delivered,Website
+1451,251,2025-08-20,Delivered,Store
+1452,252,2026-07-06,Delivered,Website
+1453,253,2025-07-13,Delivered,Marketplace
+1454,254,2025-05-13,Delivered,Website
+1455,255,2025-03-19,Cancelled,Mobile App
+1456,256,2025-01-14,Delivered,Mobile App
+1457,257,2026-08-17,Cancelled,Marketplace
+1458,258,2026-04-01,Cancelled,Store
+1459,259,2026-03-25,Delivered,Website
+1460,260,2026-12-01,Delivered,Store
+1461,261,2026-04-23,Delivered,Marketplace
+1462,262,2025-01-24,Delivered,Store
+1463,263,2025-08-14,Delivered,Mobile App
+1464,264,2026-09-26,Delivered,Marketplace
+1465,265,2026-01-08,Cancelled,Mobile App
+1466,266,2025-11-07,Delivered,Marketplace
+1467,267,2026-03-28,Delivered,Mobile App
+1468,268,2025-01-09,Delivered,Marketplace
+1469,269,2026-05-07,Delivered,Website
+1470,270,2026-09-10,Delivered,Store
+1471,271,2025-10-30,Delivered,Website
+1472,272,2025-06-06,Cancelled,Store
+1473,273,2026-02-01,Delivered,Marketplace
+1474,274,2025-07-21,Delivered,Marketplace
+1475,275,2025-04-10,Delivered,Mobile App
+1476,276,2025-04-03,Delivered,Website
+1477,277,2026-11-26,Cancelled,Website
+1478,278,2025-09-03,Cancelled,Store
+1479,279,2026-06-07,Cancelled,Website
+1480,280,2025-02-18,Cancelled,Marketplace
+1481,281,2026-03-20,Delivered,Store
+1482,282,2025-04-05,Cancelled,Mobile App
+1483,283,2025-06-13,Cancelled,Website
+1484,284,2025-06-23,Delivered,Store
+1485,285,2025-07-14,Delivered,Website
+1486,286,2026-06-22,Delivered,Mobile App
+1487,287,2025-12-20,Delivered,Marketplace
+1488,288,2026-01-28,Delivered,Website
+1489,289,2026-06-11,Delivered,Store
+1490,290,2026-10-26,Delivered,Mobile App
+1491,291,2026-06-25,Delivered,Marketplace
+1492,292,2026-01-14,Delivered,Mobile App
+1493,293,2025-05-01,Delivered,Mobile App
+1494,294,2025-01-14,Delivered,Store
+1495,295,2026-11-30,Delivered,Mobile App
+1496,296,2025-10-22,Delivered,Marketplace
+1497,297,2025-08-08,Delivered,Website
+1498,298,2025-12-04,Delivered,Website
+1499,299,2025-11-06,Cancelled,Website
+1500,300,2025-08-06,Delivered,Marketplace

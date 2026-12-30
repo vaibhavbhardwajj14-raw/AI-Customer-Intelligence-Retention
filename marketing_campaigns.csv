@@ -1,0 +1,901 @@
+campaign_id,customer_id,campaign_name,campaign_channel,campaign_date,campaign_response
+1,96,New Product Launch,SMS,2026-02-07,Converted
+2,127,Win Back Campaign,Email,2026-05-06,Ignored
+3,120,Customer Loyalty,Social Media,2025-07-29,Clicked
+4,15,New Product Launch,SMS,2026-05-05,Converted
+5,212,Festive Discount,Social Media,2026-08-10,Converted
+6,4,Festive Discount,Push Notification,2026-07-21,Converted
+7,32,New Product Launch,Email,2025-06-03,Clicked
+8,42,Customer Loyalty,Email,2025-05-19,Ignored
+9,246,New Product Launch,Push Notification,2025-05-09,Clicked
+10,221,Customer Loyalty,SMS,2026-04-16,Ignored
+11,134,New Product Launch,Push Notification,2026-05-02,Ignored
+12,288,Customer Loyalty,Social Media,2025-11-12,Converted
+13,61,Customer Loyalty,Push Notification,2026-08-07,Converted
+14,152,Win Back Campaign,Email,2025-02-26,Responded
+15,225,Summer Sale,Push Notification,2025-02-18,Converted
+16,215,Festive Discount,SMS,2026-10-06,Converted
+17,184,Festive Discount,Push Notification,2025-05-08,Ignored
+18,246,Customer Loyalty,Social Media,2026-11-13,Ignored
+19,26,Win Back Campaign,Push Notification,2025-05-01,Ignored
+20,161,New Product Launch,Email,2026-07-01,Clicked
+21,178,Customer Loyalty,SMS,2025-06-19,Clicked
+22,129,New Product Launch,Push Notification,2026-11-05,Ignored
+23,51,Win Back Campaign,Email,2026-05-12,Responded
+24,113,Festive Discount,Push Notification,2025-12-25,Ignored
+25,21,New Product Launch,Push Notification,2025-04-11,Clicked
+26,13,New Product Launch,Social Media,2026-03-16,Responded
+27,193,Festive Discount,SMS,2025-05-02,Clicked
+28,184,Win Back Campaign,SMS,2025-07-27,Ignored
+29,297,Win Back Campaign,Email,2026-02-25,Responded
+30,176,New Product Launch,Social Media,2026-07-01,Ignored
+31,140,Win Back Campaign,Social Media,2025-05-09,Converted
+32,159,Festive Discount,Social Media,2026-08-10,Converted
+33,114,Customer Loyalty,Email,2025-05-13,Converted
+34,193,Summer Sale,Social Media,2025-11-03,Converted
+35,228,New Product Launch,Email,2026-02-11,Responded
+36,50,Festive Discount,SMS,2026-05-30,Converted
+37,161,Summer Sale,SMS,2025-02-26,Clicked
+38,78,Customer Loyalty,Email,2026-09-15,Converted
+39,23,Win Back Campaign,Push Notification,2026-11-05,Converted
+40,180,Win Back Campaign,Email,2026-09-16,Ignored
+41,52,Customer Loyalty,Push Notification,2026-11-10,Responded
+42,65,New Product Launch,Email,2025-06-16,Converted
+43,158,New Product Launch,Push Notification,2025-11-27,Responded
+44,186,Festive Discount,Push Notification,2025-05-15,Converted
+45,99,New Product Launch,Email,2025-09-21,Responded
+46,188,Win Back Campaign,Email,2026-08-13,Responded
+47,195,New Product Launch,Email,2026-05-24,Clicked
+48,71,New Product Launch,Social Media,2026-06-02,Clicked
+49,56,New Product Launch,Email,2026-11-19,Ignored
+50,88,New Product Launch,Social Media,2026-09-02,Responded
+51,79,Customer Loyalty,Social Media,2026-01-06,Clicked
+52,92,Win Back Campaign,Push Notification,2025-05-27,Clicked
+53,134,New Product Launch,Push Notification,2025-07-13,Ignored
+54,283,Festive Discount,Push Notification,2026-04-22,Responded
+55,100,Customer Loyalty,SMS,2025-03-16,Responded
+56,230,Customer Loyalty,Email,2026-10-31,Responded
+57,126,New Product Launch,Social Media,2025-04-29,Converted
+58,30,New Product Launch,SMS,2025-08-05,Converted
+59,105,Win Back Campaign,Social Media,2025-02-21,Converted
+60,96,Festive Discount,Push Notification,2026-06-08,Responded
+61,61,Win Back Campaign,Push Notification,2025-11-14,Clicked
+62,214,Summer Sale,SMS,2026-08-30,Ignored
+63,128,New Product Launch,Social Media,2025-03-11,Responded
+64,5,Festive Discount,Email,2026-04-23,Ignored
+65,48,New Product Launch,SMS,2026-01-01,Responded
+66,105,New Product Launch,Social Media,2026-11-20,Converted
+67,167,Festive Discount,Social Media,2025-12-24,Responded
+68,196,Festive Discount,Email,2026-01-05,Clicked
+69,194,Summer Sale,Email,2026-07-29,Ignored
+70,67,Summer Sale,Social Media,2025-02-09,Responded
+71,3,New Product Launch,Push Notification,2025-01-23,Ignored
+72,155,Summer Sale,Email,2025-04-29,Ignored
+73,96,New Product Launch,SMS,2025-03-06,Clicked
+74,197,Customer Loyalty,Push Notification,2025-04-15,Ignored
+75,200,New Product Launch,Push Notification,2026-09-17,Responded
+76,266,Customer Loyalty,Push Notification,2025-03-27,Ignored
+77,51,Festive Discount,SMS,2025-10-26,Converted
+78,107,Customer Loyalty,Email,2026-11-09,Clicked
+79,15,Customer Loyalty,SMS,2026-02-10,Responded
+80,57,Summer Sale,Social Media,2025-06-04,Converted
+81,96,Festive Discount,SMS,2025-06-18,Responded
+82,156,New Product Launch,Push Notification,2026-01-10,Ignored
+83,287,Summer Sale,Email,2025-01-16,Responded
+84,185,Customer Loyalty,Email,2025-08-29,Converted
+85,50,Festive Discount,Email,2025-12-04,Ignored
+86,125,Win Back Campaign,Push Notification,2025-12-18,Ignored
+87,247,New Product Launch,Social Media,2025-01-20,Converted
+88,121,Win Back Campaign,SMS,2025-01-06,Clicked
+89,109,New Product Launch,Social Media,2025-08-17,Clicked
+90,55,Customer Loyalty,Push Notification,2025-03-17,Ignored
+91,79,Customer Loyalty,Push Notification,2026-07-31,Responded
+92,150,Summer Sale,Social Media,2025-02-19,Responded
+93,139,Win Back Campaign,SMS,2026-01-10,Converted
+94,36,Win Back Campaign,Push Notification,2026-04-11,Ignored
+95,161,Win Back Campaign,Social Media,2025-07-16,Responded
+96,210,Summer Sale,Push Notification,2025-02-06,Clicked
+97,44,Win Back Campaign,SMS,2026-09-04,Clicked
+98,216,Customer Loyalty,Email,2026-02-04,Converted
+99,65,Customer Loyalty,SMS,2025-03-29,Converted
+100,46,Customer Loyalty,SMS,2026-08-11,Clicked
+101,189,Summer Sale,SMS,2025-04-06,Responded
+102,238,Customer Loyalty,Push Notification,2026-08-18,Clicked
+103,289,Summer Sale,Email,2025-02-24,Converted
+104,259,New Product Launch,SMS,2025-09-15,Ignored
+105,56,New Product Launch,Email,2026-11-27,Converted
+106,291,Customer Loyalty,Email,2026-07-09,Converted
+107,172,Win Back Campaign,SMS,2025-01-24,Converted
+108,214,Summer Sale,Email,2026-01-04,Responded
+109,17,Win Back Campaign,SMS,2026-06-27,Clicked
+110,285,Summer Sale,SMS,2025-01-26,Ignored
+111,94,New Product Launch,Social Media,2026-07-16,Converted
+112,132,Customer Loyalty,SMS,2025-10-15,Ignored
+113,33,Festive Discount,Email,2025-10-22,Ignored
+114,66,Customer Loyalty,Push Notification,2026-02-02,Ignored
+115,194,Win Back Campaign,SMS,2026-03-16,Converted
+116,82,New Product Launch,SMS,2025-05-03,Responded
+117,159,New Product Launch,SMS,2025-08-01,Responded
+118,132,New Product Launch,Social Media,2026-09-24,Converted
+119,249,Summer Sale,Push Notification,2026-11-27,Converted
+120,64,Summer Sale,Email,2026-06-13,Clicked
+121,234,Festive Discount,SMS,2025-01-22,Clicked
+122,245,Festive Discount,SMS,2026-11-21,Converted
+123,203,Customer Loyalty,Email,2025-08-08,Converted
+124,107,Festive Discount,SMS,2026-03-11,Responded
+125,198,New Product Launch,Social Media,2026-08-11,Ignored
+126,6,Festive Discount,SMS,2026-09-26,Responded
+127,82,Summer Sale,Push Notification,2025-11-01,Responded
+128,136,New Product Launch,SMS,2026-01-31,Ignored
+129,15,Customer Loyalty,Push Notification,2025-01-11,Clicked
+130,145,Customer Loyalty,Push Notification,2026-03-21,Converted
+131,51,Win Back Campaign,SMS,2025-08-19,Converted
+132,4,New Product Launch,Email,2025-02-23,Converted
+133,111,Customer Loyalty,Social Media,2026-05-16,Ignored
+134,24,New Product Launch,Email,2025-06-25,Converted
+135,242,Customer Loyalty,Email,2025-07-03,Responded
+136,64,Customer Loyalty,SMS,2026-07-18,Responded
+137,200,Win Back Campaign,SMS,2026-01-24,Responded
+138,282,New Product Launch,Push Notification,2025-05-02,Ignored
+139,83,Win Back Campaign,Email,2025-04-26,Responded
+140,208,Customer Loyalty,Email,2026-03-05,Responded
+141,159,Win Back Campaign,Push Notification,2025-07-17,Responded
+142,251,New Product Launch,Email,2025-01-16,Responded
+143,10,Customer Loyalty,Email,2025-06-17,Converted
+144,169,Customer Loyalty,Email,2025-01-12,Converted
+145,225,Summer Sale,SMS,2025-03-08,Responded
+146,45,Festive Discount,Social Media,2025-09-04,Converted
+147,42,Win Back Campaign,Push Notification,2026-10-29,Clicked
+148,145,Summer Sale,Push Notification,2025-04-29,Ignored
+149,242,Customer Loyalty,SMS,2025-12-26,Responded
+150,32,Festive Discount,Email,2025-07-10,Clicked
+151,265,Customer Loyalty,Push Notification,2026-11-02,Responded
+152,296,Festive Discount,SMS,2026-01-04,Clicked
+153,41,Customer Loyalty,SMS,2026-07-19,Converted
+154,272,Festive Discount,SMS,2025-08-10,Clicked
+155,271,New Product Launch,Push Notification,2026-09-07,Converted
+156,46,Summer Sale,SMS,2025-09-08,Clicked
+157,37,Win Back Campaign,Push Notification,2026-08-19,Clicked
+158,280,Customer Loyalty,SMS,2025-09-23,Ignored
+159,106,Customer Loyalty,Push Notification,2025-08-10,Converted
+160,244,Win Back Campaign,Social Media,2025-06-06,Clicked
+161,84,Win Back Campaign,SMS,2025-02-08,Responded
+162,282,Customer Loyalty,Push Notification,2026-10-14,Responded
+163,280,Customer Loyalty,Social Media,2026-07-27,Converted
+164,208,New Product Launch,Social Media,2026-06-09,Ignored
+165,61,New Product Launch,SMS,2025-03-08,Responded
+166,188,Customer Loyalty,Social Media,2026-07-10,Responded
+167,9,Customer Loyalty,SMS,2025-02-04,Ignored
+168,110,Customer Loyalty,Email,2026-02-16,Converted
+169,20,Customer Loyalty,SMS,2025-05-30,Responded
+170,76,New Product Launch,Social Media,2026-11-29,Responded
+171,157,Summer Sale,SMS,2026-10-27,Clicked
+172,40,Summer Sale,SMS,2026-10-26,Responded
+173,270,New Product Launch,Social Media,2026-05-01,Converted
+174,199,New Product Launch,Email,2026-07-27,Clicked
+175,199,Summer Sale,Email,2026-04-10,Responded
+176,100,Summer Sale,Email,2026-07-05,Converted
+177,81,Festive Discount,Push Notification,2026-04-05,Clicked
+178,224,Customer Loyalty,Email,2026-05-16,Responded
+179,8,Customer Loyalty,SMS,2026-09-01,Clicked
+180,3,Festive Discount,Social Media,2026-05-08,Converted
+181,39,Win Back Campaign,Email,2026-09-17,Ignored
+182,196,Customer Loyalty,Social Media,2025-02-15,Responded
+183,173,Festive Discount,Push Notification,2026-10-24,Ignored
+184,4,Win Back Campaign,Email,2026-05-22,Ignored
+185,145,Customer Loyalty,SMS,2025-04-30,Responded
+186,238,Win Back Campaign,Social Media,2025-05-20,Converted
+187,227,Win Back Campaign,Email,2025-11-02,Clicked
+188,282,Customer Loyalty,Email,2026-03-07,Responded
+189,25,Win Back Campaign,Social Media,2025-01-28,Responded
+190,6,New Product Launch,Email,2025-12-23,Responded
+191,289,Summer Sale,Email,2025-01-22,Converted
+192,259,Customer Loyalty,Push Notification,2025-08-16,Ignored
+193,250,Customer Loyalty,Push Notification,2025-11-12,Clicked
+194,95,Festive Discount,SMS,2026-09-16,Responded
+195,100,Customer Loyalty,SMS,2026-02-06,Ignored
+196,139,New Product Launch,Push Notification,2026-02-23,Responded
+197,267,Win Back Campaign,Push Notification,2025-04-02,Clicked
+198,190,Summer Sale,SMS,2026-02-03,Ignored
+199,149,Summer Sale,Email,2025-11-08,Clicked
+200,236,Summer Sale,Social Media,2025-02-11,Converted
+201,283,New Product Launch,Email,2026-06-05,Ignored
+202,111,Festive Discount,Social Media,2026-06-13,Responded
+203,298,Customer Loyalty,Email,2025-11-19,Converted
+204,59,New Product Launch,Push Notification,2025-07-15,Ignored
+205,55,Win Back Campaign,SMS,2025-03-31,Converted
+206,125,Customer Loyalty,SMS,2026-03-31,Converted
+207,57,Customer Loyalty,Email,2026-09-19,Clicked
+208,9,Win Back Campaign,SMS,2025-04-30,Ignored
+209,29,Customer Loyalty,SMS,2026-11-25,Responded
+210,89,Summer Sale,Push Notification,2026-09-20,Clicked
+211,254,Customer Loyalty,SMS,2026-10-01,Ignored
+212,140,Customer Loyalty,Social Media,2025-05-17,Responded
+213,132,Win Back Campaign,Social Media,2026-02-06,Clicked
+214,90,Customer Loyalty,Social Media,2026-11-18,Ignored
+215,290,Summer Sale,Social Media,2025-05-20,Clicked
+216,197,Summer Sale,SMS,2026-06-09,Ignored
+217,11,Festive Discount,Push Notification,2025-09-06,Clicked
+218,102,Customer Loyalty,Social Media,2026-04-02,Responded
+219,221,New Product Launch,Social Media,2025-01-06,Converted
+220,130,Summer Sale,Social Media,2026-08-04,Ignored
+221,38,Festive Discount,Push Notification,2026-10-18,Clicked
+222,2,Win Back Campaign,Push Notification,2026-06-09,Clicked
+223,47,Summer Sale,SMS,2026-08-10,Clicked
+224,204,New Product Launch,SMS,2025-05-05,Responded
+225,261,Festive Discount,Social Media,2025-12-22,Converted
+226,36,New Product Launch,Email,2025-10-19,Responded
+227,210,Win Back Campaign,Social Media,2026-11-30,Ignored
+228,96,New Product Launch,SMS,2025-02-09,Responded
+229,70,New Product Launch,SMS,2026-05-21,Responded
+230,3,Customer Loyalty,Email,2026-01-09,Converted
+231,226,Summer Sale,Social Media,2026-03-24,Ignored
+232,17,Win Back Campaign,SMS,2026-02-07,Converted
+233,58,Summer Sale,Push Notification,2026-08-25,Ignored
+234,291,Customer Loyalty,Push Notification,2026-07-23,Clicked
+235,131,Win Back Campaign,Email,2025-07-20,Converted
+236,8,Summer Sale,Email,2025-01-30,Converted
+237,110,Win Back Campaign,Push Notification,2026-05-19,Converted
+238,142,New Product Launch,Email,2025-11-13,Responded
+239,118,Win Back Campaign,Social Media,2026-09-23,Clicked
+240,225,Win Back Campaign,Push Notification,2025-01-14,Clicked
+241,269,Festive Discount,SMS,2025-08-17,Clicked
+242,158,New Product Launch,Social Media,2026-05-12,Ignored
+243,212,Win Back Campaign,Email,2025-07-18,Responded
+244,95,Festive Discount,SMS,2025-12-14,Converted
+245,14,Customer Loyalty,Social Media,2025-08-03,Responded
+246,251,New Product Launch,SMS,2025-10-18,Converted
+247,6,New Product Launch,Social Media,2026-07-11,Clicked
+248,222,Festive Discount,Email,2025-08-23,Converted
+249,92,Customer Loyalty,SMS,2025-03-12,Ignored
+250,275,Festive Discount,Social Media,2026-07-13,Converted
+251,12,Win Back Campaign,SMS,2026-07-30,Ignored
+252,225,Summer Sale,Social Media,2025-04-16,Converted
+253,171,Summer Sale,SMS,2025-10-09,Ignored
+254,271,Customer Loyalty,SMS,2025-05-12,Responded
+255,298,Win Back Campaign,SMS,2026-03-22,Responded
+256,263,Customer Loyalty,Email,2026-11-11,Responded
+257,285,Win Back Campaign,SMS,2025-11-11,Ignored
+258,272,Win Back Campaign,SMS,2026-03-22,Responded
+259,184,New Product Launch,Push Notification,2026-03-13,Ignored
+260,48,Summer Sale,Push Notification,2026-10-23,Converted
+261,141,Summer Sale,Push Notification,2025-09-19,Ignored
+262,89,Festive Discount,Email,2026-08-28,Converted
+263,243,Summer Sale,Push Notification,2026-04-03,Ignored
+264,142,Customer Loyalty,Social Media,2025-06-19,Ignored
+265,185,Summer Sale,Push Notification,2026-12-01,Converted
+266,210,Customer Loyalty,Email,2025-01-11,Ignored
+267,94,Summer Sale,Social Media,2026-06-10,Clicked
+268,256,Festive Discount,Social Media,2026-05-12,Clicked
+269,210,Win Back Campaign,Push Notification,2026-11-11,Responded
+270,107,Festive Discount,Social Media,2026-07-31,Converted
+271,273,Customer Loyalty,Social Media,2025-03-14,Ignored
+272,93,Customer Loyalty,Email,2026-02-16,Clicked
+273,194,Win Back Campaign,Push Notification,2026-01-26,Converted
+274,159,Summer Sale,SMS,2026-07-06,Responded
+275,167,Festive Discount,Social Media,2025-02-27,Responded
+276,163,Customer Loyalty,Push Notification,2025-04-14,Clicked
+277,132,Win Back Campaign,SMS,2025-12-20,Ignored
+278,204,Win Back Campaign,Email,2026-08-17,Responded
+279,141,Festive Discount,Social Media,2026-11-05,Responded
+280,83,Festive Discount,Social Media,2025-07-16,Responded
+281,220,Customer Loyalty,Push Notification,2025-09-08,Clicked
+282,248,New Product Launch,SMS,2026-10-01,Converted
+283,124,Festive Discount,Social Media,2026-01-22,Ignored
+284,264,Customer Loyalty,Push Notification,2026-08-10,Clicked
+285,92,Win Back Campaign,SMS,2026-05-30,Clicked
+286,183,Festive Discount,Push Notification,2026-04-22,Clicked
+287,263,Customer Loyalty,SMS,2026-10-18,Clicked
+288,231,Summer Sale,Push Notification,2026-05-19,Converted
+289,176,Festive Discount,Email,2026-03-04,Ignored
+290,204,Festive Discount,Email,2026-03-15,Converted
+291,60,Festive Discount,Social Media,2025-09-23,Clicked
+292,244,Customer Loyalty,Push Notification,2026-05-08,Clicked
+293,109,New Product Launch,Push Notification,2026-11-12,Ignored
+294,128,Festive Discount,SMS,2026-03-16,Converted
+295,50,Festive Discount,SMS,2025-10-09,Clicked
+296,238,Festive Discount,Email,2026-05-27,Ignored
+297,164,Customer Loyalty,Email,2026-08-09,Converted
+298,238,Summer Sale,SMS,2025-04-13,Responded
+299,14,Festive Discount,Email,2025-10-23,Converted
+300,158,Customer Loyalty,Email,2026-05-07,Responded
+301,267,Win Back Campaign,Push Notification,2025-05-16,Responded
+302,103,New Product Launch,SMS,2025-12-06,Ignored
+303,24,Summer Sale,Push Notification,2025-07-30,Responded
+304,18,Summer Sale,Push Notification,2026-07-10,Converted
+305,290,Win Back Campaign,Social Media,2026-02-08,Responded
+306,80,Festive Discount,SMS,2026-11-07,Converted
+307,111,Win Back Campaign,Push Notification,2025-08-22,Responded
+308,240,Summer Sale,Push Notification,2025-07-15,Ignored
+309,164,Festive Discount,Social Media,2025-09-30,Responded
+310,61,Win Back Campaign,Push Notification,2025-03-23,Clicked
+311,114,Festive Discount,Push Notification,2025-03-21,Responded
+312,185,New Product Launch,Social Media,2026-06-13,Responded
+313,115,Win Back Campaign,Social Media,2026-07-01,Converted
+314,73,Customer Loyalty,Email,2026-10-01,Responded
+315,239,Summer Sale,Social Media,2026-01-03,Ignored
+316,39,Customer Loyalty,SMS,2025-03-18,Clicked
+317,89,Summer Sale,Email,2025-02-14,Ignored
+318,289,Festive Discount,Social Media,2026-10-04,Ignored
+319,269,New Product Launch,Push Notification,2026-10-07,Ignored
+320,161,Festive Discount,Social Media,2025-10-19,Clicked
+321,130,New Product Launch,Push Notification,2025-11-19,Responded
+322,195,Win Back Campaign,Push Notification,2026-09-21,Ignored
+323,272,Customer Loyalty,SMS,2025-11-20,Clicked
+324,75,Summer Sale,Email,2025-08-30,Ignored
+325,138,New Product Launch,Social Media,2025-08-12,Responded
+326,189,Customer Loyalty,Social Media,2025-03-06,Responded
+327,204,Summer Sale,Email,2025-11-16,Responded
+328,91,Festive Discount,Email,2026-04-07,Responded
+329,187,Win Back Campaign,SMS,2026-05-02,Responded
+330,160,Win Back Campaign,Social Media,2026-01-23,Ignored
+331,209,Festive Discount,Social Media,2025-09-12,Responded
+332,179,Summer Sale,Push Notification,2025-07-26,Clicked
+333,208,Festive Discount,Push Notification,2025-05-30,Ignored
+334,245,Festive Discount,SMS,2026-09-30,Ignored
+335,4,Customer Loyalty,Email,2025-07-16,Converted
+336,170,Festive Discount,Social Media,2025-04-08,Responded
+337,215,Festive Discount,Push Notification,2025-10-06,Clicked
+338,32,New Product Launch,SMS,2025-08-20,Ignored
+339,158,Customer Loyalty,SMS,2025-10-17,Converted
+340,278,Win Back Campaign,SMS,2025-04-19,Ignored
+341,155,New Product Launch,Email,2026-03-11,Clicked
+342,120,Festive Discount,Push Notification,2026-02-23,Responded
+343,199,Win Back Campaign,Social Media,2026-02-01,Converted
+344,12,New Product Launch,Email,2025-12-18,Ignored
+345,23,Win Back Campaign,Social Media,2026-11-09,Converted
+346,210,Summer Sale,Email,2026-10-16,Responded
+347,163,Festive Discount,Social Media,2026-06-13,Ignored
+348,231,Festive Discount,Email,2025-11-21,Ignored
+349,284,Win Back Campaign,Social Media,2025-05-01,Converted
+350,119,Festive Discount,Push Notification,2026-06-26,Clicked
+351,144,New Product Launch,SMS,2025-04-12,Responded
+352,265,Win Back Campaign,Push Notification,2026-09-01,Converted
+353,222,Festive Discount,SMS,2026-10-08,Ignored
+354,149,Win Back Campaign,SMS,2026-08-24,Responded
+355,170,Win Back Campaign,Social Media,2026-10-31,Ignored
+356,140,Win Back Campaign,Social Media,2026-04-09,Responded
+357,83,Summer Sale,Email,2026-05-20,Clicked
+358,169,Festive Discount,Email,2026-04-24,Converted
+359,67,Festive Discount,Social Media,2026-03-10,Responded
+360,152,New Product Launch,Push Notification,2025-05-12,Responded
+361,200,Customer Loyalty,Social Media,2026-06-13,Clicked
+362,71,Summer Sale,Social Media,2025-07-23,Responded
+363,197,Summer Sale,Social Media,2025-09-05,Responded
+364,19,Customer Loyalty,SMS,2025-12-16,Converted
+365,50,Win Back Campaign,SMS,2025-08-01,Clicked
+366,123,New Product Launch,SMS,2025-12-28,Clicked
+367,233,Win Back Campaign,Push Notification,2025-07-28,Ignored
+368,203,Summer Sale,Email,2025-01-17,Ignored
+369,214,Festive Discount,Push Notification,2026-06-22,Ignored
+370,282,Summer Sale,Email,2025-08-10,Responded
+371,4,Festive Discount,Email,2026-01-15,Converted
+372,283,New Product Launch,Email,2025-05-25,Responded
+373,229,Festive Discount,Social Media,2026-01-10,Clicked
+374,18,Customer Loyalty,Email,2026-09-29,Converted
+375,245,New Product Launch,Email,2026-05-19,Ignored
+376,255,Festive Discount,Email,2026-06-09,Clicked
+377,105,Win Back Campaign,Email,2026-03-01,Ignored
+378,105,Summer Sale,Social Media,2026-11-12,Ignored
+379,162,Summer Sale,Push Notification,2026-08-29,Responded
+380,40,Customer Loyalty,Social Media,2025-01-30,Ignored
+381,267,Customer Loyalty,SMS,2026-08-08,Responded
+382,133,Customer Loyalty,Email,2026-02-17,Ignored
+383,267,Win Back Campaign,Push Notification,2025-05-13,Ignored
+384,108,Customer Loyalty,SMS,2025-09-09,Ignored
+385,145,Win Back Campaign,Email,2026-09-02,Converted
+386,236,Customer Loyalty,Email,2026-03-20,Converted
+387,99,New Product Launch,Email,2026-03-03,Clicked
+388,39,Win Back Campaign,SMS,2025-11-21,Clicked
+389,61,Customer Loyalty,Social Media,2026-06-30,Converted
+390,159,Customer Loyalty,Email,2026-01-07,Responded
+391,283,Summer Sale,Email,2025-03-04,Responded
+392,66,Summer Sale,Push Notification,2025-08-15,Converted
+393,281,New Product Launch,Social Media,2025-07-31,Converted
+394,3,New Product Launch,Social Media,2025-02-07,Clicked
+395,229,Festive Discount,Push Notification,2025-05-03,Responded
+396,267,Summer Sale,Email,2025-10-14,Responded
+397,165,Customer Loyalty,Social Media,2026-07-14,Responded
+398,12,Win Back Campaign,Social Media,2025-11-11,Converted
+399,125,Win Back Campaign,Push Notification,2026-09-30,Converted
+400,67,Win Back Campaign,Social Media,2026-09-08,Responded
+401,71,Customer Loyalty,Social Media,2025-10-30,Responded
+402,111,Customer Loyalty,Push Notification,2026-01-28,Converted
+403,153,Customer Loyalty,SMS,2025-01-29,Ignored
+404,229,Summer Sale,Social Media,2025-01-25,Ignored
+405,289,Summer Sale,SMS,2025-08-20,Ignored
+406,208,Festive Discount,Email,2025-07-11,Ignored
+407,91,Summer Sale,Email,2026-11-01,Converted
+408,25,Festive Discount,Push Notification,2025-05-02,Clicked
+409,284,Customer Loyalty,Social Media,2026-07-20,Converted
+410,257,Win Back Campaign,Email,2026-09-12,Clicked
+411,124,New Product Launch,Social Media,2026-08-10,Clicked
+412,88,Summer Sale,Social Media,2026-03-03,Converted
+413,194,Customer Loyalty,Social Media,2026-04-16,Ignored
+414,40,Summer Sale,Email,2025-07-17,Converted
+415,271,New Product Launch,Push Notification,2025-01-10,Converted
+416,271,Win Back Campaign,Social Media,2026-07-11,Converted
+417,142,New Product Launch,Push Notification,2026-08-08,Ignored
+418,234,Festive Discount,Email,2026-02-15,Responded
+419,97,Win Back Campaign,Social Media,2026-11-13,Ignored
+420,7,Customer Loyalty,Push Notification,2026-07-25,Clicked
+421,124,New Product Launch,Email,2026-08-15,Clicked
+422,113,Festive Discount,Push Notification,2025-06-20,Responded
+423,25,Festive Discount,Email,2025-11-14,Responded
+424,294,New Product Launch,Email,2025-11-13,Clicked
+425,270,Summer Sale,Push Notification,2026-02-11,Clicked
+426,71,Customer Loyalty,SMS,2025-11-10,Clicked
+427,46,New Product Launch,Email,2026-11-27,Converted
+428,111,Festive Discount,SMS,2026-01-18,Responded
+429,29,New Product Launch,SMS,2025-12-14,Clicked
+430,43,Win Back Campaign,SMS,2025-10-08,Clicked
+431,132,Summer Sale,Push Notification,2025-01-23,Converted
+432,208,Customer Loyalty,Push Notification,2025-04-30,Ignored
+433,190,Summer Sale,Push Notification,2025-03-25,Converted
+434,107,Festive Discount,Email,2026-01-18,Responded
+435,45,Festive Discount,Push Notification,2026-08-31,Ignored
+436,283,Win Back Campaign,Social Media,2025-11-23,Clicked
+437,207,New Product Launch,Push Notification,2026-01-05,Responded
+438,237,Summer Sale,Social Media,2025-07-20,Converted
+439,103,Summer Sale,Social Media,2026-07-15,Ignored
+440,196,Summer Sale,SMS,2025-03-06,Responded
+441,198,Customer Loyalty,Push Notification,2026-05-15,Clicked
+442,130,Win Back Campaign,Email,2025-09-25,Converted
+443,47,New Product Launch,SMS,2026-07-10,Responded
+444,65,Summer Sale,Push Notification,2025-01-18,Responded
+445,11,Win Back Campaign,Push Notification,2025-11-28,Ignored
+446,45,Festive Discount,Social Media,2025-05-19,Clicked
+447,81,Customer Loyalty,Social Media,2026-01-19,Clicked
+448,166,Festive Discount,Push Notification,2025-02-23,Ignored
+449,225,Summer Sale,SMS,2025-05-11,Clicked
+450,10,New Product Launch,Social Media,2026-10-21,Responded
+451,271,Customer Loyalty,Email,2025-08-26,Responded
+452,220,Win Back Campaign,Push Notification,2025-08-05,Converted
+453,102,New Product Launch,SMS,2025-11-24,Ignored
+454,129,Customer Loyalty,Social Media,2025-06-19,Ignored
+455,81,Festive Discount,SMS,2025-01-01,Clicked
+456,158,Festive Discount,Email,2026-09-29,Converted
+457,48,Customer Loyalty,SMS,2026-11-02,Ignored
+458,195,Win Back Campaign,SMS,2026-02-08,Ignored
+459,223,Win Back Campaign,Email,2026-05-19,Ignored
+460,101,New Product Launch,SMS,2025-03-02,Responded
+461,59,Summer Sale,Email,2026-03-15,Responded
+462,150,Summer Sale,Email,2025-05-06,Clicked
+463,172,Summer Sale,Push Notification,2026-02-22,Ignored
+464,183,Win Back Campaign,Email,2025-05-20,Responded
+465,266,New Product Launch,SMS,2025-05-27,Converted
+466,221,Win Back Campaign,Social Media,2025-09-22,Responded
+467,184,Customer Loyalty,Push Notification,2026-09-27,Responded
+468,61,Summer Sale,Push Notification,2026-02-09,Ignored
+469,136,New Product Launch,Email,2026-10-30,Ignored
+470,16,Festive Discount,Push Notification,2026-01-16,Clicked
+471,187,Win Back Campaign,Push Notification,2025-03-16,Ignored
+472,116,New Product Launch,Push Notification,2026-08-14,Responded
+473,158,Customer Loyalty,Push Notification,2026-08-16,Ignored
+474,26,New Product Launch,Push Notification,2026-07-20,Responded
+475,128,Customer Loyalty,SMS,2025-10-21,Ignored
+476,62,Win Back Campaign,Social Media,2026-03-27,Clicked
+477,74,Win Back Campaign,Email,2026-01-04,Responded
+478,26,Win Back Campaign,SMS,2025-08-20,Responded
+479,141,Festive Discount,Email,2025-03-01,Clicked
+480,66,Festive Discount,Email,2026-04-24,Responded
+481,250,Festive Discount,SMS,2025-05-19,Ignored
+482,274,Festive Discount,Push Notification,2026-01-07,Ignored
+483,7,Win Back Campaign,Email,2026-04-18,Responded
+484,114,Summer Sale,Push Notification,2025-11-10,Responded
+485,99,Customer Loyalty,Social Media,2026-05-16,Ignored
+486,244,New Product Launch,Email,2025-02-17,Converted
+487,215,Summer Sale,Social Media,2025-11-01,Ignored
+488,175,Festive Discount,Email,2025-07-20,Clicked
+489,220,New Product Launch,Email,2026-04-17,Clicked
+490,252,Summer Sale,Social Media,2025-08-11,Clicked
+491,106,Festive Discount,SMS,2026-09-08,Clicked
+492,43,Win Back Campaign,Push Notification,2025-04-27,Ignored
+493,19,Customer Loyalty,Push Notification,2025-08-01,Converted
+494,21,New Product Launch,SMS,2026-08-01,Responded
+495,189,Customer Loyalty,SMS,2025-11-26,Responded
+496,5,Customer Loyalty,Social Media,2026-01-02,Responded
+497,200,Festive Discount,Social Media,2025-07-10,Converted
+498,159,New Product Launch,Push Notification,2025-08-30,Ignored
+499,207,Festive Discount,Social Media,2025-10-17,Responded
+500,71,Win Back Campaign,Social Media,2026-04-08,Ignored
+501,157,New Product Launch,Push Notification,2025-05-22,Clicked
+502,148,New Product Launch,SMS,2026-06-19,Converted
+503,118,Win Back Campaign,Push Notification,2025-02-24,Ignored
+504,25,Win Back Campaign,Social Media,2025-03-14,Ignored
+505,181,Summer Sale,Social Media,2026-06-06,Clicked
+506,185,Customer Loyalty,Email,2026-07-28,Ignored
+507,300,Win Back Campaign,Email,2025-06-29,Ignored
+508,256,Summer Sale,Push Notification,2025-07-10,Clicked
+509,284,Win Back Campaign,Push Notification,2026-05-25,Ignored
+510,183,Customer Loyalty,Social Media,2025-12-30,Clicked
+511,230,Festive Discount,Social Media,2026-07-13,Clicked
+512,64,New Product Launch,Push Notification,2026-09-23,Ignored
+513,281,Customer Loyalty,Push Notification,2026-09-17,Ignored
+514,63,Win Back Campaign,Email,2026-01-20,Converted
+515,52,New Product Launch,SMS,2026-06-07,Clicked
+516,156,Festive Discount,Social Media,2026-02-28,Ignored
+517,237,Win Back Campaign,Social Media,2026-10-18,Ignored
+518,266,Customer Loyalty,Email,2026-11-09,Converted
+519,96,Customer Loyalty,Social Media,2025-09-23,Clicked
+520,24,Win Back Campaign,SMS,2025-11-04,Clicked
+521,262,Customer Loyalty,Social Media,2026-08-07,Ignored
+522,86,Customer Loyalty,Social Media,2026-03-05,Clicked
+523,154,Customer Loyalty,Email,2026-03-10,Converted
+524,221,New Product Launch,SMS,2025-10-19,Clicked
+525,258,Summer Sale,SMS,2026-07-07,Converted
+526,231,Win Back Campaign,Social Media,2025-01-13,Converted
+527,35,Festive Discount,Social Media,2025-10-05,Clicked
+528,4,New Product Launch,Push Notification,2025-06-16,Ignored
+529,283,Customer Loyalty,Social Media,2025-07-28,Clicked
+530,114,Summer Sale,Push Notification,2026-03-26,Ignored
+531,230,Win Back Campaign,Social Media,2025-05-24,Converted
+532,120,Festive Discount,Push Notification,2026-05-30,Converted
+533,55,Summer Sale,SMS,2026-02-17,Clicked
+534,70,Customer Loyalty,Push Notification,2026-04-30,Ignored
+535,292,Summer Sale,Push Notification,2025-06-28,Converted
+536,223,New Product Launch,Email,2026-09-13,Responded
+537,88,Summer Sale,Push Notification,2025-03-04,Converted
+538,248,Summer Sale,Social Media,2026-06-03,Responded
+539,61,Summer Sale,Push Notification,2026-04-23,Responded
+540,41,Festive Discount,Social Media,2026-02-13,Clicked
+541,139,Customer Loyalty,Push Notification,2025-03-06,Converted
+542,69,New Product Launch,Social Media,2026-02-06,Ignored
+543,5,Festive Discount,Social Media,2025-04-11,Ignored
+544,51,Win Back Campaign,Social Media,2025-08-27,Ignored
+545,61,Summer Sale,SMS,2026-04-08,Clicked
+546,287,New Product Launch,Email,2025-06-24,Responded
+547,135,New Product Launch,SMS,2025-10-03,Clicked
+548,171,Customer Loyalty,SMS,2026-08-19,Ignored
+549,3,Summer Sale,Push Notification,2025-05-15,Converted
+550,147,Customer Loyalty,Email,2026-06-13,Clicked
+551,122,New Product Launch,SMS,2026-09-03,Responded
+552,86,New Product Launch,Email,2026-01-01,Converted
+553,221,Win Back Campaign,Email,2026-07-23,Clicked
+554,174,Customer Loyalty,Push Notification,2026-06-28,Converted
+555,252,Festive Discount,Email,2025-07-26,Responded
+556,233,New Product Launch,Push Notification,2025-06-20,Clicked
+557,192,Customer Loyalty,SMS,2025-04-17,Ignored
+558,97,Summer Sale,Email,2026-03-12,Ignored
+559,288,Customer Loyalty,Push Notification,2025-05-27,Responded
+560,12,Summer Sale,SMS,2025-01-18,Clicked
+561,97,Festive Discount,Push Notification,2025-03-18,Converted
+562,51,Summer Sale,SMS,2025-02-15,Converted
+563,14,New Product Launch,Social Media,2025-07-05,Clicked
+564,58,Festive Discount,Push Notification,2025-02-01,Converted
+565,135,Summer Sale,SMS,2026-05-20,Converted
+566,24,Festive Discount,Email,2025-09-02,Responded
+567,69,Customer Loyalty,Email,2026-01-14,Ignored
+568,178,Win Back Campaign,Social Media,2025-12-03,Ignored
+569,9,Summer Sale,Social Media,2026-08-28,Clicked
+570,135,Summer Sale,Push Notification,2025-01-01,Clicked
+571,208,New Product Launch,Push Notification,2025-03-16,Clicked
+572,103,Win Back Campaign,Push Notification,2026-09-10,Clicked
+573,183,Win Back Campaign,Social Media,2025-03-19,Converted
+574,115,Customer Loyalty,Email,2025-10-20,Clicked
+575,238,Customer Loyalty,Email,2025-08-03,Responded
+576,215,Festive Discount,Push Notification,2026-04-15,Converted
+577,226,Win Back Campaign,SMS,2026-08-16,Clicked
+578,240,New Product Launch,Push Notification,2025-09-19,Responded
+579,60,Festive Discount,SMS,2026-11-28,Converted
+580,17,Festive Discount,SMS,2026-05-14,Responded
+581,48,New Product Launch,SMS,2025-05-20,Ignored
+582,247,Festive Discount,Social Media,2026-05-21,Converted
+583,179,Summer Sale,SMS,2025-12-24,Responded
+584,3,Summer Sale,Push Notification,2026-06-21,Responded
+585,258,Win Back Campaign,SMS,2026-07-10,Ignored
+586,93,New Product Launch,SMS,2025-11-20,Converted
+587,82,Customer Loyalty,SMS,2025-09-12,Responded
+588,147,Customer Loyalty,Email,2025-09-20,Clicked
+589,217,New Product Launch,SMS,2026-10-25,Responded
+590,188,New Product Launch,Social Media,2025-11-08,Clicked
+591,203,Festive Discount,Push Notification,2026-04-08,Ignored
+592,280,Customer Loyalty,Email,2025-04-22,Clicked
+593,119,New Product Launch,Email,2026-11-13,Ignored
+594,125,New Product Launch,Email,2026-10-30,Ignored
+595,170,Customer Loyalty,Email,2025-08-15,Clicked
+596,276,Festive Discount,Social Media,2026-06-07,Responded
+597,70,Win Back Campaign,Push Notification,2026-10-08,Ignored
+598,132,Festive Discount,Email,2025-10-26,Converted
+599,133,Customer Loyalty,Push Notification,2025-11-14,Converted
+600,161,Customer Loyalty,Push Notification,2025-10-29,Ignored
+601,277,Win Back Campaign,Push Notification,2026-07-11,Clicked
+602,155,Festive Discount,Social Media,2026-11-20,Converted
+603,207,New Product Launch,SMS,2026-08-11,Responded
+604,273,Win Back Campaign,SMS,2025-04-21,Clicked
+605,153,New Product Launch,Email,2025-03-13,Responded
+606,282,Summer Sale,Social Media,2026-06-09,Responded
+607,272,Win Back Campaign,Social Media,2025-09-20,Responded
+608,134,Summer Sale,SMS,2026-09-05,Ignored
+609,219,New Product Launch,Push Notification,2026-01-22,Clicked
+610,23,New Product Launch,Push Notification,2025-02-10,Clicked
+611,271,Festive Discount,Email,2025-05-18,Ignored
+612,104,Festive Discount,Social Media,2025-03-18,Ignored
+613,12,Summer Sale,Push Notification,2025-10-24,Responded
+614,61,Customer Loyalty,Push Notification,2025-06-26,Converted
+615,84,Win Back Campaign,Email,2026-06-08,Clicked
+616,198,Win Back Campaign,SMS,2026-05-01,Converted
+617,24,Summer Sale,Push Notification,2026-05-31,Converted
+618,94,Festive Discount,Push Notification,2026-10-19,Clicked
+619,242,Win Back Campaign,Email,2026-07-10,Ignored
+620,86,Win Back Campaign,Email,2025-01-31,Responded
+621,158,Summer Sale,Social Media,2025-11-19,Ignored
+622,222,Customer Loyalty,Social Media,2025-07-11,Responded
+623,216,New Product Launch,Social Media,2026-01-18,Ignored
+624,63,Summer Sale,Push Notification,2026-07-21,Responded
+625,39,Festive Discount,Email,2025-06-06,Ignored
+626,33,Customer Loyalty,Social Media,2026-01-22,Ignored
+627,250,Summer Sale,Email,2025-09-12,Responded
+628,165,New Product Launch,SMS,2025-06-09,Clicked
+629,235,Win Back Campaign,Social Media,2026-01-21,Clicked
+630,38,Win Back Campaign,SMS,2026-06-15,Converted
+631,96,Win Back Campaign,SMS,2026-11-18,Converted
+632,45,Customer Loyalty,Push Notification,2025-08-21,Ignored
+633,164,Customer Loyalty,Email,2025-07-25,Converted
+634,179,Summer Sale,Email,2026-05-24,Converted
+635,97,Win Back Campaign,Push Notification,2026-07-02,Ignored
+636,95,Win Back Campaign,Push Notification,2026-02-13,Converted
+637,135,Customer Loyalty,SMS,2026-11-30,Responded
+638,158,Festive Discount,SMS,2026-11-06,Clicked
+639,198,New Product Launch,SMS,2026-10-08,Responded
+640,273,Summer Sale,SMS,2025-03-24,Clicked
+641,290,Summer Sale,SMS,2025-03-06,Converted
+642,130,Summer Sale,Social Media,2025-12-25,Clicked
+643,87,Customer Loyalty,Social Media,2026-07-06,Clicked
+644,85,Win Back Campaign,Social Media,2025-07-08,Converted
+645,183,New Product Launch,SMS,2025-11-18,Converted
+646,87,Festive Discount,Push Notification,2026-02-08,Clicked
+647,6,Festive Discount,Push Notification,2025-04-08,Converted
+648,106,New Product Launch,Social Media,2025-04-18,Converted
+649,144,Festive Discount,Push Notification,2026-01-11,Ignored
+650,78,Festive Discount,SMS,2026-03-26,Responded
+651,103,Summer Sale,Email,2026-01-27,Responded
+652,41,New Product Launch,SMS,2025-05-24,Clicked
+653,281,Summer Sale,Email,2025-12-29,Responded
+654,298,Win Back Campaign,Email,2025-04-23,Ignored
+655,126,Summer Sale,Email,2026-02-05,Clicked
+656,250,Summer Sale,Email,2025-04-03,Converted
+657,290,Customer Loyalty,Social Media,2026-09-12,Converted
+658,204,Customer Loyalty,Social Media,2026-06-28,Clicked
+659,197,Festive Discount,Push Notification,2025-11-09,Converted
+660,297,Win Back Campaign,Social Media,2025-09-25,Responded
+661,168,Summer Sale,Social Media,2025-03-21,Converted
+662,172,Customer Loyalty,SMS,2026-09-14,Ignored
+663,268,Summer Sale,Push Notification,2026-09-22,Ignored
+664,286,Summer Sale,SMS,2026-10-06,Converted
+665,274,New Product Launch,Push Notification,2026-05-27,Converted
+666,144,Festive Discount,SMS,2026-05-14,Ignored
+667,186,New Product Launch,SMS,2026-08-09,Ignored
+668,270,Customer Loyalty,Email,2025-02-23,Ignored
+669,272,Customer Loyalty,Push Notification,2026-02-11,Ignored
+670,265,Customer Loyalty,Email,2025-01-06,Responded
+671,180,Customer Loyalty,Push Notification,2025-12-09,Responded
+672,198,Customer Loyalty,SMS,2025-05-08,Ignored
+673,144,Win Back Campaign,Push Notification,2026-08-01,Ignored
+674,208,New Product Launch,Email,2025-07-09,Responded
+675,112,Customer Loyalty,Social Media,2026-07-06,Responded
+676,160,New Product Launch,Push Notification,2026-09-05,Clicked
+677,186,Summer Sale,Email,2026-06-26,Converted
+678,218,Win Back Campaign,Push Notification,2025-06-15,Ignored
+679,16,Win Back Campaign,SMS,2025-01-15,Responded
+680,205,Win Back Campaign,Email,2025-12-26,Ignored
+681,113,New Product Launch,Push Notification,2026-07-12,Converted
+682,185,Festive Discount,Push Notification,2025-05-22,Clicked
+683,174,Customer Loyalty,Email,2025-05-12,Clicked
+684,202,Festive Discount,Push Notification,2025-10-28,Responded
+685,150,Win Back Campaign,Email,2026-11-25,Clicked
+686,40,Summer Sale,Push Notification,2026-07-02,Responded
+687,163,New Product Launch,Social Media,2025-12-04,Ignored
+688,91,Summer Sale,Email,2026-01-26,Clicked
+689,252,New Product Launch,Push Notification,2025-07-27,Ignored
+690,192,Festive Discount,SMS,2025-09-12,Converted
+691,58,Win Back Campaign,Push Notification,2026-05-21,Converted
+692,49,Festive Discount,Push Notification,2026-11-05,Converted
+693,95,Summer Sale,Push Notification,2026-06-02,Clicked
+694,42,Festive Discount,Email,2025-04-20,Ignored
+695,121,Summer Sale,Email,2025-11-30,Converted
+696,282,Win Back Campaign,SMS,2026-11-07,Responded
+697,120,Win Back Campaign,Push Notification,2026-11-12,Ignored
+698,163,Summer Sale,Social Media,2026-04-10,Converted
+699,207,Summer Sale,Social Media,2026-09-13,Responded
+700,130,Customer Loyalty,Email,2026-04-14,Ignored
+701,154,Festive Discount,SMS,2025-12-26,Clicked
+702,43,Festive Discount,Social Media,2025-11-01,Ignored
+703,263,Customer Loyalty,Push Notification,2026-11-24,Ignored
+704,182,New Product Launch,SMS,2026-04-13,Clicked
+705,10,Festive Discount,SMS,2025-09-23,Responded
+706,77,Festive Discount,SMS,2026-03-28,Converted
+707,263,Festive Discount,SMS,2026-07-04,Responded
+708,254,Customer Loyalty,SMS,2026-02-18,Clicked
+709,231,Summer Sale,Push Notification,2025-01-17,Converted
+710,145,Festive Discount,SMS,2025-02-01,Ignored
+711,6,Festive Discount,Email,2026-09-23,Converted
+712,62,Festive Discount,Social Media,2025-06-19,Clicked
+713,260,New Product Launch,SMS,2025-07-18,Clicked
+714,104,Summer Sale,Push Notification,2025-02-05,Clicked
+715,260,Customer Loyalty,SMS,2026-02-17,Converted
+716,185,Win Back Campaign,SMS,2025-06-04,Ignored
+717,109,Festive Discount,Social Media,2025-08-17,Clicked
+718,226,New Product Launch,Push Notification,2025-02-09,Clicked
+719,226,Win Back Campaign,Push Notification,2026-03-14,Converted
+720,124,Festive Discount,Social Media,2025-09-30,Converted
+721,237,Customer Loyalty,Push Notification,2026-05-05,Converted
+722,152,Summer Sale,Email,2025-03-12,Responded
+723,251,Customer Loyalty,Social Media,2026-06-19,Responded
+724,67,Festive Discount,Social Media,2025-11-08,Ignored
+725,171,Summer Sale,SMS,2025-06-03,Converted
+726,202,New Product Launch,Push Notification,2026-10-18,Clicked
+727,235,Customer Loyalty,Push Notification,2025-12-03,Ignored
+728,25,New Product Launch,SMS,2025-06-22,Ignored
+729,257,Summer Sale,Email,2026-08-11,Responded
+730,255,New Product Launch,Email,2025-10-29,Converted
+731,109,Win Back Campaign,Push Notification,2026-02-27,Clicked
+732,107,Win Back Campaign,Social Media,2026-01-25,Converted
+733,3,Summer Sale,SMS,2025-10-21,Ignored
+734,43,Win Back Campaign,SMS,2026-02-01,Responded
+735,295,New Product Launch,Email,2026-10-23,Responded
+736,159,New Product Launch,Email,2025-04-19,Ignored
+737,187,Customer Loyalty,Email,2025-09-06,Converted
+738,116,Festive Discount,Social Media,2025-08-25,Clicked
+739,51,Customer Loyalty,SMS,2025-03-23,Ignored
+740,277,Customer Loyalty,Email,2025-02-10,Ignored
+741,266,New Product Launch,Social Media,2025-05-05,Responded
+742,50,Win Back Campaign,Social Media,2025-01-18,Clicked
+743,5,Customer Loyalty,Email,2025-03-02,Clicked
+744,204,New Product Launch,SMS,2026-10-17,Ignored
+745,141,Festive Discount,Email,2025-07-31,Clicked
+746,113,New Product Launch,Push Notification,2026-09-05,Responded
+747,285,Win Back Campaign,Push Notification,2026-05-30,Converted
+748,40,New Product Launch,Email,2026-08-14,Responded
+749,188,Festive Discount,Social Media,2026-03-02,Responded
+750,95,Customer Loyalty,Email,2025-01-06,Clicked
+751,207,Customer Loyalty,Email,2026-04-29,Ignored
+752,18,New Product Launch,Social Media,2026-05-30,Clicked
+753,102,Festive Discount,Push Notification,2025-05-22,Converted
+754,1,Summer Sale,Social Media,2026-09-21,Clicked
+755,270,Win Back Campaign,Social Media,2025-12-04,Ignored
+756,26,New Product Launch,Social Media,2026-06-15,Ignored
+757,106,Win Back Campaign,Email,2026-06-15,Responded
+758,41,New Product Launch,SMS,2025-01-12,Clicked
+759,69,New Product Launch,SMS,2025-10-04,Clicked
+760,60,Festive Discount,Push Notification,2025-10-23,Clicked
+761,101,Customer Loyalty,Email,2026-04-12,Converted
+762,239,Win Back Campaign,SMS,2026-04-17,Converted
+763,125,Summer Sale,SMS,2026-06-11,Responded
+764,283,Summer Sale,Push Notification,2025-02-03,Responded
+765,107,Win Back Campaign,Email,2026-06-13,Ignored
+766,79,Customer Loyalty,Push Notification,2026-07-05,Clicked
+767,287,Festive Discount,SMS,2026-10-23,Clicked
+768,170,Win Back Campaign,Push Notification,2026-10-04,Converted
+769,185,Summer Sale,Email,2025-06-25,Clicked
+770,45,Customer Loyalty,Email,2025-08-29,Converted
+771,157,Win Back Campaign,Push Notification,2026-07-30,Responded
+772,39,New Product Launch,Push Notification,2025-01-03,Clicked
+773,177,New Product Launch,Push Notification,2025-08-01,Responded
+774,200,Summer Sale,SMS,2025-01-04,Converted
+775,262,Win Back Campaign,Push Notification,2025-11-11,Ignored
+776,92,Summer Sale,SMS,2025-09-11,Clicked
+777,37,Win Back Campaign,Social Media,2026-08-29,Responded
+778,145,Customer Loyalty,SMS,2025-07-20,Ignored
+779,267,Festive Discount,SMS,2026-04-01,Clicked
+780,227,Festive Discount,Email,2025-12-07,Clicked
+781,266,Festive Discount,Push Notification,2025-11-02,Responded
+782,284,Customer Loyalty,SMS,2025-03-13,Responded
+783,201,Customer Loyalty,Email,2025-11-20,Ignored
+784,31,New Product Launch,Push Notification,2026-10-19,Responded
+785,161,Win Back Campaign,Push Notification,2025-04-15,Responded
+786,225,Win Back Campaign,Email,2026-08-06,Clicked
+787,72,Summer Sale,Email,2025-03-03,Clicked
+788,142,New Product Launch,Social Media,2026-10-22,Clicked
+789,147,New Product Launch,Email,2025-02-26,Responded
+790,160,Win Back Campaign,Social Media,2026-03-27,Converted
+791,225,Festive Discount,Push Notification,2026-06-20,Ignored
+792,168,Customer Loyalty,Push Notification,2026-02-09,Converted
+793,238,Festive Discount,SMS,2026-01-12,Responded
+794,164,Summer Sale,Social Media,2025-12-16,Ignored
+795,95,Festive Discount,SMS,2026-03-06,Converted
+796,211,Festive Discount,Push Notification,2025-09-07,Clicked
+797,129,New Product Launch,SMS,2025-05-15,Clicked
+798,35,Win Back Campaign,SMS,2025-07-09,Ignored
+799,252,Summer Sale,Social Media,2025-10-16,Converted
+800,168,Festive Discount,Social Media,2026-06-20,Converted
+801,31,Festive Discount,Social Media,2026-06-17,Responded
+802,255,New Product Launch,SMS,2025-02-28,Ignored
+803,51,Summer Sale,Email,2025-05-24,Converted
+804,145,Festive Discount,Email,2026-11-13,Ignored
+805,175,New Product Launch,SMS,2025-04-22,Clicked
+806,178,Festive Discount,Social Media,2026-02-06,Ignored
+807,111,Festive Discount,Email,2025-09-25,Ignored
+808,40,Festive Discount,Social Media,2025-07-09,Ignored
+809,299,Summer Sale,Social Media,2026-06-21,Clicked
+810,4,Win Back Campaign,Social Media,2026-07-17,Clicked
+811,279,New Product Launch,Social Media,2026-08-20,Ignored
+812,126,Customer Loyalty,Push Notification,2025-11-01,Ignored
+813,263,Festive Discount,Push Notification,2025-01-18,Ignored
+814,161,Summer Sale,Email,2025-10-27,Clicked
+815,229,Summer Sale,SMS,2026-10-02,Ignored
+816,161,Win Back Campaign,Social Media,2025-01-31,Responded
+817,58,Win Back Campaign,Email,2026-03-13,Clicked
+818,300,Summer Sale,SMS,2026-03-26,Responded
+819,55,Customer Loyalty,Social Media,2026-10-30,Converted
+820,223,Festive Discount,SMS,2025-04-14,Converted
+821,225,Festive Discount,SMS,2026-10-05,Clicked
+822,7,Festive Discount,SMS,2026-04-28,Responded
+823,227,Summer Sale,Email,2025-02-21,Responded
+824,191,Summer Sale,SMS,2026-10-02,Responded
+825,227,Win Back Campaign,Email,2025-07-30,Clicked
+826,248,Customer Loyalty,Social Media,2025-01-18,Clicked
+827,112,New Product Launch,Social Media,2025-03-06,Clicked
+828,75,New Product Launch,Social Media,2025-05-31,Clicked
+829,127,Customer Loyalty,SMS,2025-04-01,Converted
+830,53,New Product Launch,Social Media,2025-12-31,Clicked
+831,206,Customer Loyalty,SMS,2026-10-02,Clicked
+832,217,Summer Sale,Email,2025-02-19,Responded
+833,106,Customer Loyalty,Email,2025-08-06,Converted
+834,138,Festive Discount,SMS,2026-10-02,Ignored
+835,259,Festive Discount,SMS,2025-07-31,Ignored
+836,155,Customer Loyalty,SMS,2026-07-02,Converted
+837,245,New Product Launch,Social Media,2026-10-12,Converted
+838,49,New Product Launch,SMS,2026-10-08,Clicked
+839,220,Customer Loyalty,Push Notification,2026-04-18,Responded
+840,188,Win Back Campaign,Social Media,2025-12-21,Responded
+841,50,Win Back Campaign,SMS,2025-10-04,Responded
+842,193,New Product Launch,Push Notification,2025-11-07,Clicked
+843,240,Festive Discount,Push Notification,2025-09-07,Responded
+844,142,Customer Loyalty,Social Media,2025-12-09,Ignored
+845,112,Summer Sale,Social Media,2026-07-16,Ignored
+846,93,Customer Loyalty,Email,2025-07-21,Clicked
+847,72,Summer Sale,Push Notification,2026-09-30,Converted
+848,195,Customer Loyalty,Social Media,2025-12-30,Responded
+849,124,Summer Sale,SMS,2026-08-18,Responded
+850,233,Customer Loyalty,Social Media,2026-03-07,Ignored
+851,95,Summer Sale,SMS,2026-07-02,Ignored
+852,201,New Product Launch,Email,2026-07-22,Clicked
+853,259,Customer Loyalty,Email,2025-12-06,Converted
+854,3,Win Back Campaign,Social Media,2025-10-26,Ignored
+855,217,Win Back Campaign,SMS,2025-06-12,Ignored
+856,58,New Product Launch,Email,2025-09-04,Converted
+857,294,Summer Sale,Email,2025-02-24,Clicked
+858,33,Win Back Campaign,SMS,2026-04-19,Ignored
+859,215,Win Back Campaign,Push Notification,2026-01-02,Responded
+860,125,Summer Sale,Push Notification,2025-02-21,Responded
+861,204,Festive Discount,Push Notification,2025-09-27,Responded
+862,263,Customer Loyalty,Social Media,2026-05-30,Converted
+863,157,Summer Sale,Push Notification,2025-08-12,Ignored
+864,87,Festive Discount,Social Media,2026-02-24,Converted
+865,243,New Product Launch,Push Notification,2026-06-10,Converted
+866,283,Customer Loyalty,Push Notification,2025-05-23,Responded
+867,285,New Product Launch,Push Notification,2025-03-06,Converted
+868,256,New Product Launch,Email,2025-08-19,Converted
+869,113,Win Back Campaign,Push Notification,2025-11-03,Ignored
+870,49,New Product Launch,Social Media,2025-10-20,Responded
+871,124,Customer Loyalty,SMS,2025-03-20,Ignored
+872,225,Summer Sale,Email,2025-02-19,Converted
+873,196,Win Back Campaign,Email,2026-08-20,Clicked
+874,22,Festive Discount,Email,2026-04-16,Responded
+875,235,Summer Sale,Social Media,2025-03-30,Clicked
+876,87,New Product Launch,Email,2025-09-26,Converted
+877,63,Summer Sale,Social Media,2025-12-21,Responded
+878,256,New Product Launch,Push Notification,2026-06-10,Ignored
+879,164,Customer Loyalty,SMS,2026-08-23,Clicked
+880,12,New Product Launch,Push Notification,2025-03-03,Converted
+881,155,Customer Loyalty,Email,2025-10-26,Converted
+882,39,Summer Sale,Push Notification,2025-01-06,Responded
+883,55,Customer Loyalty,SMS,2025-02-10,Responded
+884,187,Festive Discount,SMS,2025-08-07,Ignored
+885,256,Summer Sale,SMS,2026-10-30,Responded
+886,183,Win Back Campaign,SMS,2026-01-12,Responded
+887,140,Win Back Campaign,Push Notification,2025-10-30,Ignored
+888,1,Customer Loyalty,Push Notification,2026-05-03,Responded
+889,130,Festive Discount,SMS,2026-03-01,Converted
+890,271,Festive Discount,SMS,2025-06-09,Clicked
+891,295,New Product Launch,Social Media,2026-01-09,Clicked
+892,184,Customer Loyalty,Social Media,2025-06-17,Ignored
+893,134,Customer Loyalty,Push Notification,2026-09-20,Clicked
+894,1,Festive Discount,Email,2026-04-01,Clicked
+895,190,Festive Discount,Email,2026-07-27,Converted
+896,221,Festive Discount,Social Media,2025-05-26,Responded
+897,284,Win Back Campaign,Email,2026-06-12,Clicked
+898,10,Festive Discount,Social Media,2026-04-14,Converted
+899,168,Summer Sale,Push Notification,2025-08-30,Ignored
+900,211,Summer Sale,SMS,2025-08-31,Converted

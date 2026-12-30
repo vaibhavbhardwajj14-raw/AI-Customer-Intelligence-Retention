@@ -1,0 +1,148 @@
+**Customer Intelligence & Retention Report**  
+*Prepared for: [Company Name]*  
+*Date: 29 December 2026*  
+
+---
+
+## 1. Overall Customer Data Observations  
+
+| Attribute | Insight (based on the 300‑record master file) |
+|-----------|-----------------------------------------------|
+| **Age** | Mean = 41 years, SD ≈ 13.5 years. The cohort is evenly spread from 18 to 65 years (Q1 = 31, Median = 41, Q3 = 52). |
+| **Gender** | All sample rows show **Male**; the gender field is populated for every record, but the distribution cannot be confirmed without the full dataset. |
+| **Geography** | Customers are spread across major Indian metros (e.g., Delhi, Mumbai, Jaipur, Chennai, Hyderabad). No city‑level concentration can be quantified from the summary. |
+| **Acquisition Channels** | Recorded channels include **Email, Organic, Social Media, Paid Ads**. The exact share of each channel is not supplied. |
+| **Customer Segments** | Three segment labels appear in the sample: **New, Regular, At Risk**. The proportion of each segment is not provided. |
+| **Registration Dates** | Most registrations fall in 2025‑2026, indicating a relatively recent customer base (the earliest date in the sample is 2025‑01‑10). |
+
+*Key Take‑away*: The customer base is young‑to‑mid‑aged, newly acquired, and geographically diverse. The presence of an “At Risk” segment signals that churn monitoring is already part of the data model.
+
+---
+
+## 2. Customer Purchasing Behaviour  
+
+| Metric (derived from the order‑related tables) | Calculation / Observation |
+|-----------------------------------------------|---------------------------|
+| **Total Orders** | 1 500 orders. |
+| **Average Orders per Customer** | 1 500 ÷ 300 ≈ 5 orders per customer (over ~2 years). |
+| **Order‑Item Volume** | 3 750 order‑items → **2.5 items per order** on average. |
+| **Average Quantity per Item** | 3 units (SD ≈ 1.4). |
+| **Average Unit Price** | ₹2 392 (SD ≈ ₹1 488). |
+| **Average Discount** | 10.2 % (range 0‑20 %). |
+| **Estimated Revenue per Order**  <br>*(Quantity × Unit Price × (1‑Discount) × Items per Order)* | 3 × 2 392 × 0.90 ≈ ₹6 470 per item → 2.5 items ≈ **₹16 200 per order**. |
+| **Estimated Total Revenue** | 1 500 × ₹16 200 ≈ **₹24 million** (rounded). |
+| **Order Status Distribution** | Sample shows the majority **Delivered**; a small share **Cancelled** (1 in 5 sample rows). Full breakdown not supplied. |
+| **Sales Channels** | Marketplace, Website, Store – all represented. No channel‑level volume share is available. |
+
+*Interpretation*: Customers place a modest number of repeat orders (≈5) with an average basket of 2‑3 items, each containing roughly three units. Discounts are applied modestly (≈10 %). The revenue estimate suggests a healthy average order value, but the reliance on discounts may compress margins.
+
+---
+
+## 3. Customer Segmentation Insights  
+
+| Segment (sample) | Typical Traits (inferred) |
+|------------------|---------------------------|
+| **New** | Recently acquired (registration dates 2025‑2026), likely low purchase frequency, high potential for onboarding. |
+| **Regular** | Mid‑life customers (e.g., ages 46‑63 in sample), steady order activity, likely repeat purchasers. |
+| **At Risk** | Identified explicitly in the master file; sample ages 18‑26, early in the lifecycle, may have low engagement or satisfaction. |
+
+*Data Gaps*: The exact count of customers per segment, revenue contribution per segment, and churn labels are not provided. Consequently, segment‑level profitability cannot be quantified.
+
+---
+
+## 4. Customer Retention Opportunities  
+
+1. **Elevate Satisfaction Scores**  
+   * Current mean satisfaction = **3 / 5** (neutral).  
+   * 25 % of interactions score ≤ 2, indicating a sizable low‑satisfaction cohort.  
+   * Action: Deploy a post‑interaction NPS survey to pinpoint pain points and close the feedback loop within 24 h.
+
+2. **Accelerate Issue Resolution**  
+   * Resolution status shows a mix of **Resolved, Pending, Escalated**.  
+   * Pending/Escalated cases correlate with lower satisfaction.  
+   * Action: Implement SLA‑driven ticket triage (e.g., 90 % resolved within 48 h) and a dedicated “At‑Risk” support queue.
+
+3. **Targeted “At Risk” Outreach**  
+   * Identify At Risk customers via the segment flag and low satisfaction (<3).  
+   * Offer a personalized “welcome‑back” incentive (e.g., 15 % discount on next purchase) combined with a proactive service call.
+
+4. **Loyalty Programme Expansion**  
+   * Regular customers likely generate repeat revenue.  
+   * Introduce tiered points (e.g., 1 point per ₹100 spent) redeemable for free shipping or exclusive products to increase order frequency.
+
+5. **Channel‑Specific Engagement**  
+   * Interaction channels (Phone, Email, Live Chat, Social Media) are all used.  
+   * Analyse channel‑level CSAT (not currently available) and allocate high‑performing agents to the channels with the lowest scores.
+
+---
+
+## 5. Potential Customer Churn Risks  
+
+| Indicator | Evidence from Data | Risk Interpretation |
+|-----------|--------------------|---------------------|
+| **Low Satisfaction** | Mean = 3; 25 % of interactions score 1‑2. | Direct predictor of churn. |
+| **Unresolved Issues** | Presence of **Pending** and **Escalated** statuses. | Frustrated customers may abandon the brand. |
+| **At Risk Segment** | Explicit segment label; sample ages 18‑26, early lifecycle. | Likely to churn without intervention. |
+| **High Discount Dependence** | Average discount ≈ 10 % (max 20 %). | Customers may be price‑sensitive and switch if discounts disappear. |
+| **Cancelled Orders** | Sample includes cancelled orders (≈ 2‑3 % of sample). | May signal dissatisfaction or checkout friction. |
+
+*Missing Signals*: No explicit churn flag, no repeat‑purchase interval, and no lifetime value (LTV) calculations are available, limiting precise churn probability modeling.
+
+---
+
+## 6. Revenue Growth Opportunities  
+
+| Opportunity | Rationale (data‑backed) |
+|-------------|------------------------|
+| **Cross‑Sell High‑Margin Products** | Unit‑price range is wide (₹422‑₹4 872). Promoting the higher‑priced electronics to customers who already purchase lower‑priced items can lift average order value. |
+| **Reduce Discount Reliance** | Average discount 10 % reduces margin on a ₹16 k order. Introduce value‑added bundles (e.g., accessories) instead of flat discounts. |
+| **Channel‑Specific Campaigns** | Campaign data (900 rows) shows responses such as **Converted**, **Clicked**, **Ignored**. Prioritize **SMS** and **Social Media** campaigns that have yielded conversions in the sample. |
+| **Increase Order Frequency** | Average of 5 orders per customer over ~2 years suggests room to move to 6‑8 orders (quarterly cadence). Loyalty points and reminder emails can stimulate repeat purchases. |
+| **Upsell Through “New Product Launch” Campaigns** | Sample campaigns for new products have a **Converted** response. Replicate this format for other product categories. |
+| **Expand Sales Channels** | Orders are split across Marketplace, Website, Store. If Marketplace shows higher conversion (not quantified), consider expanding marketplace listings. |
+
+---
+
+## 7. Business Recommendations  
+
+1. **Implement a Unified Customer 360 Dashboard**  
+   * Merge the five datasets (customers, interactions, campaigns, orders, order items) to compute per‑customer LTV, churn probability, and segment‑level revenue.  
+
+2. **Prioritise At‑Risk Customers**  
+   * Build an automated workflow: when a customer is flagged “At Risk” **and** has a satisfaction score ≤ 2, trigger a personalized outreach (phone call + exclusive coupon).  
+
+3. **Refine Support Operations**  
+   * Set a **48‑hour SLA** for all pending tickets.  
+   * Introduce a “first‑contact resolution” KPI; aim for ≥ 70 % resolution on the first interaction.  
+
+4. **Optimize Marketing Mix**  
+   * Analyse campaign response rates by channel (currently unavailable) and re‑allocate budget toward the highest‑performing channels (e.g., SMS, Social Media).  
+   * Test A/B variations of “New Product Launch” messages to improve click‑through and conversion.  
+
+5. **Introduce Tiered Loyalty Program**  
+   * Tier 1 (Bronze): 1 point per ₹100 spent.  
+   * Tier 2 (Silver): 1.5 points per ₹100 + free shipping after 5 orders.  
+   * Tier 3 (Gold): 2 points per ₹100 + early‑access to launches.  
+
+6. **Margin‑Focused Pricing Strategy**  
+   * Identify the top‑10 % of products by unit price (₹3 500‑₹4 872) and promote them as “Premium Picks”.  
+   * Reduce blanket discount percentages; instead, offer **bundle discounts** (e.g., “Buy 2, get 10 % off”) to preserve margin.  
+
+7. **Data Enrichment**  
+   * Capture **channel‑level CSAT**, **repeat‑purchase interval**, and **order value by segment** to enable predictive churn modeling.  
+
+8. **Continuous Monitoring**  
+   * Set up monthly KPI reports: *Avg. Satisfaction*, *Resolution Time*, *Orders per Customer*, *Revenue per Order*, *Churn Rate (estimated)*, *Campaign Conversion*.  
+
+---
+
+## 8. Executive Summary  
+
+- The company serves **300 customers** (average age 41) across major Indian cities, acquired through Email, Organic, Social Media, and Paid Ads.  
+- Customers place **≈5 orders each** (total 1 500 orders) with an average basket of **2.5 items**, **3 units per item**, and a **10 % discount**, yielding an estimated **₹24 M** in revenue.  
+- **Satisfaction** is neutral (mean 3/5) and **resolution** of support tickets is mixed, exposing a clear retention risk.  
+- The **At Risk** segment, low satisfaction scores, and pending/escalated tickets are the strongest churn indicators.  
+- **Revenue growth** can be driven by: (i) reducing discount reliance, (ii) cross‑selling higher‑margin products, (iii) leveraging high‑performing campaign channels (SMS, Social Media), and (iv) increasing purchase frequency via a loyalty program.  
+- **Key actions**: build a 360‑degree customer view, automate At‑Risk outreach, tighten support SLAs, re‑allocate marketing spend to proven channels, launch a tiered loyalty scheme, and enrich the data set for predictive analytics.  
+
+Implementing these recommendations will improve customer satisfaction, lower churn risk, and unlock incremental revenue while preserving margins.

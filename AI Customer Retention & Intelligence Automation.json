@@ -1,0 +1,256 @@
+{
+  "name": "AI Customer Retention & Intelligence Automation",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "18bd0b14-be03-4666-90d8-7a3339b3081b",
+      "name": "Start Customer Intelligence Workflow"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/home/node/.n8n-files/ai_customer_retention_insights.txt",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "0d2f96fb-b99e-4494-a087-124a771b04b1",
+      "name": "Read Customer Retention AI Report"
+    },
+    {
+      "parameters": {
+        "operation": "text",
+        "destinationKey": "text",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "e7dc29c3-19c6-481e-9acc-9dfc63147a97",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "jsCode": "const report = $input.first().json.text;\n\nreturn [\n  {\n    json: {\n      project: \"AI Customer Intelligence & Retention\",\n      status: \"Report Generated\",\n      report: report,\n      generated_at: new Date().toISOString()\n    }\n  }\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        0
+      ],
+      "id": "6f897bd6-9205-44f9-a55a-894198ea8957",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "c14a12e0-277e-4fc5-b33c-c11f4250b602",
+              "leftValue": "={{ $json.report.length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        896,
+        0
+      ],
+      "id": "b75e7e2e-7c0b-484f-b1e3-e24d87eafc06",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "6e5b2c16-d867-4b30-8482-2d0563f076fd",
+              "name": "project_name",
+              "value": "AI Customer Intelligence & Retention",
+              "type": "string"
+            },
+            {
+              "id": "f6fa50fc-66a3-40a9-b137-366870b6159b",
+              "name": "report_status",
+              "value": "Successfully Generated",
+              "type": "string"
+            },
+            {
+              "id": "9df5f7da-9256-4ca2-820d-b26712ccfa53",
+              "name": "report_content",
+              "value": "=\t{{ $json.report }}",
+              "type": "string"
+            },
+            {
+              "id": "28a45b09-c741-4d1e-94da-2e8f02244a24",
+              "name": "generated_at",
+              "value": "=\t{{ $json.generated_at }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1120,
+        -96
+      ],
+      "id": "6c056156-02e8-41d3-acfc-d2794f7c7148",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "operation": "toJson",
+        "options": {
+          "fileName": "\tcustomer_retention_report.json"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.2,
+      "position": [
+        1344,
+        -96
+      ],
+      "id": "aa6c9471-d980-4ba4-ba85-7c35a969cf4c",
+      "name": "Convert to File"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/home/node/.n8n-files/customer_retention_report.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        1568,
+        -96
+      ],
+      "id": "e970ae96-476f-474d-b93d-378b4728664c",
+      "name": "Read/Write Files from Disk"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Start Customer Intelligence Workflow": {
+      "main": [
+        [
+          {
+            "node": "Read Customer Retention AI Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Customer Retention AI Report": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to File": {
+      "main": [
+        [
+          {
+            "node": "Read/Write Files from Disk",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "2fc25dc5-ffa0-47c6-adfe-74ea82a1887a",
+  "meta": {
+    "instanceId": "3a727d28fbb3544b06c15ebefdcd8b2d761a1ee13e6677a225226895cadce927"
+  },
+  "nodeGroups": [],
+  "id": "QWpn1Af0RKM1pr8p",
+  "tags": []
+}

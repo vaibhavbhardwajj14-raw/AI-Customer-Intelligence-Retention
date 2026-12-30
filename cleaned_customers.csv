@@ -1,0 +1,301 @@
+customer_id,customer_name,email,gender,age,city,customer_segment,registration_date,acquisition_channel
+1,Customer_1,customer_1@example.com,Male,36,Jaipur,New,2026-07-04,Email
+2,Customer_2,customer_2@example.com,Male,46,Delhi,Regular,2025-11-28,Organic
+3,Customer_3,customer_3@example.com,Male,18,Mumbai,At Risk,2025-01-10,Social Media
+4,Customer_4,customer_4@example.com,Male,26,Chennai,At Risk,2025-10-28,Organic
+5,Customer_5,customer_5@example.com,Male,63,Hyderabad,Regular,2026-01-12,Paid Ads
+6,Customer_6,customer_6@example.com,Male,59,Mumbai,At Risk,2026-03-02,Email
+7,Customer_7,customer_7@example.com,Male,25,Jaipur,Premium,2026-08-08,Paid Ads
+8,Customer_8,customer_8@example.com,Male,55,Bangalore,At Risk,2026-02-01,Organic
+9,Customer_9,customer_9@example.com,Male,33,Kolkata,Regular,2025-08-28,Organic
+10,Customer_10,customer_10@example.com,Female,51,Chennai,Regular,2025-08-09,Email
+11,Customer_11,customer_11@example.com,Female,27,Chennai,At Risk,2025-12-18,Referral
+12,Customer_12,customer_12@example.com,Female,52,Pune,Regular,2025-03-25,Social Media
+13,Customer_13,customer_13@example.com,Male,24,Jaipur,Regular,2025-11-15,Email
+14,Customer_14,customer_14@example.com,Male,40,Mumbai,New,2026-03-18,Email
+15,Customer_15,customer_15@example.com,Male,55,Chennai,Premium,2025-02-22,Email
+16,Customer_16,customer_16@example.com,Male,19,Pune,At Risk,2025-05-20,Organic
+17,Customer_17,customer_17@example.com,Male,39,Pune,At Risk,2025-09-17,Email
+18,Customer_18,customer_18@example.com,Female,27,Ahmedabad,At Risk,2025-08-17,Email
+19,Customer_19,customer_19@example.com,Female,48,Jaipur,Premium,2026-08-04,Social Media
+20,Customer_20,customer_20@example.com,Female,59,Pune,Regular,2026-01-09,Social Media
+21,Customer_21,customer_21@example.com,Female,64,Bangalore,New,2026-03-21,Social Media
+22,Customer_22,customer_22@example.com,Female,46,Delhi,Regular,2025-07-09,Paid Ads
+23,Customer_23,customer_23@example.com,Male,41,Chennai,At Risk,2025-08-05,Referral
+24,Customer_24,customer_24@example.com,Female,41,Ahmedabad,New,2025-11-08,Paid Ads
+25,Customer_25,customer_25@example.com,Female,26,Mumbai,Regular,2026-11-22,Organic
+26,Customer_26,customer_26@example.com,Male,63,Hyderabad,At Risk,2026-01-25,Social Media
+27,Customer_27,customer_27@example.com,Female,47,Ahmedabad,Regular,2025-09-30,Email
+28,Customer_28,customer_28@example.com,Female,41,Mumbai,New,2026-02-19,Referral
+29,Customer_29,customer_29@example.com,Female,48,Kolkata,New,2026-05-01,Organic
+30,Customer_30,customer_30@example.com,Female,37,Hyderabad,At Risk,2025-06-16,Social Media
+31,Customer_31,customer_31@example.com,Female,38,Ahmedabad,Regular,2026-02-19,Email
+32,Customer_32,customer_32@example.com,Male,49,Bangalore,Premium,2026-05-22,Email
+33,Customer_33,customer_33@example.com,Male,23,Ahmedabad,Premium,2026-11-20,Paid Ads
+34,Customer_34,customer_34@example.com,Male,61,Indore,At Risk,2026-10-03,Organic
+35,Customer_35,customer_35@example.com,Male,19,Pune,New,2026-03-05,Organic
+36,Customer_36,customer_36@example.com,Male,24,Delhi,At Risk,2026-07-28,Paid Ads
+37,Customer_37,customer_37@example.com,Male,64,Pune,Premium,2026-11-29,Referral
+38,Customer_38,customer_38@example.com,Female,37,Jaipur,Regular,2026-04-29,Paid Ads
+39,Customer_39,customer_39@example.com,Male,30,Bangalore,Premium,2026-10-31,Organic
+40,Customer_40,customer_40@example.com,Male,54,Hyderabad,Premium,2026-03-28,Organic
+41,Customer_41,customer_41@example.com,Female,43,Delhi,Premium,2026-08-09,Email
+42,Customer_42,customer_42@example.com,Male,54,Mumbai,New,2026-11-10,Social Media
+43,Customer_43,customer_43@example.com,Female,20,Hyderabad,New,2025-03-09,Email
+44,Customer_44,customer_44@example.com,Male,47,Bangalore,At Risk,2025-09-13,Social Media
+45,Customer_45,customer_45@example.com,Male,43,Kolkata,Regular,2025-11-29,Social Media
+46,Customer_46,customer_46@example.com,Male,55,Indore,Premium,2026-02-25,Referral
+47,Customer_47,customer_47@example.com,Female,42,Delhi,At Risk,2026-03-22,Organic
+48,Customer_48,customer_48@example.com,Male,23,Ahmedabad,New,2025-08-11,Social Media
+49,Customer_49,customer_49@example.com,Female,51,Mumbai,New,2026-04-23,Paid Ads
+50,Customer_50,customer_50@example.com,Female,18,Ahmedabad,Regular,2026-10-04,Social Media
+51,Customer_51,customer_51@example.com,Female,20,Delhi,Premium,2025-02-15,Email
+52,Customer_52,customer_52@example.com,Female,23,Indore,Premium,2025-06-15,Organic
+53,Customer_53,customer_53@example.com,Male,33,Hyderabad,Premium,2025-11-01,Referral
+54,Customer_54,customer_54@example.com,Female,57,Ahmedabad,Regular,2026-04-01,Email
+55,Customer_55,customer_55@example.com,Male,26,Kolkata,At Risk,2025-09-16,Social Media
+56,Customer_56,customer_56@example.com,Male,57,Pune,New,2026-02-15,Email
+57,Customer_57,customer_57@example.com,Male,49,Pune,At Risk,2025-08-23,Organic
+58,Customer_58,customer_58@example.com,Male,31,Delhi,New,2026-10-27,Email
+59,Customer_59,customer_59@example.com,Male,23,Jaipur,Premium,2025-04-15,Paid Ads
+60,Customer_60,customer_60@example.com,Male,58,Jaipur,At Risk,2025-05-29,Paid Ads
+61,Customer_61,customer_61@example.com,Male,36,Kolkata,Premium,2025-06-17,Referral
+62,Customer_62,customer_62@example.com,Male,37,Ahmedabad,Regular,2025-09-15,Referral
+63,Customer_63,customer_63@example.com,Male,42,Jaipur,Premium,2025-08-17,Paid Ads
+64,Customer_64,customer_64@example.com,Male,38,Hyderabad,New,2026-05-25,Social Media
+65,Customer_65,customer_65@example.com,Male,25,Hyderabad,New,2026-02-13,Email
+66,Customer_66,customer_66@example.com,Female,34,Bangalore,At Risk,2026-07-05,Email
+67,Customer_67,customer_67@example.com,Female,47,Bangalore,Regular,2026-07-08,Referral
+68,Customer_68,customer_68@example.com,Male,41,Indore,At Risk,2025-02-04,Social Media
+69,Customer_69,customer_69@example.com,Male,42,Jaipur,At Risk,2026-02-23,Social Media
+70,Customer_70,customer_70@example.com,Female,38,Ahmedabad,At Risk,2025-05-29,Paid Ads
+71,Customer_71,customer_71@example.com,Female,45,Kolkata,At Risk,2025-11-07,Email
+72,Customer_72,customer_72@example.com,Male,31,Hyderabad,At Risk,2025-10-14,Email
+73,Customer_73,customer_73@example.com,Female,43,Jaipur,Premium,2025-01-22,Organic
+74,Customer_74,customer_74@example.com,Male,24,Ahmedabad,Regular,2025-02-13,Paid Ads
+75,Customer_75,customer_75@example.com,Female,47,Pune,Premium,2026-02-24,Paid Ads
+76,Customer_76,customer_76@example.com,Male,64,Pune,New,2025-06-18,Paid Ads
+77,Customer_77,customer_77@example.com,Male,51,Jaipur,Regular,2026-09-09,Social Media
+78,Customer_78,customer_78@example.com,Female,62,Pune,At Risk,2026-09-14,Referral
+79,Customer_79,customer_79@example.com,Male,29,Pune,Premium,2025-09-13,Social Media
+80,Customer_80,customer_80@example.com,Female,64,Jaipur,Regular,2026-07-13,Email
+81,Customer_81,customer_81@example.com,Female,20,Chennai,At Risk,2025-11-02,Email
+82,Customer_82,customer_82@example.com,Male,53,Bangalore,Premium,2026-06-22,Social Media
+83,Customer_83,customer_83@example.com,Female,49,Jaipur,Premium,2025-07-21,Email
+84,Customer_84,customer_84@example.com,Female,52,Pune,Regular,2025-10-30,Social Media
+85,Customer_85,customer_85@example.com,Male,20,Jaipur,New,2025-12-05,Referral
+86,Customer_86,customer_86@example.com,Female,65,Pune,At Risk,2026-09-11,Referral
+87,Customer_87,customer_87@example.com,Female,21,Mumbai,New,2025-06-28,Paid Ads
+88,Customer_88,customer_88@example.com,Female,47,Delhi,Premium,2026-05-01,Social Media
+89,Customer_89,customer_89@example.com,Female,18,Jaipur,At Risk,2025-10-30,Social Media
+90,Customer_90,customer_90@example.com,Male,36,Bangalore,At Risk,2026-08-01,Paid Ads
+91,Customer_91,customer_91@example.com,Male,55,Pune,New,2026-01-31,Referral
+92,Customer_92,customer_92@example.com,Male,32,Hyderabad,Regular,2026-11-13,Email
+93,Customer_93,customer_93@example.com,Female,45,Pune,Regular,2026-05-19,Email
+94,Customer_94,customer_94@example.com,Female,47,Kolkata,Premium,2025-07-22,Email
+95,Customer_95,customer_95@example.com,Male,34,Indore,At Risk,2025-08-16,Referral
+96,Customer_96,customer_96@example.com,Female,44,Chennai,New,2025-01-29,Organic
+97,Customer_97,customer_97@example.com,Male,33,Delhi,Premium,2025-07-03,Organic
+98,Customer_98,customer_98@example.com,Female,36,Delhi,Regular,2025-12-18,Social Media
+99,Customer_99,customer_99@example.com,Female,38,Pune,New,2025-08-08,Paid Ads
+100,Customer_100,customer_100@example.com,Male,39,Indore,Premium,2026-04-20,Email
+101,Customer_101,customer_101@example.com,Female,53,Chennai,Premium,2025-09-11,Email
+102,Customer_102,customer_102@example.com,Female,24,Jaipur,Regular,2025-03-05,Organic
+103,Customer_103,customer_103@example.com,Female,23,Mumbai,Premium,2025-01-15,Organic
+104,Customer_104,customer_104@example.com,Male,41,Kolkata,Regular,2026-07-03,Social Media
+105,Customer_105,customer_105@example.com,Male,32,Bangalore,At Risk,2025-09-26,Referral
+106,Customer_106,customer_106@example.com,Female,49,Chennai,New,2025-12-19,Referral
+107,Customer_107,customer_107@example.com,Male,60,Mumbai,Regular,2026-02-18,Social Media
+108,Customer_108,customer_108@example.com,Female,47,Delhi,New,2026-01-19,Referral
+109,Customer_109,customer_109@example.com,Male,59,Pune,Premium,2026-06-15,Social Media
+110,Customer_110,customer_110@example.com,Male,32,Ahmedabad,Premium,2026-11-18,Email
+111,Customer_111,customer_111@example.com,Female,33,Indore,At Risk,2026-05-15,Email
+112,Customer_112,customer_112@example.com,Female,56,Ahmedabad,Regular,2026-05-10,Paid Ads
+113,Customer_113,customer_113@example.com,Male,63,Chennai,Premium,2026-11-12,Social Media
+114,Customer_114,customer_114@example.com,Female,61,Chennai,At Risk,2025-11-11,Referral
+115,Customer_115,customer_115@example.com,Male,37,Hyderabad,New,2025-03-19,Paid Ads
+116,Customer_116,customer_116@example.com,Female,39,Pune,At Risk,2026-11-20,Paid Ads
+117,Customer_117,customer_117@example.com,Female,50,Delhi,Premium,2025-03-15,Referral
+118,Customer_118,customer_118@example.com,Male,30,Chennai,New,2025-11-12,Organic
+119,Customer_119,customer_119@example.com,Male,57,Hyderabad,At Risk,2025-12-17,Paid Ads
+120,Customer_120,customer_120@example.com,Male,61,Indore,At Risk,2025-11-22,Referral
+121,Customer_121,customer_121@example.com,Male,40,Chennai,At Risk,2026-03-18,Organic
+122,Customer_122,customer_122@example.com,Female,40,Bangalore,Regular,2025-03-04,Email
+123,Customer_123,customer_123@example.com,Female,49,Bangalore,At Risk,2025-05-24,Social Media
+124,Customer_124,customer_124@example.com,Male,27,Ahmedabad,New,2026-09-10,Organic
+125,Customer_125,customer_125@example.com,Female,19,Pune,New,2025-02-14,Referral
+126,Customer_126,customer_126@example.com,Male,63,Chennai,New,2026-09-07,Social Media
+127,Customer_127,customer_127@example.com,Female,46,Pune,At Risk,2026-02-27,Referral
+128,Customer_128,customer_128@example.com,Female,49,Bangalore,At Risk,2025-11-11,Organic
+129,Customer_129,customer_129@example.com,Female,59,Jaipur,Regular,2026-06-26,Paid Ads
+130,Customer_130,customer_130@example.com,Female,48,Chennai,At Risk,2026-07-23,Social Media
+131,Customer_131,customer_131@example.com,Female,49,Jaipur,New,2026-11-27,Email
+132,Customer_132,customer_132@example.com,Male,20,Delhi,Premium,2025-08-24,Paid Ads
+133,Customer_133,customer_133@example.com,Female,55,Pune,At Risk,2025-04-01,Referral
+134,Customer_134,customer_134@example.com,Female,59,Mumbai,Regular,2026-10-27,Email
+135,Customer_135,customer_135@example.com,Female,57,Kolkata,Regular,2026-04-21,Organic
+136,Customer_136,customer_136@example.com,Female,63,Jaipur,Premium,2026-03-14,Referral
+137,Customer_137,customer_137@example.com,Male,37,Kolkata,Premium,2025-10-06,Referral
+138,Customer_138,customer_138@example.com,Female,48,Indore,At Risk,2025-05-25,Social Media
+139,Customer_139,customer_139@example.com,Male,18,Ahmedabad,New,2025-12-27,Social Media
+140,Customer_140,customer_140@example.com,Male,34,Ahmedabad,New,2025-02-01,Email
+141,Customer_141,customer_141@example.com,Female,62,Chennai,Premium,2026-04-07,Social Media
+142,Customer_142,customer_142@example.com,Female,18,Kolkata,Regular,2025-10-25,Paid Ads
+143,Customer_143,customer_143@example.com,Male,33,Jaipur,At Risk,2025-08-07,Organic
+144,Customer_144,customer_144@example.com,Female,18,Mumbai,At Risk,2026-03-30,Referral
+145,Customer_145,customer_145@example.com,Female,33,Pune,New,2026-06-17,Referral
+146,Customer_146,customer_146@example.com,Female,64,Bangalore,At Risk,2025-04-28,Organic
+147,Customer_147,customer_147@example.com,Female,42,Mumbai,New,2025-02-21,Social Media
+148,Customer_148,customer_148@example.com,Female,45,Hyderabad,Regular,2026-08-27,Paid Ads
+149,Customer_149,customer_149@example.com,Male,32,Chennai,At Risk,2025-02-28,Email
+150,Customer_150,customer_150@example.com,Female,41,Mumbai,At Risk,2025-06-03,Paid Ads
+151,Customer_151,customer_151@example.com,Male,34,Pune,New,2026-10-25,Email
+152,Customer_152,customer_152@example.com,Male,65,Bangalore,Premium,2026-09-17,Organic
+153,Customer_153,customer_153@example.com,Male,30,Kolkata,Premium,2026-10-08,Referral
+154,Customer_154,customer_154@example.com,Female,26,Ahmedabad,New,2026-06-03,Social Media
+155,Customer_155,customer_155@example.com,Female,50,Chennai,Premium,2026-06-05,Referral
+156,Customer_156,customer_156@example.com,Male,31,Ahmedabad,New,2025-07-24,Email
+157,Customer_157,customer_157@example.com,Male,25,Pune,At Risk,2026-02-19,Social Media
+158,Customer_158,customer_158@example.com,Female,59,Ahmedabad,Premium,2025-02-05,Paid Ads
+159,Customer_159,customer_159@example.com,Male,52,Chennai,Regular,2026-03-05,Organic
+160,Customer_160,customer_160@example.com,Female,24,Hyderabad,Regular,2025-03-17,Referral
+161,Customer_161,customer_161@example.com,Female,32,Kolkata,At Risk,2026-02-07,Paid Ads
+162,Customer_162,customer_162@example.com,Female,29,Pune,Regular,2026-10-14,Organic
+163,Customer_163,customer_163@example.com,Female,30,Delhi,Regular,2025-01-07,Referral
+164,Customer_164,customer_164@example.com,Female,38,Delhi,New,2025-03-12,Referral
+165,Customer_165,customer_165@example.com,Female,51,Indore,At Risk,2026-01-31,Social Media
+166,Customer_166,customer_166@example.com,Female,33,Hyderabad,Regular,2025-01-13,Organic
+167,Customer_167,customer_167@example.com,Female,32,Kolkata,New,2026-09-23,Organic
+168,Customer_168,customer_168@example.com,Male,42,Chennai,New,2025-07-15,Referral
+169,Customer_169,customer_169@example.com,Male,56,Mumbai,Premium,2025-11-03,Paid Ads
+170,Customer_170,customer_170@example.com,Female,43,Pune,At Risk,2025-10-19,Organic
+171,Customer_171,customer_171@example.com,Male,59,Kolkata,At Risk,2025-04-30,Social Media
+172,Customer_172,customer_172@example.com,Male,34,Indore,Premium,2025-08-02,Social Media
+173,Customer_173,customer_173@example.com,Female,45,Indore,Regular,2025-01-24,Social Media
+174,Customer_174,customer_174@example.com,Female,39,Bangalore,Premium,2026-08-16,Email
+175,Customer_175,customer_175@example.com,Male,22,Hyderabad,Premium,2026-08-03,Social Media
+176,Customer_176,customer_176@example.com,Female,60,Kolkata,New,2026-06-16,Email
+177,Customer_177,customer_177@example.com,Male,31,Ahmedabad,New,2026-08-07,Organic
+178,Customer_178,customer_178@example.com,Male,34,Ahmedabad,At Risk,2026-06-04,Organic
+179,Customer_179,customer_179@example.com,Female,40,Chennai,At Risk,2026-03-04,Email
+180,Customer_180,customer_180@example.com,Female,55,Hyderabad,New,2026-05-10,Referral
+181,Customer_181,customer_181@example.com,Male,55,Hyderabad,Premium,2025-03-06,Email
+182,Customer_182,customer_182@example.com,Male,52,Chennai,New,2025-10-05,Organic
+183,Customer_183,customer_183@example.com,Female,20,Mumbai,Premium,2026-01-05,Social Media
+184,Customer_184,customer_184@example.com,Female,37,Mumbai,Premium,2026-07-30,Organic
+185,Customer_185,customer_185@example.com,Female,27,Mumbai,At Risk,2025-11-06,Organic
+186,Customer_186,customer_186@example.com,Male,47,Hyderabad,Regular,2026-02-09,Social Media
+187,Customer_187,customer_187@example.com,Male,47,Kolkata,At Risk,2025-05-22,Paid Ads
+188,Customer_188,customer_188@example.com,Male,34,Pune,Premium,2025-11-28,Email
+189,Customer_189,customer_189@example.com,Male,47,Kolkata,Regular,2026-01-29,Paid Ads
+190,Customer_190,customer_190@example.com,Male,55,Ahmedabad,New,2026-03-14,Organic
+191,Customer_191,customer_191@example.com,Male,31,Bangalore,Regular,2025-09-17,Paid Ads
+192,Customer_192,customer_192@example.com,Female,52,Hyderabad,At Risk,2025-08-28,Social Media
+193,Customer_193,customer_193@example.com,Female,36,Indore,Premium,2025-04-22,Organic
+194,Customer_194,customer_194@example.com,Male,40,Ahmedabad,At Risk,2026-11-04,Social Media
+195,Customer_195,customer_195@example.com,Female,20,Bangalore,Premium,2025-03-20,Email
+196,Customer_196,customer_196@example.com,Male,34,Chennai,Regular,2026-03-11,Paid Ads
+197,Customer_197,customer_197@example.com,Female,41,Chennai,Regular,2025-06-14,Paid Ads
+198,Customer_198,customer_198@example.com,Female,37,Bangalore,New,2026-06-11,Social Media
+199,Customer_199,customer_199@example.com,Female,46,Jaipur,Premium,2026-07-06,Referral
+200,Customer_200,customer_200@example.com,Male,20,Chennai,New,2025-06-01,Social Media
+201,Customer_201,customer_201@example.com,Female,39,Bangalore,At Risk,2025-01-23,Organic
+202,Customer_202,customer_202@example.com,Male,34,Mumbai,At Risk,2025-08-07,Email
+203,Customer_203,customer_203@example.com,Male,52,Delhi,Premium,2026-07-11,Email
+204,Customer_204,customer_204@example.com,Female,33,Chennai,At Risk,2025-09-19,Referral
+205,Customer_205,customer_205@example.com,Male,20,Delhi,Regular,2026-03-22,Email
+206,Customer_206,customer_206@example.com,Female,58,Hyderabad,At Risk,2025-10-18,Email
+207,Customer_207,customer_207@example.com,Female,49,Mumbai,Premium,2026-10-31,Email
+208,Customer_208,customer_208@example.com,Female,51,Bangalore,New,2026-03-13,Paid Ads
+209,Customer_209,customer_209@example.com,Female,64,Pune,New,2025-07-21,Social Media
+210,Customer_210,customer_210@example.com,Male,49,Hyderabad,Premium,2026-03-21,Organic
+211,Customer_211,customer_211@example.com,Female,37,Hyderabad,Regular,2025-08-17,Paid Ads
+212,Customer_212,customer_212@example.com,Male,50,Chennai,At Risk,2026-05-04,Organic
+213,Customer_213,customer_213@example.com,Male,24,Bangalore,Regular,2025-02-19,Email
+214,Customer_214,customer_214@example.com,Female,20,Chennai,New,2026-04-23,Organic
+215,Customer_215,customer_215@example.com,Female,23,Pune,Premium,2026-10-12,Organic
+216,Customer_216,customer_216@example.com,Male,64,Indore,Regular,2025-02-26,Social Media
+217,Customer_217,customer_217@example.com,Female,53,Jaipur,Premium,2026-10-08,Organic
+218,Customer_218,customer_218@example.com,Female,26,Kolkata,Premium,2026-07-28,Referral
+219,Customer_219,customer_219@example.com,Female,42,Chennai,At Risk,2026-10-31,Organic
+220,Customer_220,customer_220@example.com,Male,39,Delhi,New,2025-06-07,Email
+221,Customer_221,customer_221@example.com,Male,32,Indore,Regular,2025-04-14,Paid Ads
+222,Customer_222,customer_222@example.com,Male,63,Bangalore,Premium,2025-01-30,Social Media
+223,Customer_223,customer_223@example.com,Male,40,Pune,At Risk,2026-01-20,Paid Ads
+224,Customer_224,customer_224@example.com,Female,22,Indore,Premium,2026-01-31,Paid Ads
+225,Customer_225,customer_225@example.com,Male,61,Bangalore,New,2026-08-17,Email
+226,Customer_226,customer_226@example.com,Male,36,Chennai,Premium,2025-12-24,Social Media
+227,Customer_227,customer_227@example.com,Male,52,Ahmedabad,At Risk,2025-02-24,Email
+228,Customer_228,customer_228@example.com,Male,62,Kolkata,New,2026-11-01,Paid Ads
+229,Customer_229,customer_229@example.com,Female,24,Delhi,At Risk,2026-01-18,Email
+230,Customer_230,customer_230@example.com,Male,35,Bangalore,Regular,2026-05-26,Organic
+231,Customer_231,customer_231@example.com,Female,54,Mumbai,Regular,2026-05-09,Email
+232,Customer_232,customer_232@example.com,Female,54,Hyderabad,New,2025-11-18,Social Media
+233,Customer_233,customer_233@example.com,Female,45,Delhi,Premium,2025-03-04,Email
+234,Customer_234,customer_234@example.com,Female,45,Indore,At Risk,2025-02-27,Social Media
+235,Customer_235,customer_235@example.com,Female,63,Kolkata,Regular,2026-09-10,Email
+236,Customer_236,customer_236@example.com,Female,53,Delhi,At Risk,2025-09-11,Email
+237,Customer_237,customer_237@example.com,Male,64,Hyderabad,Regular,2026-01-17,Referral
+238,Customer_238,customer_238@example.com,Male,43,Hyderabad,Regular,2025-09-01,Referral
+239,Customer_239,customer_239@example.com,Female,64,Delhi,At Risk,2025-03-16,Referral
+240,Customer_240,customer_240@example.com,Female,18,Ahmedabad,At Risk,2025-04-27,Email
+241,Customer_241,customer_241@example.com,Female,45,Hyderabad,Premium,2025-10-09,Email
+242,Customer_242,customer_242@example.com,Male,52,Jaipur,At Risk,2026-02-13,Organic
+243,Customer_243,customer_243@example.com,Male,27,Kolkata,Regular,2025-06-23,Referral
+244,Customer_244,customer_244@example.com,Male,51,Chennai,At Risk,2026-04-05,Paid Ads
+245,Customer_245,customer_245@example.com,Female,49,Bangalore,Regular,2026-07-21,Paid Ads
+246,Customer_246,customer_246@example.com,Female,23,Chennai,At Risk,2025-05-28,Paid Ads
+247,Customer_247,customer_247@example.com,Female,23,Delhi,Regular,2025-09-05,Paid Ads
+248,Customer_248,customer_248@example.com,Male,54,Indore,Regular,2025-02-10,Email
+249,Customer_249,customer_249@example.com,Female,48,Delhi,Premium,2026-04-18,Social Media
+250,Customer_250,customer_250@example.com,Female,48,Delhi,Premium,2025-11-20,Organic
+251,Customer_251,customer_251@example.com,Female,43,Jaipur,New,2025-06-09,Paid Ads
+252,Customer_252,customer_252@example.com,Female,24,Jaipur,Regular,2025-08-24,Email
+253,Customer_253,customer_253@example.com,Male,52,Jaipur,Premium,2025-12-03,Organic
+254,Customer_254,customer_254@example.com,Female,39,Kolkata,At Risk,2025-10-06,Email
+255,Customer_255,customer_255@example.com,Male,55,Chennai,Premium,2026-07-25,Social Media
+256,Customer_256,customer_256@example.com,Male,20,Pune,Premium,2025-03-07,Paid Ads
+257,Customer_257,customer_257@example.com,Female,23,Kolkata,At Risk,2026-01-18,Organic
+258,Customer_258,customer_258@example.com,Male,58,Jaipur,Premium,2026-03-27,Social Media
+259,Customer_259,customer_259@example.com,Female,54,Mumbai,New,2025-05-24,Social Media
+260,Customer_260,customer_260@example.com,Female,64,Delhi,At Risk,2026-11-19,Social Media
+261,Customer_261,customer_261@example.com,Male,57,Kolkata,At Risk,2025-05-23,Email
+262,Customer_262,customer_262@example.com,Male,48,Jaipur,Regular,2026-10-20,Paid Ads
+263,Customer_263,customer_263@example.com,Female,65,Ahmedabad,Regular,2025-02-10,Social Media
+264,Customer_264,customer_264@example.com,Female,40,Indore,Premium,2026-10-30,Social Media
+265,Customer_265,customer_265@example.com,Female,35,Pune,At Risk,2025-03-08,Social Media
+266,Customer_266,customer_266@example.com,Female,35,Chennai,Regular,2026-02-01,Referral
+267,Customer_267,customer_267@example.com,Male,65,Mumbai,Regular,2025-03-22,Referral
+268,Customer_268,customer_268@example.com,Male,20,Jaipur,Regular,2025-05-29,Email
+269,Customer_269,customer_269@example.com,Male,24,Bangalore,At Risk,2026-06-14,Organic
+270,Customer_270,customer_270@example.com,Male,51,Hyderabad,New,2026-08-05,Referral
+271,Customer_271,customer_271@example.com,Male,41,Indore,Regular,2026-11-09,Email
+272,Customer_272,customer_272@example.com,Male,25,Indore,Premium,2026-08-26,Social Media
+273,Customer_273,customer_273@example.com,Female,61,Indore,At Risk,2026-04-12,Referral
+274,Customer_274,customer_274@example.com,Male,35,Hyderabad,Premium,2025-03-09,Referral
+275,Customer_275,customer_275@example.com,Male,55,Kolkata,At Risk,2025-06-10,Email
+276,Customer_276,customer_276@example.com,Male,19,Kolkata,At Risk,2026-10-04,Referral
+277,Customer_277,customer_277@example.com,Female,41,Chennai,Regular,2025-11-17,Email
+278,Customer_278,customer_278@example.com,Female,21,Hyderabad,New,2026-02-20,Referral
+279,Customer_279,customer_279@example.com,Male,65,Delhi,New,2026-09-25,Social Media
+280,Customer_280,customer_280@example.com,Female,26,Kolkata,Premium,2026-05-31,Email
+281,Customer_281,customer_281@example.com,Female,31,Ahmedabad,Regular,2025-12-06,Social Media
+282,Customer_282,customer_282@example.com,Female,47,Delhi,New,2025-08-11,Email
+283,Customer_283,customer_283@example.com,Female,42,Mumbai,New,2026-07-17,Paid Ads
+284,Customer_284,customer_284@example.com,Female,30,Hyderabad,New,2025-01-09,Social Media
+285,Customer_285,customer_285@example.com,Female,44,Bangalore,At Risk,2026-04-22,Social Media
+286,Customer_286,customer_286@example.com,Female,41,Kolkata,New,2025-06-03,Paid Ads
+287,Customer_287,customer_287@example.com,Female,57,Indore,At Risk,2025-03-16,Paid Ads
+288,Customer_288,customer_288@example.com,Female,48,Jaipur,Premium,2026-07-30,Referral
+289,Customer_289,customer_289@example.com,Female,48,Pune,At Risk,2026-04-16,Social Media
+290,Customer_290,customer_290@example.com,Female,33,Pune,At Risk,2026-04-06,Social Media
+291,Customer_291,customer_291@example.com,Female,26,Jaipur,Premium,2025-04-15,Referral
+292,Customer_292,customer_292@example.com,Male,27,Pune,Premium,2025-06-07,Referral
+293,Customer_293,customer_293@example.com,Female,23,Chennai,At Risk,2025-10-03,Email
+294,Customer_294,customer_294@example.com,Female,30,Kolkata,New,2025-03-09,Paid Ads
+295,Customer_295,customer_295@example.com,Male,37,Delhi,Regular,2026-11-09,Paid Ads
+296,Customer_296,customer_296@example.com,Male,41,Indore,Premium,2026-09-18,Organic
+297,Customer_297,customer_297@example.com,Male,29,Jaipur,Regular,2025-01-30,Social Media
+298,Customer_298,customer_298@example.com,Female,22,Kolkata,New,2026-08-27,Email
+299,Customer_299,customer_299@example.com,Male,52,Jaipur,Premium,2026-10-16,Paid Ads
+300,Customer_300,customer_300@example.com,Female,31,Delhi,Premium,2025-08-14,Organic
